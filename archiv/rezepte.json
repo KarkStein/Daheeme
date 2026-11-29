@@ -1,6 +1,6 @@
 {
-"updated": "2026-11-28",
-"n": 137,
+"updated": "2026-11-29",
+"n": 146,
 "items": [
 {
 "name": "Buddha Bowl mit Erdnusssoße",
@@ -5353,6 +5353,370 @@
 ],
 "first": "2026-11-28",
 "last": "2026-11-28"
+},
+{
+"name": "Blumenkohlauflauf mit Kartoffeln",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/blumenkohlauflauf-mit-kartoffeln/#wprm-recipe-container-33241",
+"ing": [
+"1 kg Blumenkohl",
+"800 g festkochende Kartoffeln",
+"200 g Sahne",
+"150 g junger Gouda",
+"100 ml Vollmilch",
+"50 g Parmesan",
+"1 Zwiebel",
+"1 Knoblauchzehe",
+"2 TL Gemüsebrühe",
+"2 Spritzer Zitronensaft",
+"1 TL Senf",
+"1 TL Currypulver",
+"1 EL Pflanzenöl",
+"1 EL Butter",
+"1 Msp. geriebene Muskatnuss"
+],
+"min": 45,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Kartoffeln",
+"Art|Auflauf/Ofen",
+"Region|deutsch/bayerisch",
+"Saison|Herbst",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Blumenkohl",
+"Zutaten|Kartoffel",
+"Zutaten|Gouda",
+"Zutaten|Sahne"
+],
+"note": "Wärmender Käse-Auflauf für kalte, nasse Tage. Weich und mild, gut fürs Kleinkind.",
+"from": [
+"emmi"
+],
+"first": "2026-11-29",
+"last": "2026-11-29"
+},
+{
+"name": "Haferbratlinge auf Möhrenstampf mit Gremolata",
+"cat": "gesund",
+"source": "eatsmarter.de",
+"link": "https://eatsmarter.de/rezepte/haferbratlinge-auf-moehrenstampf-mit-gremolata",
+"ing": [
+"200 g zarte Haferflocken",
+"100 g Lauch",
+"100 g Feta",
+"0,5 Bund Petersilie",
+"1 Ei",
+"2 EL Dinkel-Vollkornmehl",
+"0,25 TL getrockneter Majoran",
+"0,25 TL Paprikapulver",
+"800 g Möhren",
+"2 Knoblauchzehen",
+"6 EL Olivenöl",
+"50 g getrocknete Tomaten",
+"2 EL Pekannusskerne",
+"1 Bio-Zitrone",
+"1 Msp. Zimt"
+],
+"min": 35,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Gemüse pur",
+"Art|Pfanne",
+"Region|deutsch/bayerisch",
+"Saison|Herbst",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Haferflocke",
+"Zutaten|Möhre",
+"Zutaten|Feta",
+"Zutaten|Lauch"
+],
+"note": "Ballaststoffreiche Bratlinge auf weichem Möhrenstampf, gut mit den Fingern zu essen. Fürs Kleinkind die Pekannüsse in der Gremolata weglassen oder sehr fein mahlen.",
+"from": [
+"tag"
+],
+"first": "2026-11-29",
+"last": "2026-11-29"
+},
+{
+"name": "Nudeln mit Lachs-Sahne-Soße",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/nudeln-mit-lachs-sahne-sosse/#wprm-recipe-container-8845",
+"ing": [
+"500 g Lachsfilet ohne Haut",
+"400 g Nudeln (z. B. Tagliatelle)",
+"300 g Schlagsahne",
+"20 g Butter",
+"1-2 EL Tomatenmark",
+"2 TL gekörnte Gemüsebrühe",
+"1 EL Pflanzenöl",
+"1 Spritzer Zitronensaft"
+],
+"min": 20,
+"wx": "egal",
+"veg": false,
+"tags": [
+"Ernährung|Fisch",
+"Zeit|bis 20 Min",
+"Grundlage|Nudeln",
+"Art|Pfanne",
+"Region|italienisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Lachs",
+"Zutaten|Nudel",
+"Zutaten|Sahne"
+],
+"note": "In 20 Minuten fertig, gut für volle Tage. Lachs ganz durchgaren und fürs Kleinkind auf Gräten prüfen.",
+"from": [
+"emmi"
+],
+"first": "2026-11-29",
+"last": "2026-11-29"
+},
+{
+"name": "Nudeln mit Thunfisch",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/nudeln-mit-thunfisch/#wprm-recipe-container-251523",
+"ing": [
+"2 Dosen Thunfisch im eigenen Saft (je 130 g Abtropfgewicht)",
+"400 g Nudeln (z. B. Fusilli)",
+"200 g Schlagsahne",
+"200 ml Vollmilch",
+"100 g Zwiebeln",
+"30 g schwarze Oliven",
+"20 g Butter",
+"3 EL Tomatenmark",
+"2 TL gekörnte Gemüsebrühe",
+"1 Knoblauchzehe",
+"1 Spritzer Zitronensaft"
+],
+"min": 20,
+"wx": "egal",
+"veg": false,
+"tags": [
+"Ernährung|Fisch",
+"Zeit|bis 20 Min",
+"Grundlage|Nudeln",
+"Art|Pfanne",
+"Region|italienisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Thunfisch",
+"Zutaten|Nudel",
+"Zutaten|Tomatenmark",
+"Zutaten|Olive"
+],
+"note": "Vorratsessen aus dem Schrank, schnell und cremig. Fürs Kleinkind die Oliven weglassen oder klein schneiden.",
+"from": [
+"emmi"
+],
+"first": "2026-11-29",
+"last": "2026-11-29"
+},
+{
+"name": "Pfannkuchen-Auflauf mit Schinken und Erbsen",
+"cat": "kinder",
+"source": "lecker.de",
+"link": "https://www.lecker.de/einfaches-blitz-rezept-fuer-die-familie-diesen-pfannkuchen-auflauf-lieben-kinder-133627.html",
+"ing": [
+"2 Pck. feine Pfannkuchen (à 300 g)",
+"200 g TK-Erbsen",
+"30 g Butter",
+"30 g Mehl",
+"250 ml Milch",
+"250 ml Gemüsebrühe",
+"1 Prise geriebene Muskatnuss",
+"10 Scheiben Kochschinken",
+"250 g geriebener Gouda",
+"0,5 Bund Schnittlauch"
+],
+"min": 30,
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|30 Min",
+"Grundlage|Brot/Teig",
+"Art|Auflauf/Ofen",
+"Region|deutsch/bayerisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Pfannkuchen",
+"Zutaten|Kochschinken",
+"Zutaten|Erbse",
+"Zutaten|Gouda"
+],
+"note": "Gerollte Pfannkuchen mit Schinken in heller Soße, mild und weich, das essen Kinder gern. Fürs Kleinkind in Scheiben schneiden, die Brühe salzarm wählen; vegetarisch geht es mit Spinat statt Schinken.",
+"from": [
+"tag"
+],
+"first": "2026-11-29",
+"last": "2026-11-29"
+},
+{
+"name": "Schnelle Möhrensuppe mit Ingwer",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/moehrensuppe-mit-ingwer/#wprm-recipe-container-14613",
+"ing": [
+"700 g Möhren",
+"1 Zwiebel",
+"20 g Ingwer",
+"1 l Gemüsebrühe",
+"100 ml Orangensaft",
+"1 EL mildes Currypulver",
+"2 EL Pflanzenöl",
+"1 TL Honig",
+"1 Prise Cayennepfeffer",
+"1 Handvoll geröstete Erdnüsse",
+"1 Prise Chiliflocken",
+"1 kleine Dose Kokosmilch (ca. 160 ml)",
+"3-4 EL Sahne"
+],
+"min": 35,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Gemüse pur",
+"Art|Suppe",
+"Saison|Herbst",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Möhre",
+"Zutaten|Ingwer",
+"Zutaten|Kokosmilch",
+"Zutaten|Orange"
+],
+"note": "Leichte, sämige Suppe mit Orange und Ingwer. Fürs Kleinkind Cayenne, Chili und die Erdnüsse weglassen.",
+"from": [
+"emmi"
+],
+"first": "2026-11-29",
+"last": "2026-11-29"
+},
+{
+"name": "Schnelle Reispfanne mit Paprika",
+"cat": "schnell",
+"source": "lecker.de",
+"link": "https://www.lecker.de/schnelle-reispfanne-mit-paprika-127584.html",
+"ing": [
+"1 grüne Paprika",
+"1 gelbe Paprika",
+"1 rote Paprika",
+"2 Knoblauchzehen",
+"2 EL Öl",
+"3 EL Tomatenmark",
+"1 TL Paprikapulver",
+"250 g Langkornreis",
+"500 ml Gemüsebrühe",
+"frische Petersilie zum Garnieren"
+],
+"min": 30,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Ernährung|vegan",
+"Zeit|30 Min",
+"Grundlage|Reis",
+"Art|Pfanne",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Reis",
+"Zutaten|Paprika",
+"Zutaten|Tomatenmark"
+],
+"note": "Eine Pfanne, wenige Zutaten, in einer halben Stunde fertig und vegan. Mild und bunt, Reis und weiche Paprika kann das Kleinkind gut selbst löffeln.",
+"from": [
+"tag"
+],
+"first": "2026-11-29",
+"last": "2026-11-29"
+},
+{
+"name": "Steckrüben mit Halloumi",
+"cat": "saisonal",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/steckrueben-mit-halloumi-64123#zutaten",
+"ing": [
+"800 g Steckrüben",
+"15 g Ingwer",
+"1 Bund Frühlingszwiebeln",
+"2 EL Öl",
+"50 g geschälte Mandeln",
+"250 g Halloumi",
+"2 TL Mehl",
+"300 ml Gemüsebrühe"
+],
+"min": 40,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Gemüse pur",
+"Art|Pfanne",
+"Saison|Herbst",
+"Saison|Winter",
+"Zutaten|Steckrübe",
+"Zutaten|Halloumi",
+"Zutaten|Mandel",
+"Zutaten|Frühlingszwiebel"
+],
+"note": "Steckrüben haben jetzt Saison und schmecken mit gegrilltem Halloumi und etwas Ingwer ganz neu. Fürs Kleinkind die Rübenstreifen länger köcheln, bis sie weich sind, und die Mandeln weglassen oder fein hacken; dazu passen Kartoffeln oder Brot.",
+"from": [
+"tag"
+],
+"first": "2026-11-29",
+"last": "2026-11-29"
+},
+{
+"name": "Türkische Frikadellen aus dem Ofen",
+"cat": "exotisch",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/tuerkische-frikadellen-aus-dem-ofen-5339#zutaten",
+"ing": [
+"600 g Rinderhackfleisch",
+"2 Scheiben Toastbrot",
+"1 Zwiebel",
+"2 Knoblauchzehen",
+"1 Bund glatte Petersilie",
+"1 Ei",
+"1 Msp. gemahlener Kreuzkümmel",
+"1 Msp. Zimtpulver",
+"3 große Tomaten",
+"2 Frühlingszwiebeln",
+"2 hellgrüne Spitzpaprikaschoten",
+"600 g festkochende Kartoffeln",
+"40 g Butter",
+"1 EL frische Thymianblättchen",
+"Butter für die Form"
+],
+"min": 85,
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Grundlage|Kartoffeln",
+"Art|Auflauf/Ofen",
+"Region|orientalisch",
+"Familie|kleinkindtauglich",
+"Familie|Gäste",
+"Zutaten|Hackfleisch",
+"Zutaten|Kartoffel",
+"Zutaten|Tomate",
+"Zutaten|Spitzpaprika"
+],
+"note": "Köfte mit Kreuzkümmel und Zimt, mit Kartoffeln und Gemüse in einer Form geschmort, wie in einer türkischen Lokanta. Die Frikadellen ganz durchgaren, dann sind sie fürs Kleinkind ideal zum Selberessen.",
+"from": [
+"tag"
+],
+"first": "2026-11-29",
+"last": "2026-11-29"
 }
 ]
 }
