@@ -1,7 +1,7 @@
 // ---------- Briefkasten „💬 An Claude“ (Florian 28.11.2026: „Ja, so bauen“, Entwurf /mnt/project-files/design/wunsch-an-claude.png) ----------
 // Dritte Seite unter Sammlung (Tab claude). Wünsche liegen in food/ask/<id> {kind,title,page?,pageTab?,link?,by,at,st,wait,msgs:{<mid>:{by:p0|p1|claude,t,at,nav?,link?}},seen:{p0,p1}}.
 // st: neu (wartet aufs Abholen) · abgeholt · rueckfrage · erledigt. wait = Zeitpunkt der letzten Nachricht, die Claude noch nicht hat.
-// Der stündliche Lauf claude.yml im privaten Repo holt Wünsche mit wait ab (anfrage/claude/<id>.json) und schreibt Antworten aus antwort/ zurück. Nichts davon kommt ins öffentliche Repo.
+// Der Lauf claude.yml (einmal täglich abends) im privaten Repo holt Wünsche mit wait ab (anfrage/claude/<id>.json) und schreibt Antworten aus antwort/ zurück. Nichts davon kommt ins öffentliche Repo.
 const CW_KIND=[["idee","💡","Idee"],["fehler","🐞","Fehler"],["frage","❓","Frage"]];
 const CW_ST={neu:["📨","geschickt","st-idee"],abgeholt:["⏳","abgeholt","st-idee"],rueckfrage:["💬","Rückfrage","st-geplant"],erledigt:["✅","erledigt","st-erledigt"]};
 const cwKind=k=>CW_KIND.find(x=>x[0]===k)||CW_KIND[0];
@@ -32,7 +32,7 @@ function renderClaude(){if(S.cwOpen&&!((S.food||{}).ask||{})[S.cwOpen])S.cwOpen=
     ${S.cwLinkOn?`<label class="fld"><span>Link</span><input id="cwlink" inputmode="url" maxlength="400" autocomplete="off" value="${esc(S.cwLink||"")}" placeholder="https://…"></label>`:""}
     <div class="unl">${S.cwLinkOn?"":`<button class="chipbtn neutral" data-act="cwlinkon">🔗 Link</button>`}${fr?`<button class="chipbtn neutral" data-act="cwhere" aria-pressed="${!S.cwHereOff}">📍 Gerade hier: ${esc(fr[1])}</button>`:""}</div>
     <div class="btnrow mt2"><button class="primary mla" data-act="cwsend">Abschicken</button></div></section>`;
-  h+=`<div class="freq mtn1 mb2">„Gerade hier“ merkt sich, von welcher Seite der Wunsch kam. Claude holt neue Wünsche etwa einmal pro Stunde ab (tagsüber), die Antwort steht dann hier.</div>`;
+  h+=`<div class="freq mtn1 mb2">„Gerade hier“ merkt sich, von welcher Seite der Wunsch kam. Claude holt neue Wünsche einmal am Tag ab, abends gegen 20:40 Uhr. Die Antwort steht dann hier.</div>`;
   h+=`<section data-fk="f_cwopen|1" class="card"><div class="section-head"><h2>Offen</h2><span class="freq num">${O.length}</span></div>${O.length?`<ul class="mklist">${O.map(cwRow).join("")}</ul>`:`<div class="freq">Gerade nichts offen.</div>`}</section>`;
   if(D.length)h+=`<section data-fk="f_cwdone|0" class="card"><div class="section-head"><h2>✅ Erledigt</h2><span class="freq num">${D.length}</span></div><ul class="mklist">${D.map(cwRow).join("")}</ul></section>`;
   return h}
@@ -40,7 +40,7 @@ function cwDetail(id){const a=Object.assign({id},S.food.ask[id]),k=cwKind(a.kind
   let h=`<div class="btnrow"><button class="ghost" data-act="cwback">‹ An Claude</button></div><h1 class="mt2">${k[1]} ${esc(a.title)}</h1>
     <div class="freq mtn1 mb2">Von ${esc(cwWho(a.by)||"?")}${a.page?` · Seite ${esc(a.page)}`:""} · ${(CW_ST[a.st]||CW_ST.neu).join(" ").replace(/ st-.*/,"")}</div><div class="cwchat">`;
   h+=L.map(m=>{const me=m.by!=="claude";return `<div class="cwmsg${me?" me":""}">${esc(m.t).replace(/\n/g,"<br>")}${m.link?`<br><a href="${esc(safeLink(m.link))}" target="_blank" rel="noopener">🔗 ${esc(String(m.link).replace(/^https?:\/\/(www\.)?/,"").slice(0,40))}</a>`:""}</div><div class="cwmeta${me?" me":""}">${esc(cwWho(m.by))} · ${esc(cwTime(m.at))}${m.nav?` · <button class="linkish" data-nav="${esc(m.nav)}">Ansehen ›</button>`:""}</div>`}).join("");
-  h+=`</div>${a.wait?`<div class="freq mb2">📨 Wartet aufs Abholen. Claude schaut etwa einmal pro Stunde nach.</div>`:""}
+  h+=`</div>${a.wait?`<div class="freq mb2">📨 Wartet aufs Abholen. Claude schaut abends gegen 20:40 Uhr nach.</div>`:""}
     <label class="fld"><span class="sr">Antworten</span><textarea id="cwre" rows="3" maxlength="2000" placeholder="Antworten …">${esc((S.cwRe||{})[id]||"")}</textarea></label>
     <div class="btnrow"><button class="primary mla" data-cwreply="${esc(id)}">Senden</button></div>
     <div class="reiseact mt3">${a.st==="erledigt"?`<button class="ghost" data-cwst="${esc(id)}|abgeholt">↩ Wieder öffnen</button>`:`<button class="ghost" data-cwst="${esc(id)}|erledigt">✅ Ist erledigt</button>`}<button class="ghost" data-cwdel="${esc(id)}">🗑 Löschen</button></div>`;
