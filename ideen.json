@@ -1,127 +1,114 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "items": [
     {
-      "name": "Süßkartoffeln mit Feta und Grünkohl",
+      "name": "Haferbratlinge auf Möhrenstampf mit Gremolata",
       "cat": "gesund",
       "source": "eatsmarter.de",
-      "link": "https://eatsmarter.de/rezepte/suesskartoffeln-mit-feta-und-gruenkohl-0",
-      "ing": ["1,2 kg Süßkartoffeln (4 kleine)", "250 g Kichererbsen (Dose, abgetropft)", "2 rote Zwiebeln", "3 EL Rotweinessig", "1 TL Honig", "50 g Feta", "2 EL Olivenöl", "0,5 TL Chiliflocken", "100 g junger Grünkohl", "1 Handvoll Rucola", "30 g Kürbiskerne"],
-      "min": 45,
+      "link": "https://eatsmarter.de/rezepte/haferbratlinge-auf-moehrenstampf-mit-gremolata",
+      "ing": ["200 g zarte Haferflocken", "100 g Lauch", "100 g Feta", "0,5 Bund Petersilie", "1 Ei", "2 EL Dinkel-Vollkornmehl", "0,25 TL getrockneter Majoran", "0,25 TL Paprikapulver", "800 g Möhren", "2 Knoblauchzehen", "6 EL Olivenöl", "50 g getrocknete Tomaten", "2 EL Pekannusskerne", "1 Bio-Zitrone", "1 Msp. Zimt"],
+      "min": 35,
       "veg": true,
-      "tags": ["Ernährung|vegetarisch", "Zeit|länger", "Grundlage|Gemüse pur", "Grundlage|Hülsenfrüchte", "Art|Auflauf/Ofen", "Saison|Herbst", "Saison|Winter", "Familie|kleinkindtauglich", "Zutaten|Süßkartoffel", "Zutaten|Grünkohl", "Zutaten|Kichererbse", "Zutaten|Feta"],
-      "note": "Ofen-Süßkartoffeln mit Kichererbsen und Grünkohl, der gerade Saison hat: viele Ballaststoffe und Vitamine. Fürs Kind die Chiliflocken erst am Tisch für die Großen dazugeben."
+      "tags": ["Ernährung|vegetarisch", "Zeit|länger", "Grundlage|Gemüse pur", "Art|Pfanne", "Region|deutsch/bayerisch", "Saison|Herbst", "Saison|Winter", "Familie|kleinkindtauglich", "Zutaten|Haferflocke", "Zutaten|Möhre", "Zutaten|Feta", "Zutaten|Lauch"],
+      "note": "Ballaststoffreiche Bratlinge auf weichem Möhrenstampf, gut mit den Fingern zu essen. Fürs Kleinkind die Pekannüsse in der Gremolata weglassen oder sehr fein mahlen."
     },
     {
-      "name": "Chop Suey mit Hähnchen",
+      "name": "Schnelle Reispfanne mit Paprika",
       "cat": "schnell",
       "source": "lecker.de",
-      "link": "https://www.lecker.de/chop-suey-schnell-wuerzig-koestlich-128787.html",
-      "ing": ["400 g Hähnchenfilet", "6 EL helle Sojasoße (Marinade)", "6 EL Wasser (Marinade)", "1 TL Zucker (Marinade)", "2 EL Speisestärke", "1 Zwiebel", "1 kleine Stange Lauch", "1 Knoblauchzehe", "2 Möhren", "1 rote Paprika", "1 gelbe Paprika", "200 g Brokkoli", "200 g Champignons", "150 g Sojasprossen (Glas)", "2 EL Sesamöl", "100 ml helle Sojasoße (Soße)", "100 ml Wasser (Soße)", "1 TL Zucker (Soße)"],
+      "link": "https://www.lecker.de/schnelle-reispfanne-mit-paprika-127584.html",
+      "ing": ["1 grüne Paprika", "1 gelbe Paprika", "1 rote Paprika", "2 Knoblauchzehen", "2 EL Öl", "3 EL Tomatenmark", "1 TL Paprikapulver", "250 g Langkornreis", "500 ml Gemüsebrühe", "frische Petersilie zum Garnieren"],
       "min": 30,
-      "veg": false,
-      "tags": ["Ernährung|Fleisch", "Zeit|30 Min", "Grundlage|Reis", "Art|Pfanne", "Region|asiatisch", "Familie|kleinkindtauglich", "Zutaten|Hähnchen", "Zutaten|Paprika", "Zutaten|Brokkoli", "Zutaten|Champignon", "Zutaten|Möhre"],
-      "note": "Buntes Wokgemüse mit Hähnchen in 30 Minuten, dazu Reis. Fürs Kind das Sambal weglassen, weniger Sojasoße nehmen und das Hähnchen ganz durchbraten."
+      "veg": true,
+      "tags": ["Ernährung|vegetarisch", "Ernährung|vegan", "Zeit|30 Min", "Grundlage|Reis", "Art|Pfanne", "Familie|kleinkindtauglich", "Familie|Vorkochen/Reste", "Zutaten|Reis", "Zutaten|Paprika", "Zutaten|Tomatenmark"],
+      "note": "Eine Pfanne, wenige Zutaten, in einer halben Stunde fertig und vegan. Mild und bunt, Reis und weiche Paprika kann das Kleinkind gut selbst löffeln."
     },
     {
-      "name": "Quetschkartoffeln mit Kräuterquark",
+      "name": "Pfannkuchen-Auflauf mit Schinken und Erbsen",
       "cat": "kinder",
       "source": "lecker.de",
-      "link": "https://www.lecker.de/quetschkartoffeln-mit-kraeuterquark-128815.html",
-      "ing": ["2 kg kleine Kartoffeln", "3 EL Olivenöl", "3 Zweige Thymian", "500 g Magerquark", "100 g Joghurt", "1 EL Olivenöl (Quark)", "1 Bund Kräuter (z. B. Petersilie, Schnittlauch, Dill)", "1 Spritzer Zitronensaft"],
-      "min": 40,
-      "veg": true,
-      "tags": ["Ernährung|vegetarisch", "Zeit|länger", "Grundlage|Kartoffeln", "Art|Auflauf/Ofen", "Region|deutsch/bayerisch", "Familie|kleinkindtauglich", "Zutaten|Kartoffel", "Zutaten|Quark", "Zutaten|Joghurt"],
-      "note": "Knusprige, platt gedrückte Ofenkartoffeln zum Dippen: Kinder essen sie gut mit den Fingern, und das Quetschen dürfen sie selbst machen. Mild, Salz nach Geschmack erst am Tisch."
-    },
-    {
-      "name": "Makrele mit Wirsing-Pastinaken-Stampf",
-      "cat": "saisonal",
-      "source": "kuechengoetter.de",
-      "link": "https://www.kuechengoetter.de/rezepte/makrele-mit-wirsing-pastinaken-stampf-99218#zutaten",
-      "ing": ["600 g Wirsing", "600 g Pastinaken", "1 TL Kümmel", "40 g Butter", "1 Bund Petersilie", "8 Makrelenfilets mit Haut (à ca. 80 g)", "2 EL Rapsöl"],
+      "link": "https://www.lecker.de/einfaches-blitz-rezept-fuer-die-familie-diesen-pfannkuchen-auflauf-lieben-kinder-133627.html",
+      "ing": ["2 Pck. feine Pfannkuchen (à 300 g)", "200 g TK-Erbsen", "30 g Butter", "30 g Mehl", "250 ml Milch", "250 ml Gemüsebrühe", "1 Prise geriebene Muskatnuss", "10 Scheiben Kochschinken", "250 g geriebener Gouda", "0,5 Bund Schnittlauch"],
       "min": 30,
       "veg": false,
-      "tags": ["Ernährung|Fisch", "Zeit|30 Min", "Grundlage|Gemüse pur", "Art|Pfanne", "Region|deutsch/bayerisch", "Saison|Herbst", "Saison|Winter", "Familie|kleinkindtauglich", "Zutaten|Makrele", "Zutaten|Wirsing", "Zutaten|Pastinake"],
-      "note": "Wirsing und Pastinaken haben jetzt Saison, der weiche Stampf passt gut zum Kleinkind. Die Makrele ganz durchbraten und fürs Kind die Gräten sorgfältig entfernen (Mengen aus dem Rezept für 2 verdoppelt)."
+      "tags": ["Ernährung|Fleisch", "Zeit|30 Min", "Grundlage|Brot/Teig", "Art|Auflauf/Ofen", "Region|deutsch/bayerisch", "Familie|kleinkindtauglich", "Zutaten|Pfannkuchen", "Zutaten|Kochschinken", "Zutaten|Erbse", "Zutaten|Gouda"],
+      "note": "Gerollte Pfannkuchen mit Schinken in heller Soße, mild und weich, das essen Kinder gern. Fürs Kleinkind in Scheiben schneiden, die Brühe salzarm wählen; vegetarisch geht es mit Spinat statt Schinken."
     },
     {
-      "name": "Marokkanische Gemüse-Tajine mit Couscous",
+      "name": "Steckrüben mit Halloumi",
+      "cat": "saisonal",
+      "source": "kuechengoetter.de",
+      "link": "https://www.kuechengoetter.de/rezepte/steckrueben-mit-halloumi-64123#zutaten",
+      "ing": ["800 g Steckrüben", "15 g Ingwer", "1 Bund Frühlingszwiebeln", "2 EL Öl", "50 g geschälte Mandeln", "250 g Halloumi", "2 TL Mehl", "300 ml Gemüsebrühe"],
+      "min": 40,
+      "veg": true,
+      "tags": ["Ernährung|vegetarisch", "Zeit|länger", "Grundlage|Gemüse pur", "Art|Pfanne", "Saison|Herbst", "Saison|Winter", "Zutaten|Steckrübe", "Zutaten|Halloumi", "Zutaten|Mandel", "Zutaten|Frühlingszwiebel"],
+      "note": "Steckrüben haben jetzt Saison und schmecken mit gegrilltem Halloumi und etwas Ingwer ganz neu. Fürs Kleinkind die Rübenstreifen länger köcheln, bis sie weich sind, und die Mandeln weglassen oder fein hacken; dazu passen Kartoffeln oder Brot."
+    },
+    {
+      "name": "Türkische Frikadellen aus dem Ofen",
       "cat": "exotisch",
       "source": "kuechengoetter.de",
-      "link": "https://www.kuechengoetter.de/rezepte/marokkanische-gemuese-tajine-mit-couscous-88005#zutaten",
-      "ing": ["1 rote Zwiebel", "2 Knoblauchzehen", "20 g Ingwer", "6 EL Olivenöl", "2 TL Harissa-Pulver", "0,5 TL Zimt", "1 Dose stückige Tomaten (400 g)", "500 ml Gemüsebrühe", "600 g Auberginen (2 Stück)", "2 Möhren", "100 g getrocknete Aprikosen", "1 Dose Kichererbsen (265 g abgetropft)", "4 Stängel Minze", "200 g Instant-Couscous", "2 EL Zitronensaft"],
-      "min": 30,
-      "veg": true,
-      "tags": ["Ernährung|vegan", "Ernährung|vegetarisch", "Zeit|30 Min", "Grundlage|Hülsenfrüchte", "Art|Eintopf", "Region|orientalisch", "Saison|Herbst", "Saison|Winter", "Familie|Vorkochen/Reste", "Zutaten|Aubergine", "Zutaten|Kichererbse", "Zutaten|Aprikose", "Zutaten|Couscous", "Zutaten|Möhre"],
-      "note": "Echte marokkanische Schmorküche mit Zimt und süßen Aprikosen, wärmend und in 30 Minuten fertig. Harissa ist scharf: erst die Hälfte nehmen oder fürs Kind eine Portion vorher abnehmen."
+      "link": "https://www.kuechengoetter.de/rezepte/tuerkische-frikadellen-aus-dem-ofen-5339#zutaten",
+      "ing": ["600 g Rinderhackfleisch", "2 Scheiben Toastbrot", "1 Zwiebel", "2 Knoblauchzehen", "1 Bund glatte Petersilie", "1 Ei", "1 Msp. gemahlener Kreuzkümmel", "1 Msp. Zimtpulver", "3 große Tomaten", "2 Frühlingszwiebeln", "2 hellgrüne Spitzpaprikaschoten", "600 g festkochende Kartoffeln", "40 g Butter", "1 EL frische Thymianblättchen", "Butter für die Form"],
+      "min": 85,
+      "veg": false,
+      "tags": ["Ernährung|Fleisch", "Zeit|länger", "Grundlage|Kartoffeln", "Art|Auflauf/Ofen", "Region|orientalisch", "Familie|kleinkindtauglich", "Familie|Gäste", "Zutaten|Hackfleisch", "Zutaten|Kartoffel", "Zutaten|Tomate", "Zutaten|Spitzpaprika"],
+      "note": "Köfte mit Kreuzkümmel und Zimt, mit Kartoffeln und Gemüse in einer Form geschmort, wie in einer türkischen Lokanta. Die Frikadellen ganz durchgaren, dann sind sie fürs Kleinkind ideal zum Selberessen."
     }
   ],
   "emmi": [
     {
-      "name": "Kürbislasagne mit Hokkaido-Kürbis",
+      "name": "Nudeln mit Lachs-Sahne-Soße",
       "source": "emmikochteinfach.de",
-      "link": "https://emmikochteinfach.de/kuerbislasagne/#wprm-recipe-container-264522",
-      "ing": ["8 Lasagneplatten (ohne Vorkochen)", "550 g Hokkaido-Fruchtfleisch", "130 g milder Bergkäse", "100 ml Wasser", "15 g Parmesan", "170 g Mozzarella", "1 große Schalotte", "1 Zweig Thymian", "1 Zweig Rosmarin", "1 EL Olivenöl", "0,5 TL gekörnte Gemüsebrühe", "1 Msp. Cayennepfeffer", "350 ml Milch", "15 g Butter", "15 g Mehl", "1 Prise Muskatnuss"],
-      "min": 75,
-      "wx": "kalt",
+      "link": "https://emmikochteinfach.de/nudeln-mit-lachs-sahne-sosse/#wprm-recipe-container-8845",
+      "ing": ["500 g Lachsfilet ohne Haut", "400 g Nudeln (z. B. Tagliatelle)", "300 g Schlagsahne", "20 g Butter", "1-2 EL Tomatenmark", "2 TL gekörnte Gemüsebrühe", "1 EL Pflanzenöl", "1 Spritzer Zitronensaft"],
+      "min": 20,
+      "wx": "egal",
+      "haupt": "Fisch",
+      "art": "pfanne",
+      "veg": false,
+      "tags": ["Ernährung|Fisch", "Zeit|bis 20 Min", "Grundlage|Nudeln", "Art|Pfanne", "Region|italienisch", "Familie|kleinkindtauglich", "Zutaten|Lachs", "Zutaten|Nudel", "Zutaten|Sahne"],
+      "note": "In 20 Minuten fertig, gut für volle Tage. Lachs ganz durchgaren und fürs Kleinkind auf Gräten prüfen."
+    },
+    {
+      "name": "Nudeln mit Thunfisch",
+      "source": "emmikochteinfach.de",
+      "link": "https://emmikochteinfach.de/nudeln-mit-thunfisch/#wprm-recipe-container-251523",
+      "ing": ["2 Dosen Thunfisch im eigenen Saft (je 130 g Abtropfgewicht)", "400 g Nudeln (z. B. Fusilli)", "200 g Schlagsahne", "200 ml Vollmilch", "100 g Zwiebeln", "30 g schwarze Oliven", "20 g Butter", "3 EL Tomatenmark", "2 TL gekörnte Gemüsebrühe", "1 Knoblauchzehe", "1 Spritzer Zitronensaft"],
+      "min": 20,
+      "wx": "egal",
       "haupt": "Nudeln",
+      "art": "pfanne",
+      "veg": false,
+      "tags": ["Ernährung|Fisch", "Zeit|bis 20 Min", "Grundlage|Nudeln", "Art|Pfanne", "Region|italienisch", "Familie|kleinkindtauglich", "Zutaten|Thunfisch", "Zutaten|Nudel", "Zutaten|Tomatenmark", "Zutaten|Olive"],
+      "note": "Vorratsessen aus dem Schrank, schnell und cremig. Fürs Kleinkind die Oliven weglassen oder klein schneiden."
+    },
+    {
+      "name": "Blumenkohlauflauf mit Kartoffeln",
+      "source": "emmikochteinfach.de",
+      "link": "https://emmikochteinfach.de/blumenkohlauflauf-mit-kartoffeln/#wprm-recipe-container-33241",
+      "ing": ["1 kg Blumenkohl", "800 g festkochende Kartoffeln", "200 g Sahne", "150 g junger Gouda", "100 ml Vollmilch", "50 g Parmesan", "1 Zwiebel", "1 Knoblauchzehe", "2 TL Gemüsebrühe", "2 Spritzer Zitronensaft", "1 TL Senf", "1 TL Currypulver", "1 EL Pflanzenöl", "1 EL Butter", "1 Msp. geriebene Muskatnuss"],
+      "min": 45,
+      "wx": "kalt",
+      "haupt": "Kartoffeln",
       "art": "ofen",
       "veg": true,
-      "tags": ["Ernährung|vegetarisch", "Zeit|länger", "Grundlage|Nudeln", "Art|Auflauf/Ofen", "Region|italienisch", "Saison|Herbst", "Familie|kleinkindtauglich", "Familie|Vorkochen/Reste", "Zutaten|Kürbis", "Zutaten|Lasagneplatte", "Zutaten|Bergkäse", "Zutaten|Mozzarella"],
-      "note": "Cremige, wärmende Ofen-Lasagne mit Hokkaido und Béchamel für einen ruhigen Abend. Mengen aus dem Rezept für 6 umgerechnet; den Cayennepfeffer fürs Kind weglassen."
+      "tags": ["Ernährung|vegetarisch", "Zeit|länger", "Grundlage|Kartoffeln", "Art|Auflauf/Ofen", "Region|deutsch/bayerisch", "Saison|Herbst", "Saison|Winter", "Familie|kleinkindtauglich", "Familie|Vorkochen/Reste", "Zutaten|Blumenkohl", "Zutaten|Kartoffel", "Zutaten|Gouda", "Zutaten|Sahne"],
+      "note": "Wärmender Käse-Auflauf für kalte, nasse Tage. Weich und mild, gut fürs Kleinkind."
     },
     {
-      "name": "Rote Linsensuppe mit Kokosmilch",
+      "name": "Schnelle Möhrensuppe mit Ingwer",
       "source": "emmikochteinfach.de",
-      "link": "https://emmikochteinfach.de/rote-linsensuppe-mit-kokosmilch/#wprm-recipe-container-44699",
-      "ing": ["500 ml Gemüsebrühe", "200 g rote Linsen", "2 Möhren (ca. 200 g)", "1 Dose Kokosmilch (400 g)", "1 Dose stückige Tomaten (400 g)", "1 rote Zwiebel", "1 Knoblauchzehe", "20 g Ingwer", "2 EL Pflanzenöl", "2 TL Kurkuma", "1 TL Kreuzkümmel", "0,5 TL Zucker", "0,25 TL Chili, gemahlen", "1 EL Limettensaft"],
+      "link": "https://emmikochteinfach.de/moehrensuppe-mit-ingwer/#wprm-recipe-container-14613",
+      "ing": ["700 g Möhren", "1 Zwiebel", "20 g Ingwer", "1 l Gemüsebrühe", "100 ml Orangensaft", "1 EL mildes Currypulver", "2 EL Pflanzenöl", "1 TL Honig", "1 Prise Cayennepfeffer", "1 Handvoll geröstete Erdnüsse", "1 Prise Chiliflocken", "1 kleine Dose Kokosmilch (ca. 160 ml)", "3-4 EL Sahne"],
       "min": 35,
-      "wx": "kalt",
-      "haupt": "Hülsenfrüchte",
-      "art": "suppe",
-      "veg": true,
-      "tags": ["Ernährung|vegan", "Ernährung|vegetarisch", "Zeit|länger", "Grundlage|Hülsenfrüchte", "Art|Suppe", "Region|orientalisch", "Saison|Herbst", "Saison|Winter", "Familie|kleinkindtauglich", "Familie|Vorkochen/Reste", "Zutaten|Linse", "Zutaten|Kokosmilch", "Zutaten|Möhre", "Zutaten|Tomate"],
-      "note": "Sämige, wärmende Suppe für nasskalte Tage, lässt sich gut vorkochen. Fürs Kind das Chili weglassen; püriert isst sie sich leicht mit dem Löffel."
-    },
-    {
-      "name": "Lauchsalat mit Äpfeln und geräuchertem Forellenfilet",
-      "source": "emmikochteinfach.de",
-      "link": "https://emmikochteinfach.de/lauchsalat-mit-aepfeln-forellenfilet/#wprm-recipe-container-394",
-      "ing": ["2 geräucherte Forellenfilets (Packung)", "3 Stangen Lauch", "2 Äpfel (z. B. Boskop)", "4 EL Rapsöl", "3 EL Weißweinessig", "0,5 Orange (Saft)", "2 EL frisch geriebener Meerrettich", "1 Prise Zucker"],
-      "min": 20,
-      "wx": "warm",
-      "haupt": "Fisch",
-      "art": "salat",
-      "veg": false,
-      "tags": ["Ernährung|Fisch", "Zeit|bis 20 Min", "Grundlage|Gemüse pur", "Art|Salat", "Region|deutsch/bayerisch", "Saison|Herbst", "Saison|Winter", "Zutaten|Lauch", "Zutaten|Apfel", "Zutaten|Forelle"],
-      "note": "Leichter, frischer Winter-Salat in 20 Minuten, dazu Brot. Fürs Kind den Lauch kurz in der Pfanne weich dünsten, den Meerrettich weglassen und die Forelle auf Gräten prüfen."
-    },
-    {
-      "name": "Pilzpfanne mit gerösteten Champignons",
-      "source": "emmikochteinfach.de",
-      "link": "https://emmikochteinfach.de/pilzpfanne/#wprm-recipe-container-265587",
-      "ing": ["500 g braune Champignons", "50 g Zwiebeln", "30 g Butter", "3 Knoblauchzehen", "1 EL Pflanzenöl", "1 EL Schnittlauchröllchen", "0,5 TL Paprikapulver, edelsüß", "200 g Crème fraîche"],
-      "min": 25,
       "wx": "egal",
       "haupt": "Gemüse",
-      "art": "pfanne",
+      "art": "suppe",
       "veg": true,
-      "tags": ["Ernährung|vegetarisch", "Zeit|30 Min", "Grundlage|Gemüse pur", "Art|Pfanne", "Region|deutsch/bayerisch", "Saison|Herbst", "Familie|kleinkindtauglich", "Zutaten|Champignon", "Zutaten|Crème fraîche", "Zutaten|Zwiebel"],
-      "note": "Schnelle Pilzpfanne mit Knoblauch-Dip in 25 Minuten. Als Abendessen mit Brot, Semmelknödeln oder Kartoffeln reichen; fürs Kind die Pilze klein schneiden."
-    },
-    {
-      "name": "Gebratener Reis mit Ei, Gemüse und Hähnchen",
-      "source": "emmikochteinfach.de",
-      "link": "https://emmikochteinfach.de/gebratener-reis-mit-ei-gemuese-haehnchen/#wprm-recipe-container-20952",
-      "ing": ["200 g Langkornreis (oder 450 g gekochter Reis vom Vortag)", "250 g Hähnchenbrustfilet", "150 g Möhren", "100 g TK-Erbsen", "10 g Ingwer", "2 Eier", "2 Knoblauchzehen", "1 Bund Frühlingszwiebeln", "1 Zwiebel", "1 gelbe oder rote Paprika", "1 Peperoni", "5 EL Rapsöl", "1 EL Sesamöl", "2 EL Sojasoße", "2 TL Currypulver", "0,5 TL Kreuzkümmel", "1 Msp. Kurkuma", "1 Limette", "etwas frischer Koriander"],
-      "min": 35,
-      "wx": "egal",
-      "haupt": "Reis",
-      "art": "pfanne",
-      "veg": false,
-      "tags": ["Ernährung|Fleisch", "Zeit|länger", "Grundlage|Reis", "Art|Pfanne", "Region|asiatisch", "Familie|kleinkindtauglich", "Familie|Vorkochen/Reste", "Zutaten|Reis", "Zutaten|Hähnchen", "Zutaten|Ei", "Zutaten|Erbse", "Zutaten|Möhre"],
-      "note": "Bunte Reispfanne, ideal für Reis vom Vortag. Fürs Kind Peperoni und Sambal weglassen, Ei und Hähnchen ganz durchgaren."
+      "tags": ["Ernährung|vegetarisch", "Zeit|länger", "Grundlage|Gemüse pur", "Art|Suppe", "Saison|Herbst", "Saison|Winter", "Familie|kleinkindtauglich", "Familie|Vorkochen/Reste", "Zutaten|Möhre", "Zutaten|Ingwer", "Zutaten|Kokosmilch", "Zutaten|Orange"],
+      "note": "Leichte, sämige Suppe mit Orange und Ingwer. Fürs Kleinkind Cayenne, Chili und die Erdnüsse weglassen."
     }
   ]
 }
