@@ -1,6 +1,6 @@
 {
-"updated": "2026-11-29",
-"n": 146,
+"updated": "2026-11-30",
+"n": 166,
 "items": [
 {
 "name": "Buddha Bowl mit Erdnusssoße",
@@ -5717,6 +5717,801 @@
 ],
 "first": "2026-11-29",
 "last": "2026-11-29"
+},
+{
+"name": "Balsamico-Pilze auf Käse-Polenta",
+"source": "lecker.de",
+"link": "https://www.lecker.de/balsamico-pilze-auf-zarter-kaese-polenta-132325.html",
+"ing": [
+"4 Knoblauchzehen",
+"2 Lorbeerblätter",
+"250 g Polenta (Maisgrieß)",
+"800 g gemischte Pilze (z. B. Champignons, Kräuterseitlinge)",
+"5 EL Balsamico-Essig",
+"2–3 EL Honig",
+"100 g Butter",
+"1 Bund Petersilie",
+"100 g Parmesan"
+],
+"min": 25,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Region|italienisch",
+"Saison|Herbst",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Polenta",
+"Zutaten|Pilz",
+"Zutaten|Parmesan"
+],
+"note": "Weiche, wärmende Polenta mit Pilzen in 25 Minuten; die Polenta ist auch fürs Kleinkind gut zu essen.",
+"from": [
+"woche"
+],
+"first": "2026-11-30",
+"last": "2026-11-30"
+},
+{
+"name": "Cremige Maronen-Pasta mit Frischkäse und Meerrettich",
+"source": "lecker.de",
+"link": "https://www.lecker.de/cremige-maronen-pappardelle-fuer-den-feierabend-79395.html",
+"ing": [
+"500 g Bandnudeln (z. B. Pappardelle)",
+"1 rote Zwiebel",
+"1 EL Öl",
+"200 g Maronen (vakuumiert)",
+"200 g Doppelrahmfrischkäse",
+"1–2 TL Meerrettich (Glas)",
+"3 Stiele Petersilie",
+"4 EL Walnusskerne",
+"1 TL flüssiger Honig"
+],
+"min": 20,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|bis 20 Min",
+"Grundlage|Nudeln",
+"Art|Pfanne",
+"Saison|Winter",
+"Zutaten|Nudel",
+"Zutaten|Maroni",
+"Zutaten|Frischkäse",
+"Zutaten|Walnuss"
+],
+"note": "Winterliche Feierabend-Pasta in 20 Minuten; Walnüsse fürs Kleinkind weglassen, Honig nur ab einem Jahr.",
+"from": [
+"woche"
+],
+"first": "2026-11-30",
+"last": "2026-11-30"
+},
+{
+"name": "Einfache Tomatensuppe mit Sahnehaube",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/einfache-tomatensuppe-fuer-das-ganze-jahr/#wprm-recipe-container-23167",
+"ing": [
+"1,2 kg ganze geschälte Tomaten (3 Dosen)",
+"1 Zwiebel",
+"3 Knoblauchzehen",
+"1 EL Tomatenmark",
+"1 EL Zucker",
+"3 EL Olivenöl",
+"3 Zweige Thymian",
+"2 Lorbeerblätter",
+"1/2 TL Pfefferkörner",
+"100 g Schlagsahne (nach Belieben)",
+"Basilikum"
+],
+"min": 35,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Gemüse pur",
+"Art|Suppe",
+"Region|italienisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Tomate",
+"Zutaten|Zwiebel",
+"Zutaten|Knoblauch"
+],
+"note": "Wärmende Suppe aus Dosentomaten, dazu Brot; mild und kindgerecht.",
+"from": [
+"woche"
+],
+"first": "2026-11-30",
+"last": "2026-11-30"
+},
+{
+"name": "Fischfilet mit Tomaten-Kräuter-Kruste aus dem Ofen",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/fischfilet-mit-tomaten-kraeuter-kruste-21980#zutaten",
+"ing": [
+"50 g weiche Butter",
+"4 Pangasiusfilets (à ca. 120 g)",
+"1 kleines Bund Petersilie",
+"1 kleines Bund Zitronenmelisse",
+"1 Handvoll Kerbel",
+"2 getrocknete Tomaten in Öl",
+"1 Eiweiß",
+"1/2 TL Bio-Zitronenschale",
+"2 EL Semmelbrösel",
+"2 EL Parmesan"
+],
+"min": 40,
+"wx": "warm",
+"veg": false,
+"tags": [
+"Ernährung|Fisch",
+"Zeit|länger",
+"Art|Auflauf/Ofen",
+"Region|italienisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Fisch",
+"Zutaten|Tomate",
+"Zutaten|Petersilie",
+"Zutaten|Parmesan"
+],
+"note": "Leichtes Fischgericht, dazu Reis oder Kartoffeln; die Kruste backt im Ofen ganz durch.",
+"from": [
+"woche"
+],
+"first": "2026-11-30",
+"last": "2026-11-30"
+},
+{
+"name": "Gerstensuppe mit Pastinaken und Apfel",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/gerstensuppe-mit-pastinaken-73186#zutaten",
+"ing": [
+"1 Stange Lauch",
+"1 Pastinake (ca. 200 g)",
+"1 Zwiebel",
+"75 g durchwachsener Räucherspeck",
+"2 EL Butter",
+"1 TL Kümmel (nach Belieben)",
+"100 g Graupen",
+"1,25 l Fleisch- oder Gemüsebrühe",
+"1 großer säuerlicher Apfel",
+"2 TL Zitronensaft",
+"1/2 TL gemahlener Koriander",
+"50 g Sahne"
+],
+"min": 60,
+"wx": "kalt",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Art|Suppe",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Graupe",
+"Zutaten|Pastinake",
+"Zutaten|Lauch",
+"Zutaten|Apfel",
+"Zutaten|Speck"
+],
+"note": "Wärmende Graupensuppe für nasse Tage; ohne Speck auch vegetarisch.",
+"from": [
+"woche"
+],
+"first": "2026-11-30",
+"last": "2026-11-30"
+},
+{
+"name": "Grünkohl-Shakshuka mit Pilzen und Ei",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/gruenkohl-shakshuka-95618#zutaten",
+"ing": [
+"1 kg Grünkohl",
+"500 g Champignons",
+"2 Zwiebeln",
+"2 Knoblauchzehen",
+"2 EL Sonnenblumenöl",
+"8 Eier",
+"Chilipulver (nach Belieben)",
+"2 Vollkornbaguettes"
+],
+"min": 30,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Gemüse pur",
+"Art|Pfanne",
+"Region|orientalisch",
+"Saison|Winter",
+"Zutaten|Grünkohl",
+"Zutaten|Ei",
+"Zutaten|Champignon",
+"Zutaten|Baguette"
+],
+"note": "Leichtes Pfannengericht mit Wintergemüse; die Eier fürs Kleinkind mit Deckel ganz stocken lassen, Chili weglassen.",
+"from": [
+"woche"
+],
+"first": "2026-11-30",
+"last": "2026-11-30"
+},
+{
+"name": "Kartoffel-Möhren-Puffer mit selbst gemachtem Apfelmus",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/kartoffel-moehren-puffer-mit-apfelmus-281#zutaten",
+"ing": [
+"700 g säuerliche Äpfel",
+"70 g Zucker",
+"1 Zimtstange",
+"600 g mehligkochende Kartoffeln",
+"400 g Möhren",
+"1 Ei",
+"4 EL Mehl",
+"Muskat",
+"4 EL Butterschmalz"
+],
+"min": 30,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Kartoffeln",
+"Art|Pfanne",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Kartoffel",
+"Zutaten|Möhre",
+"Zutaten|Apfel"
+],
+"note": "Kinderliebling aus der Pfanne, Puffer gut durchbraten; Apfelmus mit weniger Zucker geht auch.",
+"from": [
+"woche"
+],
+"first": "2026-11-30",
+"last": "2026-11-30"
+},
+{
+"name": "Knusper-Seelachs mit Senfsoße, Kartoffeln und Gemüse",
+"source": "lecker.de",
+"link": "https://www.lecker.de/knusper-seelachs-mit-senfsosse-und-gemuese-64217.html",
+"ing": [
+"1 kg Kartoffeln",
+"500 g Seelachsfilet",
+"1 Ei",
+"3–4 Stiele Petersilie",
+"450 g TK-Buttergemüse",
+"5 EL Butter",
+"20 g Mehl",
+"700 ml Milch",
+"2 EL mittelscharfer Senf",
+"1–2 EL Zitronensaft",
+"150 g Semmelbrösel",
+"2 EL Butterschmalz",
+"Muskat"
+],
+"min": 45,
+"wx": "kalt",
+"veg": false,
+"tags": [
+"Ernährung|Fisch",
+"Zeit|länger",
+"Grundlage|Kartoffeln",
+"Art|Pfanne",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Seelachs",
+"Zutaten|Kartoffel",
+"Zutaten|Senf",
+"Zutaten|Semmelbrösel"
+],
+"note": "Deftiges Fischessen wie bei Oma; Fisch ganz durchbraten und auf Gräten prüfen.",
+"from": [
+"woche"
+],
+"first": "2026-11-30",
+"last": "2026-11-30"
+},
+{
+"name": "Linsenlasagne mit roten Linsen in Tomatensoße",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/linsenlasagne/#wprm-recipe-container-250134",
+"ing": [
+"10–12 Lasagneplatten",
+"530 g stückige Tomaten (Dose)",
+"330 ml Gemüsebrühe",
+"130 g Lauch",
+"130 g Gouda",
+"100 g Möhren",
+"100 g Champignons",
+"1 kleine Zwiebel",
+"80 g rote Linsen",
+"70 g Schmand",
+"3 EL Tomatenmark",
+"1 Knoblauchzehe",
+"2 EL Olivenöl",
+"2 TL italienische Kräuter",
+"1 Prise Zucker",
+"dunkler Balsamico-Essig zum Abschmecken"
+],
+"min": 60,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Nudeln",
+"Art|Auflauf/Ofen",
+"Region|italienisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Linse",
+"Zutaten|Lauch",
+"Zutaten|Möhre",
+"Zutaten|Champignon",
+"Zutaten|Tomate"
+],
+"note": "Vegetarische Lasagne mit versteckten Linsen und Gemüse, mild und gut für Reste.",
+"from": [
+"woche"
+],
+"first": "2026-11-30",
+"last": "2026-11-30"
+},
+{
+"name": "Maultaschen-Pfanne mit Paprika, Pilzen und Schmand",
+"source": "lecker.de",
+"link": "https://www.lecker.de/schnelle-maultaschen-pfanne-31736.html",
+"ing": [
+"530 g Maultaschen (Kühlregal)",
+"330 g Champignons",
+"1 rote Paprika",
+"1 gelbe Paprika",
+"1 Stange Lauch",
+"3 EL Öl",
+"130 ml Gemüsebrühe",
+"1/2 Bund Schnittlauch",
+"130 g Schmand"
+],
+"min": 30,
+"wx": "egal",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|30 Min",
+"Grundlage|Brot/Teig",
+"Art|Pfanne",
+"Region|deutsch/bayerisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Maultasche",
+"Zutaten|Champignon",
+"Zutaten|Paprika",
+"Zutaten|Lauch"
+],
+"note": "Schnelle schwäbische Pfanne aus dem Kühlregal, mild und kindgerecht.",
+"from": [
+"woche"
+],
+"first": "2026-11-30",
+"last": "2026-11-30"
+},
+{
+"name": "Ofenrisotto mit Möhren und getrockneten Tomaten",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/ofenrisotto-mit-moehren/#wprm-recipe-container-4936",
+"ing": [
+"250 g Risottoreis",
+"1 l Gemüsebrühe",
+"350 g Möhren",
+"100 g getrocknete Tomaten in Öl",
+"1 Zwiebel",
+"1 rote Chilischote (nach Belieben)",
+"2 EL Tomatenmark",
+"1–2 Knoblauchzehen",
+"60 g Parmesan",
+"3 EL Olivenöl",
+"1 Spritzer Zitronensaft",
+"Petersilie"
+],
+"min": 40,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Reis",
+"Art|Auflauf/Ofen",
+"Region|italienisch",
+"Saison|Herbst",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Risottoreis",
+"Zutaten|Möhre",
+"Zutaten|Tomate",
+"Zutaten|Parmesan"
+],
+"note": "Risotto ohne Rühren aus dem Ofen; Chili fürs Kleinkind weglassen.",
+"from": [
+"woche"
+],
+"first": "2026-11-30",
+"last": "2026-11-30"
+},
+{
+"name": "Reisauflauf mit Gemüse in Curry-Sahne",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/reisauflauf-mit-gemuese/#wprm-recipe-container-15545",
+"ing": [
+"250 g Reis",
+"500 ml Gemüsebrühe",
+"250 g Sahne",
+"1 Stange Lauch",
+"200 g Möhren",
+"150 g TK-Erbsen",
+"150 g Gouda",
+"50 g Kräuter-Crème-fraîche",
+"50 g Butter",
+"3 Eier",
+"2 EL Rapsöl",
+"1 EL mildes Currypulver",
+"1 Prise Zucker"
+],
+"min": 50,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Reis",
+"Art|Auflauf/Ofen",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Reis",
+"Zutaten|Lauch",
+"Zutaten|Möhre",
+"Zutaten|Erbse",
+"Zutaten|Gouda"
+],
+"note": "Cremiger Auflauf mit viel Gemüse, mildes Curry passt fürs Kleinkind.",
+"from": [
+"woche"
+],
+"first": "2026-11-30",
+"last": "2026-11-30"
+},
+{
+"name": "Reisnudelsuppe mit Pak Choi in Kokosbrühe",
+"source": "lecker.de",
+"link": "https://www.lecker.de/schnelle-reisnudelsuppe-mit-pak-choi-82978.html",
+"ing": [
+"250 g Zuckerschoten",
+"3 Mini-Pak-Choi",
+"250 g Champignons",
+"250 g Reisbandnudeln",
+"2 rote Zwiebeln",
+"3 cm Ingwer",
+"2 EL Öl",
+"1–2 TL rote Currypaste",
+"600 ml Gemüsebrühe",
+"400 ml Kokosmilch",
+"4–6 EL Sojasoße",
+"2–4 EL Limettensaft"
+],
+"min": 30,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Nudeln",
+"Art|Suppe",
+"Region|asiatisch",
+"Zutaten|Reisnudel",
+"Zutaten|Pak Choi",
+"Zutaten|Champignon",
+"Zutaten|Kokosmilch",
+"Zutaten|Zuckerschote"
+],
+"note": "Leichte, schnelle Nudelsuppe; Currypaste sparsam nehmen, dann ist sie mild genug fürs Kleinkind.",
+"from": [
+"woche"
+],
+"first": "2026-11-30",
+"last": "2026-11-30"
+},
+{
+"name": "Rosenkohl-Gratin mit Speck und Käse-Sahne-Guss",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/rosenkohl-gratin-gesund-und-lecker/#wprm-recipe-container-18639",
+"ing": [
+"750 g Rosenkohl",
+"80 g Frühstücksspeck",
+"150 g Sahne",
+"150 g Schmand",
+"3 Eier",
+"1 Spritzer Zitronensaft",
+"50 g Emmentaler",
+"1 EL gehackte Haselnüsse",
+"1 Prise Muskat",
+"3–4 Zweige Thymian"
+],
+"min": 60,
+"wx": "kalt",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Grundlage|Gemüse pur",
+"Art|Auflauf/Ofen",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Zutaten|Rosenkohl",
+"Zutaten|Speck",
+"Zutaten|Ei",
+"Zutaten|Emmentaler"
+],
+"note": "Wärmendes Wintergratin, der Eierguss stockt im Ofen ganz durch; Haselnüsse fürs Kleinkind weglassen.",
+"from": [
+"woche"
+],
+"first": "2026-11-30",
+"last": "2026-11-30"
+},
+{
+"name": "Schnelles rotes Linsen-Dal mit Tomate",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/schnelles-rotes-linsen-dal-45424#zutaten",
+"ing": [
+"2 cm Ingwer",
+"2 Knoblauchzehen",
+"2 EL Erdnussöl",
+"250 g rote Linsen",
+"1 TL gemahlener Kreuzkümmel",
+"2 TL Currypulver",
+"400 ml Gemüsebrühe",
+"200 g passierte Tomaten",
+"1/2 Bund Koriander",
+"2–3 TL Zitronensaft"
+],
+"min": 20,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegan",
+"Zeit|bis 20 Min",
+"Grundlage|Hülsenfrüchte",
+"Region|asiatisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Linse",
+"Zutaten|Tomate",
+"Zutaten|Ingwer"
+],
+"note": "Leicht und in 20 Minuten fertig, dazu Reis oder Fladenbrot; rote Linsen werden weich und sind gut fürs Kleinkind.",
+"from": [
+"woche"
+],
+"first": "2026-11-30",
+"last": "2026-11-30"
+},
+{
+"name": "Schupfnudelpfanne mit Pute und Erbsen in Frischkäsesoße",
+"source": "lecker.de",
+"link": "https://www.lecker.de/schupfnudelpfanne-schneller-teller-76574.html",
+"ing": [
+"600 g Putenbrust",
+"2 EL Öl",
+"500 g Schupfnudeln (Kühlregal)",
+"2 TL Gemüsebrühe (instant)",
+"3 EL Doppelrahmfrischkäse",
+"300 g TK-Erbsen",
+"4 Stiele Minze"
+],
+"min": 25,
+"wx": "egal",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|30 Min",
+"Grundlage|Kartoffeln",
+"Art|Pfanne",
+"Region|deutsch/bayerisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Schupfnudel",
+"Zutaten|Pute",
+"Zutaten|Erbse",
+"Zutaten|Frischkäse"
+],
+"note": "Schnelles Feierabendessen, mild und kindgerecht; Pute ganz durchgaren.",
+"from": [
+"woche"
+],
+"first": "2026-11-30",
+"last": "2026-11-30"
+},
+{
+"name": "Steckrüben-Korma mit Möhren und Erbsen",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/steckrueben-korma-99747#zutaten",
+"ing": [
+"12 cm Ingwer",
+"4 Knoblauchzehen",
+"4 Zwiebeln",
+"12 Kardamomkapseln",
+"2 TL Korianderkörner",
+"8 EL Öl",
+"1 TL gemahlene Kurkuma",
+"Muskat",
+"2 Zimtstangen",
+"1/2 TL Pfeffer",
+"2 EL Cashewmus",
+"1 kg Steckrüben",
+"4 Möhren",
+"4 EL Cashewkerne",
+"1 Bund Koriander",
+"100 g TK-Erbsen",
+"200 ml Hafer-Kochsahne"
+],
+"min": 80,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegan",
+"Zeit|länger",
+"Grundlage|Gemüse pur",
+"Art|Eintopf",
+"Region|asiatisch",
+"Saison|Winter",
+"Familie|Vorkochen/Reste",
+"Zutaten|Steckrübe",
+"Zutaten|Möhre",
+"Zutaten|Erbse",
+"Zutaten|Cashew"
+],
+"note": "Mildes indisches Korma mit Wintergemüse, dazu Reis; Cashewkerne fürs Kleinkind weglassen oder fein mahlen.",
+"from": [
+"woche"
+],
+"first": "2026-11-30",
+"last": "2026-11-30"
+},
+{
+"name": "Winter-Minestrone mit Maronen und weißen Bohnen",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/winter-minestrone-mit-maronen-95966#zutaten",
+"ing": [
+"2 Zwiebeln",
+"2 Knoblauchzehen",
+"400 g Rosenkohl",
+"150 g Möhren",
+"3 EL Olivenöl",
+"400 g stückige Tomaten (Dose)",
+"2 TL getrockneter Oregano",
+"600 ml Gemüsebrühe",
+"200 g gegarte Maronen",
+"1 Dose weiße Bohnen (250 g Abtropfgewicht)",
+"1/2 Bund Petersilie",
+"50 g Parmesan"
+],
+"min": 35,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Hülsenfrüchte",
+"Art|Suppe",
+"Region|italienisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Maroni",
+"Zutaten|Bohne",
+"Zutaten|Rosenkohl",
+"Zutaten|Möhre",
+"Zutaten|Tomate"
+],
+"note": "Sämige Wintersuppe mit Maronen, satt machend und gut vorzukochen.",
+"from": [
+"woche"
+],
+"first": "2026-11-30",
+"last": "2026-11-30"
+},
+{
+"name": "Wintergemüsegratin mit Bergkäse und Senf-Béchamel",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/wintergemuesegratin-15440#zutaten",
+"ing": [
+"2 Schalotten",
+"5 EL Butter",
+"1 Lorbeerblatt",
+"2 EL Mehl",
+"450 ml Milch",
+"200 ml Gemüsebrühe",
+"Muskat",
+"2 EL körniger Senf",
+"1 Msp. Meerrettich (Glas)",
+"150 g Knollensellerie",
+"150 g Möhren",
+"150 g Pastinaken",
+"300 g Steckrübe",
+"400 g festkochende Kartoffeln",
+"1 kleine Stange Lauch",
+"180 g Bergkäse"
+],
+"min": 100,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Kartoffeln",
+"Art|Auflauf/Ofen",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Kartoffel",
+"Zutaten|Steckrübe",
+"Zutaten|Pastinake",
+"Zutaten|Sellerie",
+"Zutaten|Bergkäse"
+],
+"note": "Deftiger Ofen-Auflauf mit allem Wurzelgemüse der Saison; Bergkäse aus pasteurisierter Milch nehmen.",
+"from": [
+"woche"
+],
+"first": "2026-11-30",
+"last": "2026-11-30"
+},
+{
+"name": "Zitronen-Gnocchi mit Hähnchen aus der Pfanne",
+"source": "lecker.de",
+"link": "https://www.lecker.de/zitronen-gnocchi-aus-der-pfanne-127269.html",
+"ing": [
+"600 g Hähnchenfilet",
+"800 g frische Gnocchi (Kühlregal)",
+"3 EL Olivenöl",
+"3 Knoblauchzehen",
+"1 kleine Bio-Zitrone",
+"50 ml süße Chilisoße (nach Belieben)",
+"Chiliflocken (nach Belieben)"
+],
+"min": 30,
+"wx": "egal",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|30 Min",
+"Grundlage|Kartoffeln",
+"Art|Pfanne",
+"Region|italienisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Gnocchi",
+"Zutaten|Hähnchen",
+"Zutaten|Zitrone"
+],
+"note": "Schnelle Pfanne ohne Soße; Hähnchen ganz durchbraten, Chili fürs Kleinkind weglassen.",
+"from": [
+"woche"
+],
+"first": "2026-11-30",
+"last": "2026-11-30"
 }
 ]
 }
