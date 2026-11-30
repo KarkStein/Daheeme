@@ -1,6 +1,6 @@
 {
 "updated": "2026-11-30",
-"n": 166,
+"n": 176,
 "items": [
 {
 "name": "Buddha Bowl mit Erdnusssoße",
@@ -5755,6 +5755,81 @@
 "last": "2026-11-30"
 },
 {
+"name": "Couscous-Pfanne mit Buddha-Gemüse",
+"cat": "schnell",
+"source": "lecker.de",
+"link": "https://www.lecker.de/couscous-pfanne-mit-buddha-gemuese-79298.html",
+"ing": [
+"600 g Spitzkohl",
+"1 Bund Möhren",
+"200 g Couscous",
+"150 g Crème fraîche mit Kräutern",
+"2 EL Öl",
+"1 TL flüssiger Honig",
+"1 Prise gemahlener Koriander",
+"1 Prise gemahlener Kreuzkümmel"
+],
+"min": 25,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Gemüse pur",
+"Art|Pfanne",
+"Region|orientalisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Couscous",
+"Zutaten|Spitzkohl",
+"Zutaten|Möhre",
+"Zutaten|Crème fraîche"
+],
+"note": "In 25 Minuten aus einer Pfanne, mild gewürzt und leicht süß durch Möhren und Honig. Couscous und weich gegarter Kohl sind fürs Kleinkind gut zu essen.",
+"from": [
+"tag"
+],
+"first": "2026-11-30",
+"last": "2026-11-30"
+},
+{
+"name": "Cremige Käsenudeln mit Brokkoli",
+"cat": "kinder",
+"source": "lecker.de",
+"link": "https://www.lecker.de/kaesenudeln-mit-brokkoli-128705.html",
+"ing": [
+"1 Brokkoli",
+"500 g kurze Makkaroni",
+"1 Zwiebel",
+"2 Knoblauchzehen",
+"30 g Butter",
+"20 g Mehl",
+"500 ml Milch",
+"1 Prise Edelsüßpaprika",
+"100 g geriebener Gouda",
+"75 g geriebener Cheddar"
+],
+"min": 30,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Nudeln",
+"Art|Pfanne",
+"Familie|kleinkindtauglich",
+"Zutaten|Nudel",
+"Zutaten|Brokkoli",
+"Zutaten|Gouda",
+"Zutaten|Cheddar",
+"Zutaten|Milch"
+],
+"note": "Mac and Cheese mit Brokkoli: mild, cremig und mit kurzen Nudeln, die Kleinkinder gut mit Gabel oder Fingern essen. Brokkoli ruhig etwas weicher garen.",
+"from": [
+"tag"
+],
+"first": "2026-11-30",
+"last": "2026-11-30"
+},
+{
 "name": "Cremige Maronen-Pasta mit Frischkäse und Meerrettich",
 "source": "lecker.de",
 "link": "https://www.lecker.de/cremige-maronen-pappardelle-fuer-den-feierabend-79395.html",
@@ -5910,6 +5985,46 @@
 "last": "2026-11-30"
 },
 {
+"name": "Graupensuppe mit Rindfleisch wie bei Oma",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/graupensuppe/#wprm-recipe-container-44474",
+"ing": [
+"350 g Suppenfleisch vom Rind",
+"170 g Perlgraupen",
+"170 g Kartoffeln",
+"1 Bund Suppengrün",
+"80 g geräucherter Bauchspeck",
+"130 g Zwiebeln",
+"4 Pfefferkörner",
+"2 Nelken",
+"2 Lorbeerblätter",
+"1 EL Pflanzenöl",
+"10 g krause Petersilie"
+],
+"min": 125,
+"wx": "kalt",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Art|Eintopf",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Graupe",
+"Zutaten|Rindfleisch",
+"Zutaten|Kartoffel",
+"Zutaten|Suppengrün"
+],
+"note": "Klassischer Wintereintopf, der zwei Stunden köchelt, gut fürs Wochenende und zum Vorkochen. Mengen von 6 auf 4 Personen umgerechnet; Nelken und Pfefferkörner vor dem Servieren herausfischen.",
+"from": [
+"emmi"
+],
+"first": "2026-11-30",
+"last": "2026-11-30"
+},
+{
 "name": "Grünkohl-Shakshuka mit Pilzen und Ei",
 "source": "kuechengoetter.de",
 "link": "https://www.kuechengoetter.de/rezepte/gruenkohl-shakshuka-95618#zutaten",
@@ -5941,6 +6056,52 @@
 "note": "Leichtes Pfannengericht mit Wintergemüse; die Eier fürs Kleinkind mit Deckel ganz stocken lassen, Chili weglassen.",
 "from": [
 "woche"
+],
+"first": "2026-11-30",
+"last": "2026-11-30"
+},
+{
+"name": "Indonesisches Nasi Goreng",
+"cat": "exotisch",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/indonesisches-nasi-goreng-1171#zutaten",
+"ing": [
+"1 Bund Frühlingszwiebeln",
+"2 Stangen Staudensellerie",
+"3 Tomaten",
+"1 Knoblauchzehe",
+"1 Stück frischer Ingwer (ca. 2 cm)",
+"1 Stängel Zitronengras",
+"2 frische rote Chilischoten",
+"4 EL Öl",
+"125 ml Gemüse- oder Fleischbrühe",
+"300 g gegartes Fleisch (z. B. Hähnchenbrust, Kochschinken oder Garnelen)",
+"750 g gegarter Duft- oder Basmatireis vom Vortag (aus 400 g Reis)",
+"1 Prise Zimt",
+"1 EL Ketjap manis",
+"1 TL brauner Zucker",
+"1/2 Bund Koriandergrün",
+"2 EL Limettensaft",
+"2 EL helle Sojasauce"
+],
+"min": 30,
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|30 Min",
+"Grundlage|Reis",
+"Art|Pfanne",
+"Region|asiatisch",
+"Familie|Vorkochen/Reste",
+"Zutaten|Reis",
+"Zutaten|Hähnchen",
+"Zutaten|Tomate",
+"Zutaten|Frühlingszwiebel",
+"Zutaten|Ketjap manis"
+],
+"note": "Der indonesische Klassiker: gebratener Reis mit Ketjap manis, Zitronengras und Ingwer, gut für Reis vom Vortag. Die Chilis erst am Ende auf den Tellern der Großen verteilen, dann isst das Kleinkind mit.",
+"from": [
+"tag"
 ],
 "first": "2026-11-30",
 "last": "2026-11-30"
@@ -5983,6 +6144,43 @@
 "last": "2026-11-30"
 },
 {
+"name": "Kichererbsen-Bratlinge mit Möhren und Feta",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/kichererbsen-bratlinge/#wprm-recipe-container-2938",
+"ing": [
+"1 Dose Kichererbsen (265 g Abtropfgewicht)",
+"2 Möhren",
+"20 g Petersilie",
+"150 g Feta",
+"2 Eier",
+"50 g Mehl",
+"1 TL Backpulver oder Speisestärke",
+"Pflanzenöl zum Ausbacken"
+],
+"min": 40,
+"wx": "warm",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Hülsenfrüchte",
+"Art|Pfanne",
+"Region|orientalisch",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Kichererbse",
+"Zutaten|Möhre",
+"Zutaten|Feta",
+"Zutaten|Ei"
+],
+"note": "Leichtes Abendessen: 16 kleine Bratlinge reichen mit Joghurt-Dip und Salat für 4. Ideal zum Selbstessen für das Kleinkind; gut durchbraten, damit das Ei gar ist.",
+"from": [
+"emmi"
+],
+"first": "2026-11-30",
+"last": "2026-11-30"
+},
+{
 "name": "Knusper-Seelachs mit Senfsoße, Kartoffeln und Gemüse",
 "source": "lecker.de",
 "link": "https://www.lecker.de/knusper-seelachs-mit-senfsosse-und-gemuese-64217.html",
@@ -6020,6 +6218,48 @@
 "note": "Deftiges Fischessen wie bei Oma; Fisch ganz durchbraten und auf Gräten prüfen.",
 "from": [
 "woche"
+],
+"first": "2026-11-30",
+"last": "2026-11-30"
+},
+{
+"name": "Kürbis-Curry mit Kokosmilch",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/kuerbis-curry/#wprm-recipe-container-233940",
+"ing": [
+"1 Hokkaidokürbis (ca. 1 kg)",
+"400 ml Kokosmilch",
+"250 ml Gemüsebrühe",
+"1 rote Paprikaschote",
+"1 Möhre",
+"1 Zwiebel",
+"1 Knoblauchzehe",
+"2 EL gelbe Currypaste",
+"1 EL Pflanzenöl",
+"1 TL frisch geriebener Ingwer",
+"1 Spritzer Limettensaft"
+],
+"min": 55,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Ernährung|vegan",
+"Zeit|länger",
+"Grundlage|Gemüse pur",
+"Region|asiatisch",
+"Saison|Herbst",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Kürbis",
+"Zutaten|Kokosmilch",
+"Zutaten|Paprika",
+"Zutaten|Möhre"
+],
+"note": "Wärmendes, cremiges Curry für nasse Tage, dazu Reis. Fürs Kleinkind die milde gelbe Currypaste nehmen und sparsam dosieren.",
+"from": [
+"emmi"
 ],
 "first": "2026-11-30",
 "last": "2026-11-30"
@@ -6146,6 +6386,45 @@
 "note": "Risotto ohne Rühren aus dem Ofen; Chili fürs Kleinkind weglassen.",
 "from": [
 "woche"
+],
+"first": "2026-11-30",
+"last": "2026-11-30"
+},
+{
+"name": "Pastinaken-Rindfleisch-Eintopf mit Kritharaki",
+"cat": "saisonal",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/pastinaken-rindfleisch-eintopf-mit-kritharaki-100781#zutaten",
+"ing": [
+"8 Soft-Tomaten (getrocknet)",
+"500 g Pastinaken",
+"4 Stängel Bohnenkraut",
+"480 g mageres Rindfleisch (z. B. Hüfte)",
+"8 EL Olivenöl",
+"1 l Gemüsebrühe",
+"80 g Kritharaki",
+"12 Stängel Petersilie",
+"2 Knoblauchzehen",
+"2 TL abgeriebene Bio-Zitronenschale"
+],
+"min": 30,
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|30 Min",
+"Grundlage|Nudeln",
+"Art|Eintopf",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Pastinake",
+"Zutaten|Rindfleisch",
+"Zutaten|Kritharaki",
+"Zutaten|Tomate",
+"Zutaten|Petersilie"
+],
+"note": "Pastinaken haben jetzt Hochsaison und machen den Eintopf mild-süß. Das Fleisch köchelt 15 Minuten in der Brühe und ist durchgegart; fürs Kleinkind klein schneiden und die Knoblauch-Petersilie weglassen.",
+"from": [
+"tag"
 ],
 "first": "2026-11-30",
 "last": "2026-11-30"
@@ -6310,6 +6589,45 @@
 "last": "2026-11-30"
 },
 {
+"name": "Schupfnudeln mit Sauerkraut und Speck",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/schupfnudeln-mit-sauerkraut-und-speck/#wprm-recipe-container-43505",
+"ing": [
+"1 kg Schupfnudeln (Kühlregal)",
+"800 g Sauerkraut (fix und fertig)",
+"200 ml Gemüsebrühe",
+"150 g Bauchspeck",
+"50 g Butterschmalz",
+"2 Zwiebeln",
+"1 TL Zucker",
+"1 Prise Muskatnuss",
+"1 Prise gemahlener Kümmel",
+"1 Bund Schnittlauch"
+],
+"min": 25,
+"wx": "kalt",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|30 Min",
+"Grundlage|Kartoffeln",
+"Art|Pfanne",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Schupfnudel",
+"Zutaten|Sauerkraut",
+"Zutaten|Speck",
+"Zutaten|Zwiebel"
+],
+"note": "Deftiges Pfannengericht in 25 Minuten, Mengen von 2 auf 4 Personen verdoppelt. Schupfnudeln sind fürs Kleinkind gut zu greifen, das Sauerkraut mild mit etwas Zucker abschmecken.",
+"from": [
+"emmi"
+],
+"first": "2026-11-30",
+"last": "2026-11-30"
+},
+{
 "name": "Schupfnudelpfanne mit Pute und Erbsen in Frischkäsesoße",
 "source": "lecker.de",
 "link": "https://www.lecker.de/schupfnudelpfanne-schneller-teller-76574.html",
@@ -6340,6 +6658,42 @@
 "note": "Schnelles Feierabendessen, mild und kindgerecht; Pute ganz durchgaren.",
 "from": [
 "woche"
+],
+"first": "2026-11-30",
+"last": "2026-11-30"
+},
+{
+"name": "Spinat-Raviolo Frittata",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/spinat-raviolo-frittata/#wprm-recipe-container-6147",
+"ing": [
+"200 g Spinat-Ravioli (Kühlregal)",
+"6 Eier",
+"15 g Schnittlauch (statt Bärlauch)",
+"2 Frühlingszwiebeln",
+"125 g Mozzarella",
+"40 g Pecorino oder Parmesan",
+"150 ml Sahne",
+"1 EL Butter"
+],
+"min": 30,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Nudeln",
+"Art|Pfanne",
+"Region|italienisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Ei",
+"Zutaten|Ravioli",
+"Zutaten|Mozzarella",
+"Zutaten|Pecorino"
+],
+"note": "Schnelle Frittata mit fertigen Ravioli, in 30 Minuten auf dem Tisch. Die Eier stocken ganz durch; Bärlauch hat jetzt keine Saison, also Schnittlauch nehmen.",
+"from": [
+"emmi"
 ],
 "first": "2026-11-30",
 "last": "2026-11-30"
@@ -6386,6 +6740,50 @@
 "note": "Mildes indisches Korma mit Wintergemüse, dazu Reis; Cashewkerne fürs Kleinkind weglassen oder fein mahlen.",
 "from": [
 "woche"
+],
+"first": "2026-11-30",
+"last": "2026-11-30"
+},
+{
+"name": "Veggie-Lasagne-Eintopf",
+"cat": "gesund",
+"source": "eatsmarter.de",
+"link": "https://eatsmarter.de/rezepte/veggie-lasagne-eintopf",
+"ing": [
+"1 Zwiebel",
+"1 Knoblauchzehe",
+"2 Möhren",
+"1 Pastinake (ca. 200 g)",
+"1 Stange Staudensellerie",
+"2 EL Olivenöl",
+"100 g rote Linsen",
+"800 ml passierte Tomaten",
+"1/4 TL getrockneter Oregano",
+"1/4 TL getrockneter Thymian",
+"8 Lasagneplatten",
+"1 Handvoll Basilikumblätter",
+"125 g Mini-Mozzarellakugeln"
+],
+"min": 30,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Nudeln",
+"Art|Eintopf",
+"Region|italienisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Linse",
+"Zutaten|Pastinake",
+"Zutaten|Möhre",
+"Zutaten|Tomate",
+"Zutaten|Lasagneplatte"
+],
+"note": "Lasagne zum Löffeln mit viel Wintergemüse und roten Linsen, in einer halben Stunde fertig. Fürs Kleinkind die Lasagneplatten klein brechen, dann lässt es sich gut selbst essen.",
+"from": [
+"tag"
 ],
 "first": "2026-11-30",
 "last": "2026-11-30"
