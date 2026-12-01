@@ -1,6 +1,6 @@
 {
-"updated": "2026-11-30",
-"n": 176,
+"updated": "2026-12-01",
+"n": 186,
 "items": [
 {
 "name": "Buddha Bowl mit Erdnusssoße",
@@ -6910,6 +6910,392 @@
 ],
 "first": "2026-11-30",
 "last": "2026-11-30"
+},
+{
+"name": "Blumenkohlsuppe einfach und schnell",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/blumenkohlsuppe/#wprm-recipe-container-34156",
+"ing": [
+"500 g Blumenkohl (geputzt)",
+"1 mehlig kochende Kartoffel",
+"1 Schalotte",
+"1 Knoblauchzehe",
+"40 g Butter",
+"1 l Gemüsebrühe",
+"100 g Sahne",
+"1/2 TL Zitronensaft",
+"1 Msp. Muskatnuss"
+],
+"min": 30,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Gemüse pur",
+"Art|Suppe",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Blumenkohl",
+"Zutaten|Kartoffel",
+"Zutaten|Sahne"
+],
+"note": "Samtige, milde Suppe in 30 Minuten, wärmt und bleibt trotzdem leicht. Kleinkinder mögen sie, mit Brot zum Eintunken.",
+"from": [
+"emmi"
+],
+"first": "2026-12-01",
+"last": "2026-12-01"
+},
+{
+"name": "Bohneneintopf mit grünen Bohnen und Rindfleisch",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/bohneneintopf/#wprm-recipe-container-238971",
+"ing": [
+"500 g grüne Bohnen (auch TK)",
+"300 g mageres Rindfleisch (Suppenfleisch)",
+"250 g festkochende Kartoffeln",
+"75 g durchwachsener Speck",
+"1 kleine Zwiebel (35 g)",
+"1/2 Bund Suppengemüse (100 g Lauch, 110 g Möhren, 80 g Sellerie, etwas Petersilie)",
+"500 ml Rinderfond",
+"3 Pfefferkörner",
+"3 Pimentkörner",
+"1 Lorbeerblatt",
+"1/2 EL Bohnenkraut",
+"1/2 TL Natron",
+"1 EL Pflanzenöl",
+"1 Schuss Weißweinessig"
+],
+"min": 90,
+"wx": "kalt",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Grundlage|Kartoffeln",
+"Art|Eintopf",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|Vorkochen/Reste",
+"Zutaten|Bohne",
+"Zutaten|Rindfleisch",
+"Zutaten|Kartoffel",
+"Zutaten|Speck"
+],
+"note": "Deftiger, wärmender Eintopf, im Winter mit TK-Bohnen; hält sich gut für den nächsten Tag. Mengen vom 8-Personen-Rezept halbiert; fürs Kind das weich gegarte Rindfleisch klein schneiden.",
+"from": [
+"emmi"
+],
+"first": "2026-12-01",
+"last": "2026-12-01"
+},
+{
+"name": "Express-Veggie-Chili mit Bulgur",
+"cat": "schnell",
+"source": "lecker.de",
+"link": "https://www.lecker.de/express-veggie-chili-mit-bulgur-63917.html",
+"ing": [
+"1 Dose weiße Bohnen (425 ml)",
+"1 Dose Kidneybohnen (425 ml)",
+"1 Zwiebel",
+"3 Knoblauchzehen",
+"200 g Staudensellerie",
+"2 rote Paprika",
+"2 rote Chilischoten",
+"4 Stiele Thymian",
+"3 EL Öl",
+"2 Dosen stückige Tomaten (à 425 ml)",
+"150 g Bulgur"
+],
+"min": 30,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Ernährung|vegan",
+"Zeit|30 Min",
+"Grundlage|Hülsenfrüchte",
+"Art|Eintopf",
+"Region|mexikanisch",
+"Saison|Winter",
+"Familie|Vorkochen/Reste",
+"Zutaten|Bohne",
+"Zutaten|Bulgur",
+"Zutaten|Paprika",
+"Zutaten|Tomate"
+],
+"note": "Ein Topf, 30 Minuten, sättigend und wärmend. Für das Kleinkind die Chilischoten weglassen und erst am Tisch für die Großen nachschärfen.",
+"from": [
+"tag"
+],
+"first": "2026-12-01",
+"last": "2026-12-01"
+},
+{
+"name": "Gemüsewaffeln mit Möhre, Zucchini und Paprika",
+"cat": "kinder",
+"source": "lecker.de",
+"link": "https://www.lecker.de/gemuesewaffeln-das-einfache-rezept-128486.html",
+"ing": [
+"2 Möhren (à 80 g)",
+"1 kleine Zucchini (150 g)",
+"1 rote Paprikaschote",
+"2 Eier",
+"200 ml Milch",
+"2 EL Olivenöl",
+"250 g Mehl",
+"2 TL Backpulver",
+"1 Prise Edelsüßpaprika",
+"Öl zum Einfetten"
+],
+"min": 30,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Brot/Teig",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Möhre",
+"Zutaten|Zucchini",
+"Zutaten|Paprika",
+"Zutaten|Ei"
+],
+"note": "Bunte, herzhafte Waffeln zum Selberessen aus der Hand, das Gemüse steckt im Teig. Mit Kräuterquark zum Dippen servieren; der Teig ergibt 8 Waffeln, für hungrige Große lieber 1,5-fach machen.",
+"from": [
+"tag"
+],
+"first": "2026-12-01",
+"last": "2026-12-01"
+},
+{
+"name": "Hähnchenpfanne mit Rosenkohl und Kichererbsen",
+"cat": "saisonal",
+"source": "eatsmarter.de",
+"link": "https://eatsmarter.de/rezepte/haehnchenpfanne-mit-rosenkohl-0",
+"ing": [
+"500 g Rosenkohl",
+"250 g kleine Datteltomaten",
+"100 g geräucherter Putenschinken",
+"500 g Hähnchenbrustfilet (4 Stück)",
+"1 Prise Cayennepfeffer",
+"1 EL Olivenöl",
+"400 ml Gemüsebrühe",
+"200 g Kichererbsen (Dose, abgetropft)",
+"1/2 Bund Petersilie",
+"1 1/2 Bio-Zitronen"
+],
+"min": 45,
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Grundlage|Gemüse pur",
+"Art|Pfanne",
+"Saison|Winter",
+"Saison|Herbst",
+"Familie|kleinkindtauglich",
+"Zutaten|Rosenkohl",
+"Zutaten|Hähnchen",
+"Zutaten|Kichererbse",
+"Zutaten|Tomate"
+],
+"note": "Rosenkohl hat jetzt Hochsaison und wird hier mild geschmort statt bitter. Das Hähnchen schmort 20 Minuten mit und ist sicher durch; den Cayennepfeffer fürs Kind weglassen.",
+"from": [
+"tag"
+],
+"first": "2026-12-01",
+"last": "2026-12-01"
+},
+{
+"name": "Krautfleckerl (das Original)",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/krautfleckerl-das-original/#wprm-recipe-container-43312",
+"ing": [
+"800 g Weißkohl",
+"350 g Fleckerlnudeln oder kurze Bandnudeln",
+"2 Zwiebeln (100 g)",
+"125 ml Gemüsebrühe",
+"50 g Butterschmalz",
+"2 EL brauner Zucker",
+"1 EL Balsamicoessig",
+"1 Prise Kümmel",
+"2 EL Crème fraîche",
+"2 EL gehackte Petersilie"
+],
+"min": 30,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Nudeln",
+"Art|Pfanne",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Weißkohl",
+"Zutaten|Nudel",
+"Zutaten|Zwiebel"
+],
+"note": "Weißkohl hat Saison, karamellisiert wird er mild-süß: deftig, günstig, in 30 Minuten fertig. Kleine Nudeln lassen sich vom Kleinkind gut mit dem Löffel essen.",
+"from": [
+"emmi"
+],
+"first": "2026-12-01",
+"last": "2026-12-01"
+},
+{
+"name": "Lachs mit Pistazienkruste auf Fenchel-Orangen-Gemüse",
+"cat": "gesund",
+"source": "eatsmarter.de",
+"link": "https://eatsmarter.de/rezepte/lachs-mit-pistazienkruste",
+"ing": [
+"4 Lachsfilets (à 150 g)",
+"2 Fenchelknollen (à 250 g)",
+"1 kleine rote Zwiebel",
+"2 Bio-Orangen",
+"2 EL Olivenöl",
+"4 Stiele Thymian",
+"100 g Grana Padano",
+"60 g Pistazienkerne",
+"30 g Vollkorn-Semmelbrösel",
+"1 TL Weißweinessig",
+"1/2 Bund Petersilie"
+],
+"min": 40,
+"veg": false,
+"tags": [
+"Ernährung|Fisch",
+"Zeit|länger",
+"Grundlage|Gemüse pur",
+"Art|Auflauf/Ofen",
+"Saison|Winter",
+"Zutaten|Lachs",
+"Zutaten|Fenchel",
+"Zutaten|Orange",
+"Zutaten|Pistazie"
+],
+"note": "Fisch mit Omega-3, Ofengemüse und Orangen-Vitamin C, wenig Aufwand. Fürs Kleinkind den Lachs ein paar Minuten länger garen, bis er ganz durch ist, und ohne den rohen gehobelten Grana Padano servieren.",
+"from": [
+"tag"
+],
+"first": "2026-12-01",
+"last": "2026-12-01"
+},
+{
+"name": "Modeum Jeon: koreanische Pfannkuchen mit Zucchini, Fisch und Hackfleisch",
+"cat": "exotisch",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/modeum-jeon-koreanische-pfannkuchen-100765#zutaten",
+"ing": [
+"1 Zucchini (300 g)",
+"250 g Kabeljau (oder anderer weißer Seefisch)",
+"200 g Hackfleisch halb/halb",
+"100 g Tofu",
+"150 g Mehl",
+"6 Eier",
+"Öl zum Braten",
+"1/2 TL Zucker",
+"1 EL gehackte Frühlingszwiebeln",
+"1 TL gehackter Knoblauch",
+"1 TL Sesamöl",
+"2 TL Sesamsalz (gerösteter Sesam mit Salz)",
+"2 EL Sojasauce",
+"1 EL Wasser",
+"1 EL Essig",
+"1/2 TL gemahlene Pinienkerne"
+],
+"min": 60,
+"veg": false,
+"tags": [
+"Ernährung|Fisch",
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Art|Pfanne",
+"Region|asiatisch",
+"Familie|kleinkindtauglich",
+"Familie|Gäste",
+"Zutaten|Zucchini",
+"Zutaten|Kabeljau",
+"Zutaten|Hackfleisch",
+"Zutaten|Tofu",
+"Zutaten|Ei"
+],
+"note": "Klassisches koreanisches Festtagsgericht: kleine, in Ei gebratene Happen, dazu Reis und die Soja-Essig-Soße zum Dippen. Mild und gut mit den Fingern zu essen; die Hack-Tofu-Plätzchen ganz durchbraten.",
+"from": [
+"tag"
+],
+"first": "2026-12-01",
+"last": "2026-12-01"
+},
+{
+"name": "Ofen-Lachsfilet mit Sahnemeerrettich-Topping",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/ofen-lachsfilet-mit-sahnemeerrettich/#wprm-recipe-container-4916",
+"ing": [
+"4 Lachsfilets (à 150 bis 200 g)",
+"1 Glas Sahnemeerrettich (135 g)",
+"6 EL Semmelbrösel oder Panko",
+"40 g Butter",
+"Dill zum Servieren"
+],
+"min": 30,
+"wx": "egal",
+"veg": false,
+"tags": [
+"Ernährung|Fisch",
+"Zeit|30 Min",
+"Art|Auflauf/Ofen",
+"Familie|Gäste",
+"Zutaten|Lachs",
+"Zutaten|Meerrettich",
+"Zutaten|Semmelbrösel"
+],
+"note": "Leichtes Ofengericht mit fünf Zutaten, dazu Kartoffeln oder Reis. Das Kinder-Stück nur mit Butterbröseln ohne Meerrettich backen und ganz durchgaren.",
+"from": [
+"emmi"
+],
+"first": "2026-12-01",
+"last": "2026-12-01"
+},
+{
+"name": "Traditionelle Kaspressknödel",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/kaspressknoedel/#wprm-recipe-container-102924",
+"ing": [
+"250 g altbackene Weizenbrötchen (oder Knödelbrot)",
+"200 ml Milch",
+"150 g würziger Bergkäse",
+"30 g Petersilie oder Schnittlauch",
+"2 Eier (L)",
+"1 Zwiebel (60 g)",
+"1 Knoblauchzehe",
+"2,5 EL Butterschmalz",
+"1 Prise Muskatnuss",
+"1 Prise Majoran"
+],
+"min": 25,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Brot/Teig",
+"Art|Pfanne",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Brötchen",
+"Zutaten|Bergkäse",
+"Zutaten|Ei"
+],
+"note": "Aus alten Brötchen gebratene Käseknödel, dazu Krautsalat oder in heißer Brühe. Fürs Kleinkind einen Bergkäse aus pasteurisierter Milch nehmen (viele Bergkäse sind Rohmilch) und die Knödel gut durchbraten.",
+"from": [
+"emmi"
+],
+"first": "2026-12-01",
+"last": "2026-12-01"
 }
 ]
 }
