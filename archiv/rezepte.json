@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-01",
-"n": 186,
+"updated": "2026-12-02",
+"n": 195,
 "items": [
 {
 "name": "Buddha Bowl mit Erdnusssoße",
@@ -7296,6 +7296,381 @@
 ],
 "first": "2026-12-01",
 "last": "2026-12-01"
+},
+{
+"name": "Brokkoli-Nudel-Auflauf",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/brokkoli-nudel-auflauf/#wprm-recipe-container-235000",
+"ing": [
+"430 g Brokkoli",
+"270 g Fusilli",
+"270 ml Gemüsebrühe",
+"130 ml Sahne",
+"70 g Emmentaler",
+"35 g Parmesan (oder vegetarischer Hartkäse)",
+"35 g Zwiebeln",
+"1 kleine Stange Staudensellerie",
+"1 Knoblauchzehe",
+"35 g Butterschmalz",
+"1,5 EL Mehl",
+"1 TL Senf",
+"1 Msp. Muskat"
+],
+"min": 40,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Nudeln",
+"Art|Auflauf/Ofen",
+"Region|italienisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Brokkoli",
+"Zutaten|Nudel",
+"Zutaten|Emmentaler",
+"Zutaten|Sahne"
+],
+"note": "Wärmender, cremiger Auflauf für kalte Tage, Original für 6 Personen auf 4 umgerechnet. Der Käse wird überbacken und ist damit gut durcherhitzt.",
+"from": [
+"emmi"
+],
+"first": "2026-12-02",
+"last": "2026-12-02"
+},
+{
+"name": "Bunte Buchstabensuppe mit Würstchen",
+"cat": "kinder",
+"source": "lecker.de",
+"link": "https://www.lecker.de/bunte-buchstabensuppe-mit-wuerstchen-66485.html",
+"ing": [
+"2 Eier (Gr. M)",
+"2 EL Milch",
+"Muskatnuss",
+"200 g Möhren",
+"1 Kohlrabi (ca. 500 g)",
+"1 Zwiebel",
+"2 EL Öl",
+"1 l Gemüsebrühe",
+"150 g Erbsen",
+"4 Mini-Wiener Würstchen (à ca. 50 g)",
+"100 g Buchstaben-Nudeln",
+"4 Stiele Petersilie"
+],
+"min": 45,
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Grundlage|Nudeln",
+"Art|Suppe",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Möhre",
+"Zutaten|Kohlrabi",
+"Zutaten|Erbse",
+"Zutaten|Würstchen",
+"Zutaten|Buchstabennudel"
+],
+"note": "Mild und bunt, Buchstaben suchen macht Kindern Spaß. Der Eierstich gart im Beutel ganz durch; Würstchen fürs Kleinkind klein schneiden oder für eine vegetarische Suppe weglassen.",
+"from": [
+"tag"
+],
+"first": "2026-12-02",
+"last": "2026-12-02"
+},
+{
+"name": "Erbsenzählertopf plus Turbo-Tofu",
+"cat": "schnell",
+"source": "lecker.de",
+"link": "https://www.lecker.de/erbsenzaehlertopf-plus-turbo-tofu-78505.html",
+"ing": [
+"400 g Tofu",
+"3 EL Speisestärke",
+"2 EL Öl",
+"2 Zwiebeln",
+"1 Stück Ingwer (ca. 2 cm)",
+"1 rote Chilischote",
+"1–2 TL Garam Masala",
+"1/2 TL Kreuzkümmel",
+"400 g TK-Erbsen",
+"200 g Babyspinat",
+"250 g Reis (als Beilage)"
+],
+"min": 30,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Ernährung|vegan",
+"Zeit|30 Min",
+"Grundlage|Reis",
+"Art|Pfanne",
+"Region|asiatisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Tofu",
+"Zutaten|Erbse",
+"Zutaten|Spinat",
+"Zutaten|Reis"
+],
+"note": "In 30 Minuten aus einem Topf, mit knusprigem Tofu und Tiefkühl-Erbsen. Fürs Kleinkind die Chili weglassen oder erst am Tisch zugeben.",
+"from": [
+"tag"
+],
+"first": "2026-12-02",
+"last": "2026-12-02"
+},
+{
+"name": "Japanische Kroketten (Korokke)",
+"cat": "exotisch",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/japanische-kroketten-96826#zutaten",
+"ing": [
+"650 g mehligkochende Kartoffeln",
+"1 Zwiebel",
+"3 Stängel Petersilie",
+"1 EL Butter",
+"150 g gemischtes Hackfleisch",
+"Muskatnuss",
+"3 EL Milch (nach Bedarf)",
+"50 g Mehl",
+"80 g Panko",
+"2 Eier",
+"1 l Frittieröl",
+"200 g Spitzkohl",
+"8 EL Tonkatsu-Sauce"
+],
+"min": 45,
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Grundlage|Kartoffeln",
+"Art|Pfanne",
+"Region|asiatisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Kartoffel",
+"Zutaten|Hackfleisch",
+"Zutaten|Spitzkohl",
+"Zutaten|Panko"
+],
+"note": "Japanischer Alltagsklassiker: knusprige Kartoffel-Hack-Kroketten mit fein geschnittenem Kohl. Das Hack wird vorher durchgebraten; fürs Kleinkind etwas abkühlen lassen und die Tonkatsu-Sauce sparsam nehmen.",
+"from": [
+"tag"
+],
+"first": "2026-12-02",
+"last": "2026-12-02"
+},
+{
+"name": "Knusprige Sellerieschnitzel aus der Pfanne",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/sellerieschnitzel/#wprm-recipe-container-250215",
+"ing": [
+"750 g Knollensellerie",
+"100 g Paniermehl",
+"60 g Mehl",
+"2 Eier (Größe M)",
+"1 EL Senf",
+"1 EL Wasser",
+"60 g Butterschmalz",
+"4 Zitronenscheiben (zum Servieren)"
+],
+"min": 30,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Gemüse pur",
+"Art|Pfanne",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Sellerie",
+"Zutaten|Ei",
+"Zutaten|Paniermehl"
+],
+"note": "Knollensellerie hat jetzt Saison; paniert und goldbraun gebraten ist er in 30 Minuten fertig. Kinder essen die Schnitzel gut mit der Hand, die Panade gart ganz durch.",
+"from": [
+"emmi"
+],
+"first": "2026-12-02",
+"last": "2026-12-02"
+},
+{
+"name": "Kohlsuppe schnell und einfach",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/kohlsuppe/#wprm-recipe-container-37041",
+"ing": [
+"750 ml Gemüsebrühe",
+"500 g Weißkohl",
+"2–3 Stangen Staudensellerie (ca. 125 g)",
+"125 g Möhren",
+"2 kleine Zwiebeln (ca. 75 g)",
+"1 rote Paprikaschote",
+"1 gelbe Paprikaschote",
+"200 g geschälte Tomaten (½ Dose)",
+"1 Stück Ingwer (ca. 8 g)",
+"8 g glatte Petersilie",
+"1,5 EL Rapsöl",
+"½ EL Senf",
+"1 Lorbeerblatt",
+"Cayennepfeffer (nach Geschmack)"
+],
+"min": 40,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Ernährung|vegan",
+"Zeit|länger",
+"Grundlage|Gemüse pur",
+"Art|Suppe",
+"Saison|Herbst",
+"Saison|Winter",
+"Familie|Vorkochen/Reste",
+"Zutaten|Weißkohl",
+"Zutaten|Paprika",
+"Zutaten|Möhre",
+"Zutaten|Sellerie"
+],
+"note": "Leichte Gemüsesuppe mit Kohl der Saison, gut vorzukochen. Fürs Kleinkind den Cayennepfeffer erst am Tisch zugeben.",
+"from": [
+"emmi"
+],
+"first": "2026-12-02",
+"last": "2026-12-02"
+},
+{
+"name": "Pilzragout mit Lauch und Kartoffelpüree",
+"cat": "gesund",
+"source": "eatsmarter.de",
+"link": "https://eatsmarter.de/rezepte/pilzragout-mit-lauch-und-kartoffelpueree-0",
+"ing": [
+"800 g mehligkochende Kartoffeln",
+"2 Stangen Lauch",
+"250 g Champignons",
+"250 g Austernpilze",
+"1 Schalotte",
+"1 Knoblauchzehe",
+"2 EL Rapsöl",
+"1 TL Dinkel-Vollkornmehl",
+"50 ml naturtrüber Apfelsaft",
+"200 ml Kochsahne",
+"200 ml Milch (3,5 % Fett)",
+"1 EL Butter",
+"Muskatnuss",
+"1 Handvoll Kräuter (Petersilie, Schnittlauch)"
+],
+"min": 40,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Kartoffeln",
+"Art|Pfanne",
+"Region|deutsch/bayerisch",
+"Saison|Herbst",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Pilz",
+"Zutaten|Lauch",
+"Zutaten|Kartoffel",
+"Zutaten|Austernpilz"
+],
+"note": "Leichtes, wärmendes Wintergericht mit viel Gemüse und Vollkornmehl. Fürs Kleinkind die Pilze klein schneiden, das Püree mag es meist sowieso.",
+"from": [
+"tag"
+],
+"first": "2026-12-02",
+"last": "2026-12-02"
+},
+{
+"name": "Rotkohlrouladen ohne Fleisch",
+"cat": "saisonal",
+"source": "eatsmarter.de",
+"link": "https://eatsmarter.de/rezepte/rotkohlrouladen-ohne-fleisch",
+"ing": [
+"12 große Rotkohlblätter",
+"20 g getrocknete Steinpilze",
+"150 g Dinkel (Dinkelreis)",
+"1 Zwiebel",
+"1 Möhre (ca. 100 g)",
+"1 Stange Staudensellerie",
+"400 g Champignons",
+"2 Zweige Thymian",
+"5 EL Olivenöl",
+"2 EL Tomatenmark",
+"450 ml Gemüsefond",
+"1 Handvoll Petersilie",
+"100 g Grana Padano (oder pasteurisierter Hartkäse)",
+"2 TL Bio-Zitronenschale",
+"25 g Dinkelmehl Type 1050",
+"400 ml Milch (1,5 % Fett)",
+"Muskatnuss"
+],
+"min": 60,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Gemüse pur",
+"Art|Pfanne",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|Gäste",
+"Zutaten|Rotkohl",
+"Zutaten|Pilz",
+"Zutaten|Dinkel",
+"Zutaten|Möhre"
+],
+"note": "Rotkohl hat jetzt Saison, hier gefüllt mit Pilz-Dinkel-Ragout und heller Soße. Grana Padano ist Rohmilchkäse und kommt zum Teil roh obenauf: fürs Kleinkind einen pasteurisierten Hartkäse nehmen.",
+"from": [
+"tag"
+],
+"first": "2026-12-02",
+"last": "2026-12-02"
+},
+{
+"name": "Schnelle Hackpfanne mit Hörnchennudeln und Gemüse",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/schnelle-hackpfanne-mit-hoernchennudeln-und-gemuese/#wprm-recipe-container-7909",
+"ing": [
+"500 g Rinderhackfleisch (oder Soja-Hack)",
+"250 g Hörnchennudeln",
+"1 l Gemüsebrühe",
+"1 Stange Lauch",
+"300 g rote Paprika",
+"30 g Tomatenmark",
+"2 EL Rapsöl",
+"2 TL Paprikapulver edelsüß",
+"1 Prise Zucker",
+"Crème fraîche und Petersilie (zum Servieren)"
+],
+"min": 25,
+"wx": "kalt",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|30 Min",
+"Grundlage|Nudeln",
+"Art|Pfanne",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Hackfleisch",
+"Zutaten|Nudel",
+"Zutaten|Lauch",
+"Zutaten|Paprika"
+],
+"note": "In 25 Minuten aus einer Pfanne, mild mit edelsüßem Paprika und Lauch. Das Hack ganz durchbraten; mit Soja-Hack wird es vegetarisch.",
+"from": [
+"emmi"
+],
+"first": "2026-12-02",
+"last": "2026-12-02"
 }
 ]
 }
