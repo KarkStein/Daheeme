@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-03",
-"n": 205,
+"updated": "2026-12-04",
+"n": 214,
 "items": [
 {
 "name": "Buddha Bowl mit Erdnusssoße",
@@ -8069,6 +8069,369 @@
 ],
 "first": "2026-12-03",
 "last": "2026-12-03"
+},
+{
+"name": "Brokkoli Suppe – einfach & schnell",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/brokkoli-suppe/#wprm-recipe-container-36205",
+"ing": [
+"500 g Brokkoli",
+"1 l Gemüsebrühe",
+"2 mehligkochende Kartoffeln",
+"2 Zwiebeln",
+"1 Knoblauchzehe",
+"40 g Butter",
+"1 TL Senf",
+"1/2 TL Natron",
+"1/2 TL Zitronensaft",
+"1 Msp. Muskatnuss",
+"Crème fraîche zum Servieren"
+],
+"min": 30,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Gemüse pur",
+"Art|Suppe",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Brokkoli",
+"Zutaten|Kartoffel",
+"Zutaten|Zwiebel"
+],
+"note": "Cremige, wärmende Suppe in 30 Minuten. Mild und püriert, isst das Kleinkind gut mit.",
+"from": [
+"emmi"
+],
+"first": "2026-12-04",
+"last": "2026-12-04"
+},
+{
+"name": "Cremige Hummus-Pasta",
+"cat": "schnell",
+"source": "eatsmarter.de",
+"link": "https://eatsmarter.de/rezepte/cremige-hummus-pasta",
+"ing": [
+"1 Knoblauchzehe",
+"1 Bio-Zitrone",
+"1 EL Tahini",
+"240 g Kichererbsen (Dose, Abtropfgewicht)",
+"1/2 TL gemahlener Kreuzkümmel",
+"1 EL Olivenöl",
+"250 g Kichererbsennudeln (Spirelli)",
+"6 getrocknete Tomaten",
+"2 Handvoll Rucola",
+"1 rote Peperoni"
+],
+"min": 30,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Ernährung|vegan",
+"Zeit|30 Min",
+"Grundlage|Nudeln",
+"Grundlage|Hülsenfrüchte",
+"Art|Pfanne",
+"Region|orientalisch",
+"Zutaten|Kichererbse",
+"Zutaten|Nudel",
+"Zutaten|Tahini",
+"Zutaten|Rucola"
+],
+"note": "Die Soße ist schnell gemixter Hummus, eiweißreich und ohne Kochen. Peperoni erst am Tisch für die Großen dazugeben; wer satter werden will, nimmt 400 g Nudeln.",
+"from": [
+"tag"
+],
+"first": "2026-12-04",
+"last": "2026-12-04"
+},
+{
+"name": "Graupeneintopf mit Steckrüben",
+"cat": "saisonal",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/graupeneintopf-mit-steckrueben-89419#zutaten",
+"ing": [
+"180 g Gerstengraupen",
+"1 kleine Steckrübe",
+"3 kleine Möhren",
+"2 Petersilienwurzeln",
+"100 g Lauch",
+"2 Zwiebeln",
+"2 EL Butter",
+"1 TL Currypulver",
+"1 l Gemüsebrühe",
+"1 Bund Schnittlauch",
+"2 EL körniger Senf"
+],
+"min": 60,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Gemüse pur",
+"Art|Eintopf",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Steckrübe",
+"Zutaten|Graupe",
+"Zutaten|Möhre",
+"Zutaten|Petersilienwurzel",
+"Zutaten|Lauch"
+],
+"note": "Steckrübe, Petersilienwurzel und Lauch haben im Dezember Saison; wärmt und schmeckt am nächsten Tag noch besser. Senf fürs Kleinkind erst am Tisch für die Großen einrühren.",
+"from": [
+"tag"
+],
+"first": "2026-12-04",
+"last": "2026-12-04"
+},
+{
+"name": "Indonesisches Gado Gado",
+"cat": "exotisch",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/gado-gado-95931#zutaten",
+"ing": [
+"1 kg festkochende Kartoffeln",
+"1 TL Zucker",
+"200 g Weißkohl",
+"400 g Schlangenbohnen (oder grüne Bohnen)",
+"200 g Mungobohnensprossen",
+"2 Eier",
+"2 Bio-Limetten",
+"4 Frühlingszwiebeln",
+"3 rote Chilischoten",
+"400 g fester Tofu",
+"400 g Tempeh",
+"2 EL Öl",
+"100 g Krupuk",
+"2 Knoblauchzehen",
+"2 Schalotten",
+"3 cm Ingwer",
+"200 g Erdnusskerne",
+"2 EL Palmzucker (oder brauner Zucker)",
+"2 Kaffir-Limettenblätter",
+"200 g Kokosmilch",
+"50 ml Ketjap manis"
+],
+"min": 60,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Kartoffeln",
+"Region|asiatisch",
+"Familie|Gäste",
+"Zutaten|Kartoffel",
+"Zutaten|Tofu",
+"Zutaten|Tempeh",
+"Zutaten|Erdnuss",
+"Zutaten|Bohne"
+],
+"note": "Javanischer Klassiker: gegartes Gemüse, Tofu, Tempeh und Ei mit Erdnusssoße. Bohnen und Sprossen gut durchgaren (Bohnen 4 Min. blanchieren); Chili getrennt reichen, fürs Kleinkind keine ganzen Erdnüsse.",
+"from": [
+"tag"
+],
+"first": "2026-12-04",
+"last": "2026-12-04"
+},
+{
+"name": "Kartoffeln im Versteck",
+"cat": "kinder",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/kartoffeln-im-versteck-15827#zutaten",
+"ing": [
+"900 g gekochte Pellkartoffeln",
+"2 rote Paprikaschoten",
+"6 Frühlingszwiebeln",
+"3 Eier",
+"250 ml Milch",
+"1 TL süßes Paprikapulver",
+"200 g körniger Frischkäse",
+"5 EL Reibekäse",
+"Fett für die Form"
+],
+"min": 30,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Kartoffeln",
+"Art|Auflauf/Ofen",
+"Familie|kleinkindtauglich",
+"Zutaten|Kartoffel",
+"Zutaten|Paprika",
+"Zutaten|Frischkäse",
+"Zutaten|Ei",
+"Zutaten|Käse"
+],
+"note": "Mildes Kartoffel-Gratin, in dem Paprika und Frühlingszwiebel unter Käse versteckt sind; Kinder können die Stücke gut selbst essen. Eiermilch im Ofen ganz stocken lassen; Pellkartoffeln vom Vortag passen gut.",
+"from": [
+"tag"
+],
+"first": "2026-12-04",
+"last": "2026-12-04"
+},
+{
+"name": "Kürbis-Quiche – herzhaft und vegetarisch",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/kuerbis-quiche/#wprm-recipe-container-245435",
+"ing": [
+"700 g Hokkaido-Kürbis",
+"1 Quiche-Teig aus dem Kühlregal (ca. 300 g)",
+"1 rote Zwiebel",
+"1 rote Peperoni",
+"1 EL Olivenöl",
+"4 Eier",
+"150 g Crème fraîche",
+"150 g Sahne",
+"150 g Bergkäse",
+"1 TL Honig",
+"1 TL getrockneter Thymian",
+"1 Prise Muskatnuss",
+"Walnüsse zum Garnieren (nach Belieben)"
+],
+"min": 50,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Brot/Teig",
+"Art|Auflauf/Ofen",
+"Region|französisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Kürbis",
+"Zutaten|Ei",
+"Zutaten|Bergkäse",
+"Zutaten|Sahne"
+],
+"note": "Lagerkürbis als Quiche, schmeckt auch kalt am nächsten Tag. Eierguss ganz durchbacken; Peperoni und Walnüsse für das Kleinkind weglassen.",
+"from": [
+"emmi"
+],
+"first": "2026-12-04",
+"last": "2026-12-04"
+},
+{
+"name": "Lachs mit Süßkartoffeln und Brokkolini",
+"cat": "gesund",
+"source": "eatsmarter.de",
+"link": "https://eatsmarter.de/rezepte/lachs-mit-suesskartoffeln",
+"ing": [
+"800 g Süßkartoffeln",
+"8 EL Olivenöl",
+"500 g Brokkolini (oder Brokkoli)",
+"2 Bio-Zitronen",
+"600 g Lachsfilet (4 Stücke)",
+"4 EL gehobelte Mandeln"
+],
+"min": 25,
+"veg": false,
+"tags": [
+"Ernährung|Fisch",
+"Zeit|30 Min",
+"Grundlage|Kartoffeln",
+"Art|Auflauf/Ofen",
+"Familie|kleinkindtauglich",
+"Zutaten|Lachs",
+"Zutaten|Süßkartoffel",
+"Zutaten|Brokkoli",
+"Zutaten|Zitrone"
+],
+"note": "Omega-3, Gemüse und Süßkartoffel in 25 Minuten vom Blech. Lachs ganz durchgaren und fürs Kleinkind Gräten prüfen, Mandeln bei ihm weglassen.",
+"from": [
+"tag"
+],
+"first": "2026-12-04",
+"last": "2026-12-04"
+},
+{
+"name": "Omas Gulaschsuppe ungarischer Art",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/omas-gulaschsuppe-ungarischer-art/#wprm-recipe-container-26778",
+"ing": [
+"1,2 l Rinderfond",
+"500 g Rindergulasch",
+"300 g Zwiebeln",
+"300 g festkochende Kartoffeln",
+"150 g Möhren",
+"2 rote Paprikaschoten",
+"1 Knoblauchzehe",
+"50 g Butterschmalz",
+"3 EL Tomatenmark",
+"2 EL Paprikapulver edelsüß",
+"1 TL Zucker",
+"1/2 TL Majoran",
+"1/4 TL Kümmel",
+"2 Lorbeerblätter",
+"1 Spritzer Zitronensaft",
+"Petersilie zum Garnieren"
+],
+"min": 75,
+"wx": "kalt",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Grundlage|Kartoffeln",
+"Art|Suppe",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|Vorkochen/Reste",
+"Zutaten|Rind",
+"Zutaten|Kartoffel",
+"Zutaten|Paprika",
+"Zutaten|Zwiebel"
+],
+"note": "Deftig und wärmend für kalte Abende, lässt sich gut vorkochen. Mit edelsüßem Paprika mild; Cayenne nur für die Großen.",
+"from": [
+"emmi"
+],
+"first": "2026-12-04",
+"last": "2026-12-04"
+},
+{
+"name": "Spaghetti mit Knoblauch, Olivenöl und gerösteten Brotkrumen",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/spaghetti-mit-knoblauch-olivenoel-chili/#wprm-recipe-container-1758",
+"ing": [
+"500 g Spaghetti",
+"200 ml Olivenöl",
+"50 g Blattpetersilie",
+"3 Chilischoten",
+"8 Knoblauchzehen",
+"60 g Parmesan",
+"50 g altbackenes Weißbrot",
+"4 EL Olivenöl zum Rösten",
+"1 EL Zitronensaft (optional)"
+],
+"min": 25,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Nudeln",
+"Art|Pfanne",
+"Region|italienisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Nudel",
+"Zutaten|Knoblauch",
+"Zutaten|Parmesan",
+"Zutaten|Petersilie"
+],
+"note": "Leichtes Feierabend-Essen aus Vorrat in 25 Minuten. Chili erst nach dem Abfüllen der Kinderportion dazugeben.",
+"from": [
+"emmi"
+],
+"first": "2026-12-04",
+"last": "2026-12-04"
 }
 ]
 }
