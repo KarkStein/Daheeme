@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-04",
-"n": 214,
+"updated": "2026-12-05",
+"n": 224,
 "items": [
 {
 "name": "Buddha Bowl mit Erdnusssoße",
@@ -8432,6 +8432,406 @@
 ],
 "first": "2026-12-04",
 "last": "2026-12-04"
+},
+{
+"name": "Bunter Gemüseauflauf ganz einfach",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/bunter-gemueseauflauf-ganz-einfach/#wprm-recipe-container-30700",
+"ing": [
+"700 g festkochende Kartoffeln",
+"300 g Brokkoli",
+"250 g Paprika",
+"3 Möhren (ca. 250 g)",
+"1 Kohlrabi (ca. 300 g)",
+"1 kleine Zucchini (ca. 250 g)",
+"150 g Emmentaler",
+"90 g Parmesan, gerieben",
+"Butter für die Form",
+"400 ml Vollmilch",
+"50 g Sahne",
+"30 g Butter",
+"30 g Mehl",
+"2 Spritzer Zitrone",
+"1 Msp. Muskatnuss"
+],
+"min": 55,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Kartoffeln",
+"Art|Auflauf/Ofen",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Kartoffel",
+"Zutaten|Brokkoli",
+"Zutaten|Möhre",
+"Zutaten|Kohlrabi",
+"Zutaten|Käse"
+],
+"note": "Überbackener Gemüseauflauf mit Béchamel, mild und bei Kindern beliebt. Geht auch mit TK-Gemüse.",
+"from": [
+"emmi"
+],
+"first": "2026-12-05",
+"last": "2026-12-05"
+},
+{
+"name": "Dinkelpfanne mit Grünkohl",
+"cat": "saisonal",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/dinkelpfanne-mit-gruenkohl-101176#zutaten",
+"ing": [
+"2 Zwiebeln",
+"2 Knoblauchzehen",
+"1 Stange Lauch",
+"1 Dose Kichererbsen (ca. 240 g Abtropfgewicht)",
+"2 EL Öl zum Anbraten",
+"250 g Dinkel (ganzes Korn)",
+"100 ml veganer Weißwein",
+"250 ml Gemüsebrühe",
+"50 g Pinienkerne",
+"1 Handvoll Dillspitzen",
+"200 g Grünkohl",
+"Saft von 1 Zitrone"
+],
+"min": 60,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Ernährung|vegan",
+"Zeit|länger",
+"Grundlage|Hülsenfrüchte",
+"Art|Pfanne",
+"Saison|Winter",
+"Familie|Vorkochen/Reste",
+"Zutaten|Grünkohl",
+"Zutaten|Dinkel",
+"Zutaten|Kichererbse",
+"Zutaten|Lauch"
+],
+"note": "Grünkohl und Lauch haben jetzt im Dezember Hochsaison, mit Dinkel und Kichererbsen wird es satt machend. Pinienkerne fürs Kleinkind weglassen oder fein hacken.",
+"from": [
+"tag"
+],
+"first": "2026-12-05",
+"last": "2026-12-05"
+},
+{
+"name": "Erbsensuppe – Omas Klassiker",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/erbsensuppe/#wprm-recipe-container-35630",
+"ing": [
+"1 l Gemüsebrühe",
+"350 g grüne Schälerbsen (getrocknet)",
+"270 g festkochende Kartoffeln",
+"130 g geräucherter Bauchspeck",
+"100 g Kasseler",
+"330 g Suppengemüse (Möhre, Sellerie, Lauch, Petersilie)",
+"1 Zwiebel",
+"1 EL Senf",
+"1 EL Kräuteressig",
+"1 Lorbeerblatt",
+"1 EL Pflanzenöl",
+"1 TL Majoran, getrocknet",
+"4 Wiener Würstchen"
+],
+"min": 75,
+"wx": "kalt",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Grundlage|Hülsenfrüchte",
+"Art|Eintopf",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Familie|gut haltbar",
+"Zutaten|Erbse",
+"Zutaten|Kartoffel",
+"Zutaten|Kasseler",
+"Zutaten|Würstchen"
+],
+"note": "Deftiger Eintopf für nasskalte Tage, Original für 6 Personen auf 4 umgerechnet. Würstchen fürs Kleinkind längs halbieren und klein schneiden.",
+"from": [
+"emmi"
+],
+"first": "2026-12-05",
+"last": "2026-12-05"
+},
+{
+"name": "Frikadellen mit Gemüse",
+"cat": "kinder",
+"source": "eatsmarter.de",
+"link": "https://eatsmarter.de/rezepte/frikadellen-mit-gemuese-0",
+"ing": [
+"4 Rote-Bete-Knollen",
+"3 Möhren",
+"2 rote Paprikaschoten",
+"3 EL Olivenöl",
+"1 TL Koriandersamen",
+"1 Vollkornbrötchen (vom Vortag)",
+"2 Schalotten",
+"3 Knoblauchzehen",
+"600 g Rinderhackfleisch",
+"0,5 TL Ras el-Hanout",
+"2 Msp. Chiliflocken",
+"0,5 Bund Petersilie",
+"1 EL Rapsöl",
+"1 TL schwarzer Sesam"
+],
+"min": 45,
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Grundlage|Gemüse pur",
+"Art|Auflauf/Ofen",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Hackfleisch",
+"Zutaten|Rote Bete",
+"Zutaten|Möhre",
+"Zutaten|Paprika"
+],
+"note": "Frikadellen kann ein Kleinkind gut selbst in die Hand nehmen, das bunte Ofengemüse ist weich und süßlich. Chiliflocken weglassen und die Frikadellen ganz durchbraten.",
+"from": [
+"tag"
+],
+"first": "2026-12-05",
+"last": "2026-12-05"
+},
+{
+"name": "Hähnchen mit Zitrone und Kartoffeln",
+"cat": "gesund",
+"source": "eatsmarter.de",
+"link": "https://eatsmarter.de/rezepte/haehnchen-mit-zitrone-und-kartoffeln",
+"ing": [
+"4 Zweige Rosmarin",
+"800 g festkochende Kartoffeln",
+"4 Möhren (à 100 g)",
+"3 EL Olivenöl",
+"4 Hähnchenbrustfilets (à 150 g)",
+"0,5 Bio-Zitrone (Schale und Saft)",
+"0,5 Bund Petersilie",
+"100 g Grana Padano"
+],
+"min": 40,
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Grundlage|Kartoffeln",
+"Art|Auflauf/Ofen",
+"Region|italienisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Hähnchen",
+"Zutaten|Kartoffel",
+"Zutaten|Möhre",
+"Zutaten|Zitrone"
+],
+"note": "Mageres Hähnchen mit Ofenkartoffeln und Möhren, schlicht und ausgewogen. Hähnchen fürs Kind ganz durchgaren und klein schneiden.",
+"from": [
+"tag"
+],
+"first": "2026-12-05",
+"last": "2026-12-05"
+},
+{
+"name": "Klassische Gemüsesuppe wie bei Oma",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/klassische-gemuesesuppe-wie-bei-oma/#wprm-recipe-container-19146",
+"ing": [
+"500 g festkochende Kartoffeln",
+"400 g Möhren",
+"150 g Kohlrabi",
+"120 g Knollensellerie",
+"1 Stange Lauch",
+"1 Zwiebel",
+"1 Knoblauchzehe",
+"1,5 l Gemüsebrühe",
+"3 EL Butter",
+"1 TL schwarze Pfefferkörner",
+"1 Lorbeerblatt",
+"1 Nelke",
+"1 Wacholderbeere",
+"Muskat",
+"3 EL krause Petersilie, gehackt"
+],
+"min": 45,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Gemüse pur",
+"Art|Suppe",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Kartoffel",
+"Zutaten|Möhre",
+"Zutaten|Lauch",
+"Zutaten|Sellerie"
+],
+"note": "Wärmt an kalten Tagen und ist trotzdem leicht. Ganze Gewürze vor dem Servieren herausfischen.",
+"from": [
+"emmi"
+],
+"first": "2026-12-05",
+"last": "2026-12-05"
+},
+{
+"name": "Libanesischer Auberginen-Bulgur",
+"cat": "exotisch",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/libanesischer-auberginen-bulgur-57950#zutaten",
+"ing": [
+"600 ml Gemüsebrühe",
+"150 g Bulgur",
+"4 kleine rote Zwiebeln",
+"2 große Auberginen (ca. 800 g)",
+"8 Stiele glatte Petersilie",
+"2 EL Olivenöl",
+"40 g Sultaninen",
+"4 TL Aceto balsamico",
+"je 1/2–1 TL Cayennepfeffer, Zimt- und Kurkumapulver",
+"100 g saure Sahne"
+],
+"min": 40,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Gemüse pur",
+"Art|Pfanne",
+"Region|orientalisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Aubergine",
+"Zutaten|Bulgur",
+"Zutaten|Sultanine",
+"Zutaten|Zwiebel"
+],
+"note": "Libanesisch gewürzt mit Zimt und Kurkuma, süßlich durch Sultaninen. Cayennepfeffer für die Kinderportion weglassen und erst am Tisch nachwürzen.",
+"from": [
+"tag"
+],
+"first": "2026-12-05",
+"last": "2026-12-05"
+},
+{
+"name": "Maultaschen Pfanne – schnell & einfach",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/maultaschen-pfanne/#wprm-recipe-container-33766",
+"ing": [
+"5 Eier (Größe M)",
+"400 g Maultaschen aus dem Kühlregal",
+"1 Bund Frühlingszwiebeln",
+"2 EL Butter",
+"1 Msp. schwarzer Pfeffer",
+"Schnittlauch oder Petersilie zum Garnieren"
+],
+"min": 15,
+"wx": "egal",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|bis 20 Min",
+"Grundlage|Nudeln",
+"Art|Pfanne",
+"Region|deutsch/bayerisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Maultasche",
+"Zutaten|Ei",
+"Zutaten|Frühlingszwiebel"
+],
+"note": "In 15 Minuten fertig, ideal für volle Tage. Ei fürs Kind ganz stocken lassen; mit vegetarischen Maultaschen auch fleischlos.",
+"from": [
+"emmi"
+],
+"first": "2026-12-05",
+"last": "2026-12-05"
+},
+{
+"name": "Spaghetti al limone",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/spaghetti-al-limone/#wprm-recipe-container-40479",
+"ing": [
+"500 g Spaghetti",
+"125 g Butter",
+"100 g Sahne",
+"50 g Parmesan",
+"2 Bio-Zitronen",
+"1 Prise Salz"
+],
+"min": 15,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|bis 20 Min",
+"Grundlage|Nudeln",
+"Art|Pfanne",
+"Region|italienisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Spaghetti",
+"Zutaten|Zitrone",
+"Zutaten|Parmesan"
+],
+"note": "Zitronen haben im Winter Saison, frisch und in 15 Minuten fertig. Parmesan ohne Rohmilch wählen, Kinderportion mit weniger Zitronenschale.",
+"from": [
+"emmi"
+],
+"first": "2026-12-05",
+"last": "2026-12-05"
+},
+{
+"name": "Spätzlepfanne mit Rosenkohl",
+"cat": "schnell",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/spaetzlepfanne-mit-rosenkohl-63549#zutaten",
+"ing": [
+"400 g TK-Rosenkohl",
+"400 g Champignons",
+"2 Zwiebeln",
+"2 Knoblauchzehen",
+"2 EL Butter",
+"2 EL Öl",
+"800 g frische Spätzle (Kühlregal)",
+"1 TL Kümmelsamen",
+"100 ml trockener Weißwein",
+"2 TL gekörnte Gemüsebrühe",
+"100 g Sahne"
+],
+"min": 25,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Nudeln",
+"Art|Pfanne",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Spätzle",
+"Zutaten|Rosenkohl",
+"Zutaten|Champignon",
+"Zutaten|Sahne"
+],
+"note": "In 25 Minuten fertig mit Spätzle aus dem Kühlregal, dazu Wintergemüse. Wein gut einkochen lassen oder durch Brühe ersetzen, Rosenkohl fürs Kind vierteln.",
+"from": [
+"tag"
+],
+"first": "2026-12-05",
+"last": "2026-12-05"
 }
 ]
 }
