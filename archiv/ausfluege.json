@@ -1,6 +1,6 @@
 {
-"updated": "2026-11-29",
-"n": 142,
+"updated": "2026-12-06",
+"n": 176,
 "items": [
 {
 "name": "1-Euro-Sonntag im Museum Mensch und Natur",
@@ -303,7 +303,6 @@
 "last": "2026-11-15"
 },
 {
-"run": "woche",
 "name": "Münchner Eiszauber am Stachus",
 "where": "stadt",
 "io": "draussen",
@@ -314,15 +313,18 @@
 ],
 "from": "2026-11-13",
 "to": "2027-01-10",
-"time": "10:30–22 Uhr",
+"time": "täglich ab 10:30 Uhr",
 "place": "Karlsplatz (Stachus)",
-"travel": "🚇 Karlsplatz (S-Bahn, U4/U5, Tram)",
-"price": "Kinder unter 11 im ersten Block (10:30–13 Uhr) 6 €",
-"kid": "vormittags am ruhigsten",
+"travel": "🚇 U4/U5, S-Bahn Karlsplatz",
+"price": "Eintritt und Schlittschuhverleih siehe Veranstalter",
+"kid": "Lauflernhilfen auf dem Eis, Zuschauen geht auch",
+"cafe": true,
+"dur": "kurz",
 "link": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/muenchner-eiszauber",
-"note": "Eislaufen mitten in der Stadt, vormittags günstig und leer.",
+"note": "Eislaufen mitten in der Stadt, gut mit dem Spielplatz im Alten Botanischen Garten.",
+"run": "woche",
 "first": "2026-11-15",
-"last": "2026-11-29"
+"last": "2026-12-06"
 },
 {
 "name": "Pettersson feiert Weihnachten",
@@ -539,7 +541,7 @@
 "link": "https://cvjm-muenchen.org/projekte/indoorspielplatz",
 "note": "Turnhalle zum Toben für die Kleinsten, bis zu den Ferien.",
 "first": "2026-11-19",
-"last": "2026-11-29"
+"last": "2026-12-06"
 },
 {
 "name": "Chiemsee-Kasperl im Kulturzentrum Giesinger Bahnhof",
@@ -584,32 +586,33 @@
 "link": "https://www.kindaling.de/kindertheater-shows/der-chiemsee-kasperl-kommt-wieder-nach-muenchen-laim/muenchen-pasing-obermenzing",
 "note": "Bayerischer Kasperl am Nikolaustag.",
 "first": "2026-11-19",
-"last": "2026-11-29"
+"last": "2026-12-06"
 },
 {
-"run": "woche",
 "name": "Christkindlmarkt am Marienplatz",
 "where": "stadt",
 "io": "draussen",
 "cat": "fest",
 "wx": [
-"schnee",
-"sonne"
+"sonne",
+"schnee"
 ],
 "from": "2026-11-20",
 "to": "2026-12-24",
-"time": "Mo–Sa 10–21, So 10–20 Uhr",
-"place": "Marienplatz und Altstadt",
-"travel": "🚇 U3/U6 oder S-Bahn Marienplatz",
+"time": "Mo–Sa 10–21 Uhr, So 10–20 Uhr",
+"place": "Marienplatz",
+"travel": "🚇 U3/U6, S-Bahn Marienplatz",
 "price": "frei",
 "free": true,
-"kid": "vormittags ruhiger, mit Kinderwagen eng",
-"dur": "kurz",
+"kid": "mit Kinderwagen am Vormittag gut, abends voll",
+"pram": true,
 "cafe": true,
+"dur": "kurz",
 "link": "https://www.muenchen.de/veranstaltungen/muenchner-christkindlmarkt-marienplatz",
-"note": "Der große Klassiker, unter der Woche vormittags am entspanntesten.",
+"note": "Der große Klassiker mit Krippenmarkt, am besten unter der Woche vormittags.",
+"run": "woche",
 "first": "2026-11-19",
-"last": "2026-11-29"
+"last": "2026-12-06"
 },
 {
 "name": "Christkindlmarkt der Lebenshilfe Freising",
@@ -996,28 +999,29 @@
 "last": "2026-11-29"
 },
 {
-"run": "woche",
 "name": "Unterschleißheimer Christkindlmarkt",
 "where": "umland",
-"io": "beides",
+"io": "draussen",
 "cat": "fest",
 "wx": [
-"sonne",
-"schnee"
+"sonne"
 ],
-"from": "2026-12-04",
-"to": "2026-12-06",
+"from": "2026-12-11",
+"to": "2026-12-13",
 "time": "Fr–So 14–21 Uhr",
-"place": "Rathausplatz, Unterschleißheim",
-"travel": "🚆 S1 Unterschleißheim, ca. 25 Min",
+"place": "Rathausplatz Unterschleißheim",
+"travel": "🚆 S1, 25 Min",
 "price": "frei",
 "free": true,
-"kid": "Karussell, Mitmachaktionen, Vorlesen in der Weihnachtswerkstatt",
+"kid": "familiär, Spielzeug und Plätzchen",
+"pram": true,
+"cafe": true,
 "dur": "kurz",
 "link": "https://aktuell.ganz-muenchen.de/christkindlmaerkte-und-weihnachtsmaerkte-im-muenchner-umland-2026/15986/",
-"note": "Familiärer Markt mit Geschichten in einer kleinen Werkstatt.",
+"note": "Lässt sich gut mit der Wunschlaterne im Marionettentheater verbinden.",
+"run": "woche",
 "first": "2026-11-19",
-"last": "2026-11-29"
+"last": "2026-12-06"
 },
 {
 "name": "Weihnachtsdorf in der Residenz mit Märchenwald",
@@ -1155,7 +1159,6 @@
 "last": "2026-11-27"
 },
 {
-"run": "woche",
 "name": "Christkindltram ab Sendlinger Tor",
 "where": "stadt",
 "io": "drinnen",
@@ -1166,38 +1169,42 @@
 ],
 "from": "2026-11-27",
 "to": "2026-12-20",
-"time": "Fr 15:30–19:15, Sa/So 11–19:15 Uhr (letzte Abfahrt), alle 45 Min",
+"time": "Fr–So alle 45 Min, letzte Fahrt 19:15 Uhr",
 "place": "Sendlinger-Tor-Platz",
 "travel": "🚇 U1/U2/U3/U6 Sendlinger Tor",
-"price": "5 €, Kinder unter 6 frei",
-"kid": "30 Minuten Rundfahrt in der geschmückten Tram, Kinderpunsch an Bord",
+"price": "5 €, Kinder 6–14 J. 3 €",
+"kid": "kleine Kinder fahren gratis, Kinderpunsch an Bord",
 "dur": "kurz",
 "link": "https://www.in-muenchen.de/stadtleben/die-christkindltram-faehrt-wieder.html",
-"note": "Trambahnfahren durch die Altstadt, am besten vorher buchen.",
+"note": "30 Minuten Tram-Rundfahrt im Weihnachtslook, warm und trocken.",
+"run": "woche",
 "first": "2026-11-22",
-"last": "2026-11-29"
+"last": "2026-12-06"
 },
 {
-"run": "woche",
 "name": "Haidhauser Weihnachtsmarkt mit Kasperl",
 "where": "stadt",
 "io": "draussen",
 "cat": "fest",
 "wx": [
-"sonne",
-"schnee"
+"sonne"
 ],
-"from": "2026-11-23",
+"from": "2026-11-20",
 "to": "2026-12-24",
-"time": "täglich 11–21 Uhr; Kasperl Mi 11 Uhr, Mo und Fr 15 und 16 Uhr",
+"time": "Kasperl Mo und Fr 15 und 16 Uhr, Mi 11 Uhr; Sa ab 12.12. Kinderschminken",
 "place": "Weißenburger Platz, Haidhausen",
-"travel": "🚆 S-Bahn/U5 Ostbahnhof",
-"kid": "Kasperltheater mehrmals pro Woche",
+"travel": "🚆 S-Bahn Rosenheimer Platz",
+"price": "frei",
+"free": true,
+"kid": "kleiner, ruhiger Markt, gut mit Kinderwagen",
+"pram": true,
+"cafe": true,
 "dur": "kurz",
 "link": "https://www.in-muenchen.de/kids/weihnachtsmarkte-kinderprogramm.html",
-"note": "Kasperl gibt es diese Woche am Montag, Mittwoch und Freitag.",
+"note": "Klassiker für Familien wegen des Kasperltheaters.",
+"run": "woche",
 "first": "2026-11-22",
-"last": "2026-11-29"
+"last": "2026-12-06"
 },
 {
 "name": "Hänsel und Gretel mit Küchengeräten",
@@ -1250,7 +1257,7 @@
 "link": "https://www.kindaling.de/sonstige-veranstaltungen/woechentlicher-indoor-spielplatz/muenchen-trudering-riem",
 "note": "270 Quadratmeter zum Klettern und Hüpfen, jeden Dienstag im Advent.",
 "first": "2026-11-22",
-"last": "2026-11-29"
+"last": "2026-12-06"
 },
 {
 "name": "Kinderlieder zum Mitmachen",
@@ -1530,7 +1537,7 @@
 "link": "https://www.muenchner-stadtbibliothek.de/veranstaltungen/details/bilderbuchkino-46170",
 "note": "Bilderbuchkino mit Basteln danach.",
 "first": "2026-11-27",
-"last": "2026-11-29"
+"last": "2026-12-06"
 },
 {
 "name": "Bilderbuchkino: Drachenstarke Weihnachtsnacht",
@@ -1553,7 +1560,7 @@
 "link": "https://www.muenchner-stadtbibliothek.de/veranstaltungen/details/bilderbuchkino-43997",
 "note": "Weihnachtliches Bilderbuch auf großer Leinwand.",
 "first": "2026-11-27",
-"last": "2026-11-29"
+"last": "2026-12-06"
 },
 {
 "name": "Bilderbuchkino: Lieselotte Weihnachtskuh",
@@ -1574,7 +1581,7 @@
 "link": "https://www.muenchner-stadtbibliothek.de/veranstaltungen/details/bilderbuchkino-45140",
 "note": "Lieselotte kurz vor Heiligabend, zum Warten aufs Christkind.",
 "first": "2026-11-27",
-"last": "2026-11-29"
+"last": "2026-12-06"
 },
 {
 "name": "Bilderbuchkino: Lumpi sucht ein Plätzchen",
@@ -1597,7 +1604,7 @@
 "link": "https://www.muenchner-stadtbibliothek.de/veranstaltungen/details/bilderbuchkino-46722",
 "note": "Kurze Geschichte auf der Leinwand, ohne Anmeldung.",
 "first": "2026-11-27",
-"last": "2026-11-29"
+"last": "2026-12-06"
 },
 {
 "name": "Blutenburger Weihnacht",
@@ -1618,7 +1625,7 @@
 "link": "https://muc-blog.com/veranstaltungen-muenchen-dezember-2026/",
 "note": "Gemütlicher kleiner Schlossmarkt, viel ruhiger als die Innenstadt.",
 "first": "2026-11-27",
-"last": "2026-11-29"
+"last": "2026-12-06"
 },
 {
 "name": "Cavalluna Kids: WinterWünscheLand",
@@ -1641,7 +1648,7 @@
 "link": "https://www.kindaling.de/kindertheater-shows/cavalluna-kids-winterwuenscheland-muenchen-schwabing-freimann/muenchen-schwabing-freimann",
 "note": "Pferde-Wintermärchen in der Halle, ideal für die Ferien.",
 "first": "2026-11-27",
-"last": "2026-11-29"
+"last": "2026-12-06"
 },
 {
 "name": "Chiemsee-Kasperl in Waldperlach",
@@ -1664,7 +1671,7 @@
 "link": "https://www.kindaling.de/kindertheater-shows/der-chiemsee-kasperl-kommt-wieder-nach-muenchen-waldperlach/muenchen-ramersdorf-perlach",
 "note": "Kasperl am dritten Advent im Münchner Osten.",
 "first": "2026-11-27",
-"last": "2026-11-29"
+"last": "2026-12-06"
 },
 {
 "name": "Christkindlmarkt am Kloster Andechs",
@@ -1685,7 +1692,7 @@
 "link": "https://www.mvv-muenchen.de/freizeitideen/ausflugsziele-in-den-landkreisen-des-muenchner-verkehrsverbunds/mvv-christkindlmarkttour/",
 "note": "Markt am Heiligen Berg mit weitem Blick, ein ganzer Ausflug.",
 "first": "2026-11-27",
-"last": "2026-11-29"
+"last": "2026-12-06"
 },
 {
 "name": "Christkindlmarkt im Kloster Schäftlarn",
@@ -1706,7 +1713,7 @@
 "link": "https://www.mvv-muenchen.de/freizeitideen/ausflugsziele-in-den-landkreisen-des-muenchner-verkehrsverbunds/mvv-christkindlmarkttour/",
 "note": "Klostermarkt im Isartal, schön mit Winterspaziergang.",
 "first": "2026-11-27",
-"last": "2026-11-29"
+"last": "2026-12-06"
 },
 {
 "name": "Circus Krone: Weihnachtspremiere",
@@ -1726,7 +1733,7 @@
 "link": "https://muc-blog.com/veranstaltungen-muenchen-dezember-2026/",
 "note": "Am ersten Weihnachtstag beginnt der Winterzirkus.",
 "first": "2026-11-27",
-"last": "2026-11-29"
+"last": "2026-12-06"
 },
 {
 "name": "Ein Engel fällt aus allen Wolken (mini.musik)",
@@ -1749,7 +1756,7 @@
 "link": "https://www.kindaling.de/kinderkonzerte/ein-engel-faellt-aus-allen-wolken/muenchen-thalk-obers-fuerst-forst-solln",
 "note": "Weihnachtliches Kinderkonzert am dritten Advent.",
 "first": "2026-11-27",
-"last": "2026-11-29"
+"last": "2026-12-06"
 },
 {
 "name": "Emmeringer Weihnacht",
@@ -1769,7 +1776,7 @@
 "link": "https://www.mvv-muenchen.de/freizeitideen/ausflugsziele-in-den-landkreisen-des-muenchner-verkehrsverbunds/mvv-christkindlmarkttour/",
 "note": "Kleiner Dorfmarkt im Westen, überschaubar für Kleine.",
 "first": "2026-11-27",
-"last": "2026-11-29"
+"last": "2026-12-06"
 },
 {
 "name": "Familienführung: Sonne, Mond und Kerzenschein",
@@ -1791,7 +1798,7 @@
 "link": "https://www.kindaling.de/sonstige-veranstaltungen/familienfuehrung-sonne-mond-und-kerzenschein/muenchen-maxvorstadt",
 "note": "Lichter und Sterne auf alten Bildern entdecken.",
 "first": "2026-11-27",
-"last": "2026-11-29"
+"last": "2026-12-06"
 },
 {
 "name": "Flohmarkt im Olympiapark",
@@ -1815,7 +1822,7 @@
 "link": "https://muc-blog.com/veranstaltungen-muenchen-dezember-2026/",
 "note": "Großer Flohmarkt an den Adventswochenenden, gut für Spielsachen.",
 "first": "2026-11-27",
-"last": "2026-11-29"
+"last": "2026-12-06"
 },
 {
 "name": "Frau Holle im Theater für Kinder",
@@ -1839,7 +1846,7 @@
 "link": "https://www.kindaling.de/kindertheater-shows/frau-holle-nach-den-gebruedern-grimm/muenchen-maxvorstadt",
 "note": "Das Wintermärchen schlechthin, wenn draußen Schnee fehlt.",
 "first": "2026-11-27",
-"last": "2026-11-29"
+"last": "2026-12-06"
 },
 {
 "name": "Grafrather Christkindlmarkt",
@@ -1859,7 +1866,7 @@
 "link": "https://www.mvv-muenchen.de/freizeitideen/ausflugsziele-in-den-landkreisen-des-muenchner-verkehrsverbunds/mvv-christkindlmarkttour/",
 "note": "Kleiner Dorfmarkt, gut mit Spaziergang an der Amper.",
 "first": "2026-11-27",
-"last": "2026-11-29"
+"last": "2026-12-06"
 },
 {
 "name": "Herrmannsdorfer Weihnachtsmarkt",
@@ -1880,7 +1887,7 @@
 "link": "https://www.mvv-muenchen.de/freizeitideen/ausflugsziele-in-den-landkreisen-des-muenchner-verkehrsverbunds/mvv-christkindlmarkttour/",
 "note": "Hofmarkt auf dem Land, Ausnahme mit Auto.",
 "first": "2026-11-27",
-"last": "2026-11-29"
+"last": "2026-12-06"
 },
 {
 "name": "Herrschinger Weihnachtsmarkt",
@@ -1902,7 +1909,7 @@
 "link": "https://www.mvv-muenchen.de/freizeitideen/ausflugsziele-in-den-landkreisen-des-muenchner-verkehrsverbunds/mvv-christkindlmarkttour/",
 "note": "Weihnachtsmarkt am Seeufer, die S-Bahn hält ganz nah.",
 "first": "2026-11-27",
-"last": "2026-11-29"
+"last": "2026-12-06"
 },
 {
 "name": "Kasperl im Märchenwald der Residenz",
@@ -1925,7 +1932,7 @@
 "link": "https://www.in-muenchen.de/kids/weihnachtsmarkte-kinderprogramm.html",
 "note": "Kasperletheater im Weihnachtsdorf, dazu der Märchenwald.",
 "first": "2026-11-27",
-"last": "2026-11-29"
+"last": "2026-12-06"
 },
 {
 "name": "Kasperletheater im Café Gans am Wasser",
@@ -1949,7 +1956,7 @@
 "link": "https://www.kindaling.de/kindertheater-shows/kasperletheater-3-7-j/muenchen-sendling-westpark",
 "note": "Kasperl am Feuer im Westpark, Eintritt frei.",
 "first": "2026-11-27",
-"last": "2026-11-29"
+"last": "2026-12-06"
 },
 {
 "name": "Kasperletheater im Gans Woanders",
@@ -1972,7 +1979,7 @@
 "link": "https://www.kindaling.de/kindertheater-shows/kasperletheater-4e40902a-07bc-4ba3-be90-d4673a3917d5/muenchen-untergiesing-harlaching",
 "note": "Kostenloser Kasperl auf dem Winterrausch.",
 "first": "2026-11-27",
-"last": "2026-11-29"
+"last": "2026-12-06"
 },
 {
 "name": "Kinderkonzert Tim Mohr fürs Kinderohr",
@@ -2020,7 +2027,7 @@
 "link": "https://www.mvv-muenchen.de/freizeitideen/ausflugsziele-in-den-landkreisen-des-muenchner-verkehrsverbunds/mvv-christkindlmarkttour/",
 "note": "Spaziergang von Krippe zu Krippe, bis Dreikönig.",
 "first": "2026-11-27",
-"last": "2026-11-29"
+"last": "2026-12-06"
 },
 {
 "name": "Kunst und Spiele: Bei den Rittern mit Graf Schack",
@@ -2042,7 +2049,7 @@
 "link": "https://www.kindaling.de/sonstige-veranstaltungen/kunst-und-spiele-bei-den-rittern-mit-graf-schack/altstadt-lehel-schwabing-freimann",
 "note": "Seltenes Museumsangebot genau fürs Kleinkind-Alter.",
 "first": "2026-11-27",
-"last": "2026-11-29"
+"last": "2026-12-06"
 },
 {
 "name": "Musikalisches Bilderbuchkino: Ein Musikmärchen",
@@ -2065,7 +2072,7 @@
 "link": "https://www.muenchner-stadtbibliothek.de/veranstaltungen/details/musikalisches-bilderbuchkino-46088",
 "note": "Bilderbuch mit Live-Musik an einem Samstagvormittag.",
 "first": "2026-11-27",
-"last": "2026-11-29"
+"last": "2026-12-06"
 },
 {
 "name": "Nikolaus am Chinesischen Turm",
@@ -2091,7 +2098,7 @@
 "link": "https://www.in-muenchen.de/kids/weihnachtsmarkte-kinderprogramm.html",
 "note": "Drei Tage Nikolaus-Besuch auf dem Markt im Englischen Garten.",
 "first": "2026-11-27",
-"last": "2026-11-29"
+"last": "2026-12-06"
 },
 {
 "name": "Nikolaus im Tierpark Hellabrunn",
@@ -2115,7 +2122,7 @@
 "link": "https://www.hellabrunn.de/eventdetailseite/nikolaus-kommt-in-den-tierpark-hellabrunn-1",
 "note": "Nikolaus zwischen den Tieren, am besten gleich um 10 Uhr.",
 "first": "2026-11-27",
-"last": "2026-11-29"
+"last": "2026-12-06"
 },
 {
 "name": "Offener Garten im Erlebnisgarten Hösi",
@@ -2137,7 +2144,7 @@
 "link": "https://www.kindaling.de/tiere-natur/offener-garten/hoehenkirchen-siegertsbrunn",
 "note": "Offener Garten am vierten Advent, kostenlos.",
 "first": "2026-11-27",
-"last": "2026-11-29"
+"last": "2026-12-06"
 },
 {
 "name": "Pettersson und Findus feiern Weihnachten",
@@ -2160,7 +2167,7 @@
 "link": "https://www.kindaling.de/kindertheater-shows/kindertheater-pettersson-und-findus-feiern-weihnachten/muenchen-maxvorstadt",
 "note": "Weihnachtsstück mit Pettersson und Findus.",
 "first": "2026-11-27",
-"last": "2026-11-29"
+"last": "2026-12-06"
 },
 {
 "name": "Pianokids im Schloss Nymphenburg",
@@ -2224,7 +2231,7 @@
 "link": "https://www.mvv-muenchen.de/freizeitideen/ausflugsziele-in-den-landkreisen-des-muenchner-verkehrsverbunds/mvv-christkindlmarkttour/",
 "note": "Kleiner Markt nahe am See, schnell mit der S-Bahn.",
 "first": "2026-11-27",
-"last": "2026-11-29"
+"last": "2026-12-06"
 },
 {
 "name": "Stockbrot am Lagerfeuer im Westpark",
@@ -2250,7 +2257,7 @@
 "link": "https://www.kindaling.de/weihnachtsmaerkte/stockbrot-am-lagerfeuer-3-12-j/muenchen-sendling-westpark",
 "note": "Stockbrot über dem Feuer, ein kleines Winter-Abenteuer.",
 "first": "2026-11-27",
-"last": "2026-11-29"
+"last": "2026-12-06"
 },
 {
 "name": "Tanzspaß in der Rumpelkammer",
@@ -2278,7 +2285,7 @@
 "link": "https://www.kindaling.de/weihnachtsmaerkte/tanzspass-in-der-rumpelkammer/muenchen-untergiesing-harlaching",
 "note": "Zweimal die Woche zum Austoben und Tanzen auf dem Winterrausch.",
 "first": "2026-11-27",
-"last": "2026-11-29"
+"last": "2026-12-06"
 },
 {
 "name": "Tölzer Christkindlmarkt",
@@ -2299,7 +2306,7 @@
 "link": "https://www.mvv-muenchen.de/freizeitideen/ausflugsziele-in-den-landkreisen-des-muenchner-verkehrsverbunds/mvv-christkindlmarkttour/",
 "note": "Den ganzen Advent geöffnet, schöne historische Marktstraße.",
 "first": "2026-11-27",
-"last": "2026-11-29"
+"last": "2026-12-06"
 },
 {
 "name": "Vierter Münchner Kinderadvent",
@@ -2322,7 +2329,7 @@
 "link": "https://www.kindaling.de/kinderkonzerte/vierter-muenchner-kinderadvent/muenchen-bogenhausen",
 "note": "Adventliche Volksmusik und Lieder für Kinder in festlichem Saal.",
 "first": "2026-11-27",
-"last": "2026-11-29"
+"last": "2026-12-06"
 },
 {
 "name": "Wasmeiers Weihnachtsmarktl",
@@ -2344,7 +2351,7 @@
 "link": "https://www.mvv-muenchen.de/freizeitideen/ausflugsziele-in-den-landkreisen-des-muenchner-verkehrsverbunds/mvv-christkindlmarkttour/",
 "note": "Advent zwischen alten Höfen im Freilichtmuseum am Schliersee.",
 "first": "2026-11-27",
-"last": "2026-11-29"
+"last": "2026-12-06"
 },
 {
 "name": "We are family: Himmlische Klänge",
@@ -2366,7 +2373,7 @@
 "link": "https://www.kindaling.de/kreatives/we-are-family-himmlische-klaenge/muenchen-maxvorstadt",
 "note": "Offener Mitmach-Familientag im Museum am dritten Advent.",
 "first": "2026-11-27",
-"last": "2026-11-29"
+"last": "2026-12-06"
 },
 {
 "name": "Weihnachts-Babykonzert",
@@ -2388,7 +2395,7 @@
 "link": "https://www.kindaling.de/kinderkonzerte/weihnachts-babykonzert-muenchen-kulturhaus-milbertshofen/muenchen-schwabing-west",
 "note": "Weihnachtliches Konzert extra für die Kleinsten.",
 "first": "2026-11-27",
-"last": "2026-11-29"
+"last": "2026-12-06"
 },
 {
 "name": "WeihnachtsMacherei mit Nikolaus und Eisstock",
@@ -2411,7 +2418,7 @@
 "link": "https://www.kindaling.de/weihnachtsmaerkte/weihnachtsmacherei-weihnachtsmarkt-mit-nikolaus-und-eisstock/muenchen-berg-am-laim",
 "note": "Weihnachtsmarkt in der Macherei mit Nikolaus und Eisstock.",
 "first": "2026-11-27",
-"last": "2026-11-29"
+"last": "2026-12-06"
 },
 {
 "name": "Weihnachtsshow Lightfall im Pepe Dome",
@@ -2459,7 +2466,7 @@
 "link": "https://www.in-muenchen.de/kids/weihnachtsmarkte-kinderprogramm.html",
 "note": "Alternativer Wintermarkt mit Kasperl, Basteln und Tanzen für Kinder.",
 "first": "2026-11-27",
-"last": "2026-11-29"
+"last": "2026-12-06"
 },
 {
 "name": "Winterzauber Holzkirchen",
@@ -2480,7 +2487,7 @@
 "link": "https://www.mvv-muenchen.de/freizeitideen/ausflugsziele-in-den-landkreisen-des-muenchner-verkehrsverbunds/mvv-christkindlmarkttour/",
 "note": "Marktplatz-Markt am dritten Advent, schnell erreichbar.",
 "first": "2026-11-27",
-"last": "2026-11-29"
+"last": "2026-12-06"
 },
 {
 "name": "Winterzauber und Herzlmarkt in der Neuen Ziegelei",
@@ -2499,7 +2506,7 @@
 "link": "https://muc-blog.com/veranstaltungen-muenchen-dezember-2026/",
 "note": "Kleiner Nachbarschafts-Markt am Nikolaustag im Prinz-Eugen-Park.",
 "first": "2026-11-27",
-"last": "2026-11-29"
+"last": "2026-12-06"
 },
 {
 "run": "woche",
@@ -3172,6 +3179,811 @@
 "note": "Gemütliches Weihnachtsbasteln am Montagnachmittag.",
 "first": "2026-11-29",
 "last": "2026-11-29"
+},
+{
+"name": "Adventssingen mit Engel und Reh",
+"where": "stadt",
+"io": "drinnen",
+"cat": "musik",
+"wx": [
+"regen",
+"schnee"
+],
+"date": "2026-12-12",
+"time": "15:30 Uhr",
+"place": "Prinzregententheater, Gartensaal",
+"travel": "🚇 U4 Prinzregentenplatz",
+"price": "frei, Einlasskarte nötig (auch vor Ort)",
+"free": true,
+"age": 3,
+"kid": "für 3 bis 10 Jahre, Kaffee und Kuchen für Eltern",
+"cafe": true,
+"dur": "kurz",
+"link": "https://www.in-muenchen.de/events/adventssingen-mit-engel-und-reh.html",
+"note": "Studierende der Theaterakademie singen als Figuren Winterlieder mit den Kindern.",
+"run": "woche",
+"first": "2026-12-06",
+"last": "2026-12-06"
+},
+{
+"name": "Augsburger Christkindlesmarkt",
+"where": "umland",
+"io": "draussen",
+"cat": "fest",
+"wx": [
+"sonne",
+"schnee"
+],
+"from": "2026-11-23",
+"to": "2026-12-24",
+"time": "So–Do 10–20, Fr/Sa 10–21:30 Uhr",
+"place": "Rathausplatz Augsburg",
+"travel": "🚆 RE/RB Augsburg, 35–45 Min",
+"price": "frei",
+"free": true,
+"kid": "Engelesspiel am Rathaus, Kinderkarussells",
+"pram": true,
+"cafe": true,
+"dur": "halb",
+"link": "https://aktuell.ganz-muenchen.de/christkindlmaerkte-und-weihnachtsmaerkte-im-muenchner-umland-2026/15986/",
+"note": "Einer der ältesten Märkte, schnell mit dem Zug erreichbar.",
+"run": "woche",
+"first": "2026-12-06",
+"last": "2026-12-06"
+},
+{
+"name": "BilderBuchZeit: Vorlesen und mitmachen",
+"where": "stadt",
+"io": "drinnen",
+"cat": "kinder",
+"wx": [
+"regen"
+],
+"date": "2026-12-14",
+"time": "15:30 Uhr",
+"place": "Stadtbibliothek im HP8, Sendling",
+"travel": "🚇 U3 Brudermühlstraße",
+"price": "frei",
+"free": true,
+"age": 3,
+"kid": "für 3 bis 6 Jahre, Kinderbereich 2. Stock",
+"dur": "kurz",
+"link": "https://www.muenchner-stadtbibliothek.de/veranstaltungen/details/bilderbuchzeit-44391",
+"note": "Bilderbuch zum Mitmachen, ohne Anmeldung.",
+"run": "woche",
+"first": "2026-12-06",
+"last": "2026-12-06"
+},
+{
+"name": "Bilderbuchkino: Von kleinen und großen Geschenken",
+"where": "stadt",
+"io": "drinnen",
+"cat": "kinder",
+"wx": [
+"regen"
+],
+"date": "2026-12-10",
+"time": "16 Uhr",
+"place": "Stadtbibliothek Am Westkreuz",
+"travel": "🚆 S6/S8 Westkreuz",
+"price": "frei",
+"free": true,
+"age": 4,
+"kid": "ab 4 Jahren, Maus und Bär feiern Weihnachten",
+"dur": "kurz",
+"link": "https://www.muenchner-stadtbibliothek.de/veranstaltungen/details/bilderbuchkino-45970",
+"note": "Rührende Weihnachtsgeschichte groß auf der Leinwand.",
+"run": "woche",
+"first": "2026-12-06",
+"last": "2026-12-06"
+},
+{
+"name": "Brucker Christkindlmarkt",
+"where": "umland",
+"io": "draussen",
+"cat": "fest",
+"wx": [
+"sonne"
+],
+"from": "2026-12-11",
+"to": "2026-12-13",
+"time": "Fr–So 14–21 Uhr",
+"place": "Viehmarktplatz, Fürstenfeldbruck",
+"travel": "🚆 S4 Fürstenfeldbruck, 30 Min",
+"price": "frei",
+"free": true,
+"kid": "rund 30 Hütten, gut mit Kinderwagen",
+"pram": true,
+"cafe": true,
+"dur": "kurz",
+"link": "https://aktuell.ganz-muenchen.de/christkindlmaerkte-und-weihnachtsmaerkte-im-muenchner-umland-2026/15986/",
+"note": "Markt mitten in der Stadt, drittes Adventswochenende.",
+"run": "woche",
+"first": "2026-12-06",
+"last": "2026-12-06"
+},
+{
+"name": "Bücherzwerge: Fingerspiele, Lieder und Geschichten",
+"where": "stadt",
+"io": "drinnen",
+"cat": "kinder",
+"wx": [
+"regen"
+],
+"date": "2026-12-15",
+"time": "9:30 Uhr",
+"place": "Stadtbibliothek Maxvorstadt",
+"travel": "🚇 U2 Theresienstraße",
+"price": "frei",
+"free": true,
+"kid": "genau richtig: 18 Monate bis 3 Jahre",
+"dur": "kurz",
+"link": "https://www.muenchner-stadtbibliothek.de/veranstaltungen/details/buecherzwerge-44709",
+"note": "Singen, Reimen und Vorlesen für die Kleinsten.",
+"run": "woche",
+"first": "2026-12-06",
+"last": "2026-12-06"
+},
+{
+"name": "Christkindlmarkt Martinsried mit Nikolaus",
+"where": "umland",
+"io": "draussen",
+"cat": "fest",
+"wx": [
+"sonne"
+],
+"from": "2026-12-12",
+"to": "2026-12-13",
+"time": "voraussichtlich 14–19 Uhr",
+"place": "Kirchplatz St. Martin, Martinsried",
+"travel": "🚇 U6 Großhadern, dann Bus, 30 Min",
+"price": "frei",
+"free": true,
+"kid": "Nikolaus für die Kinder, Kinder singen",
+"pram": true,
+"cafe": true,
+"dur": "kurz",
+"link": "https://aktuell.ganz-muenchen.de/christkindlmaerkte-und-weihnachtsmaerkte-im-muenchner-umland-2026/15986/",
+"note": "Gemütlicher Wohltätigkeitsmarkt am dritten Advent.",
+"run": "woche",
+"first": "2026-12-06",
+"last": "2026-12-06"
+},
+{
+"name": "Christkindlmarkt Stockdorf mit Christkindlwerkstatt",
+"where": "umland",
+"io": "draussen",
+"cat": "fest",
+"wx": [
+"sonne"
+],
+"from": "2026-12-11",
+"to": "2026-12-13",
+"time": "Fr 17–21, Sa 14–21, So 14–19 Uhr",
+"place": "Harmsplatz, Stockdorf",
+"travel": "🚆 S6 Stockdorf, 25 Min",
+"price": "frei",
+"free": true,
+"kid": "Kinderbude und Bastelwerkstatt",
+"pram": true,
+"cafe": true,
+"dur": "kurz",
+"link": "https://aktuell.ganz-muenchen.de/christkindlmaerkte-und-weihnachtsmaerkte-im-muenchner-umland-2026/15986/",
+"note": "Kleiner Markt im Würmtal mit Kinderbude.",
+"run": "woche",
+"first": "2026-12-06",
+"last": "2026-12-06"
+},
+{
+"name": "Die Weihnachts-Wunschlaterne (Marionetten)",
+"where": "umland",
+"io": "drinnen",
+"cat": "kinder",
+"wx": [
+"regen"
+],
+"from": "2026-12-12",
+"to": "2026-12-13",
+"time": "Sa und So 15 Uhr",
+"place": "Marionettentheater Bille, Unterschleißheim",
+"travel": "🚆 S1, 25 Min",
+"price": "Tickets über München Ticket",
+"age": 3,
+"kid": "ab 3 Jahren, etwa 60 Minuten",
+"dur": "kurz",
+"link": "https://www.in-muenchen.de/events/die-weihnachts-wunschlaterne-marionettentheater-bille-2026.html",
+"note": "Kasperl bekommt vom Nikolaus eine Laterne mit drei Wünschen.",
+"run": "woche",
+"first": "2026-12-06",
+"last": "2026-12-06"
+},
+{
+"name": "Die Weihnachtsgans Auguste",
+"where": "umland",
+"io": "drinnen",
+"cat": "musik",
+"wx": [
+"regen"
+],
+"date": "2026-12-13",
+"time": "16 Uhr",
+"place": "KUBIZ Unterhaching",
+"travel": "🚆 S3 Unterhaching, 20 Min",
+"price": "Tickets über Reservix",
+"kid": "Märchen mit Erzählerin und Kammerorchester",
+"dur": "kurz",
+"link": "https://www.in-muenchen.de/events/die-weihnachtsgans-auguste-kubiz-kultur-und-bildungszentrum-unterhaching.html",
+"note": "Musikalisches Weihnachtsmärchen für die ganze Familie.",
+"run": "woche",
+"first": "2026-12-06",
+"last": "2026-12-06"
+},
+{
+"name": "Double Drums: Groovin' Kids",
+"where": "umland",
+"io": "drinnen",
+"cat": "musik",
+"wx": [
+"regen"
+],
+"date": "2026-12-12",
+"time": "16 Uhr",
+"place": "Stadthalle Germering, Amadeussaal",
+"travel": "🚆 S8 Germering, 20 Min",
+"price": "Tickets über München Ticket",
+"kid": "laut und lustig, Trommeln aus Kartons und Akkubohrer",
+"dur": "kurz",
+"link": "https://www.in-muenchen.de/events/double-drums-groovin-kids.html",
+"note": "Familienkonzert mit Rhythmus zum Mitmachen.",
+"run": "woche",
+"first": "2026-12-06",
+"last": "2026-12-06"
+},
+{
+"name": "Elli Elfe hilft dem Christkind",
+"where": "umland",
+"io": "drinnen",
+"cat": "kinder",
+"wx": [
+"regen"
+],
+"date": "2026-12-12",
+"time": "15–16 Uhr",
+"place": "Neuer Bürgersaal Kirchheim",
+"travel": "🚆 S2 Heimstetten, 25 Min",
+"price": "Tickets über Eventim",
+"age": 2,
+"kid": "ausdrücklich für 2 bis 8 Jahre, interaktiv",
+"dur": "kurz",
+"link": "https://www.in-muenchen.de/events/elli-elfe-hilft-dem-christkind.html",
+"note": "Mitmach-Weihnachtsmärchen schon für die Kleinsten.",
+"run": "woche",
+"first": "2026-12-06",
+"last": "2026-12-06"
+},
+{
+"name": "Freisinger Christkindlmarkt",
+"where": "umland",
+"io": "draussen",
+"cat": "fest",
+"wx": [
+"sonne"
+],
+"from": "2026-12-12",
+"to": "2026-12-13",
+"time": "2025: Sa 10–20, So 11–19 Uhr",
+"place": "Marienplatz Freising",
+"travel": "🚆 S1, 45 Min",
+"price": "frei",
+"free": true,
+"kid": "Turmbläser und offenes Singen",
+"pram": true,
+"cafe": true,
+"dur": "halb",
+"link": "https://aktuell.ganz-muenchen.de/christkindlmaerkte-und-weihnachtsmaerkte-im-muenchner-umland-2026/15986/",
+"note": "Bunter Markt in der Altstadt, nur an diesem Wochenende.",
+"run": "woche",
+"first": "2026-12-06",
+"last": "2026-12-06"
+},
+{
+"name": "Germeringer Christkindlmarkt mit Nikolaus",
+"where": "umland",
+"io": "draussen",
+"cat": "fest",
+"wx": [
+"sonne"
+],
+"from": "2026-11-27",
+"to": "2026-12-20",
+"time": "Mo–Do 17–20, Fr 17–22, Sa 14–22, So 14–20 Uhr",
+"place": "vor der Stadthalle Germering",
+"travel": "🚆 S8 Germering, 20 Min",
+"price": "frei",
+"free": true,
+"kid": "Kinderkarussell, Lagerfeuer, Nikolaus jeden Abend",
+"pram": true,
+"cafe": true,
+"dur": "kurz",
+"link": "https://aktuell.ganz-muenchen.de/christkindlmaerkte-und-weihnachtsmaerkte-im-muenchner-umland-2026/15986/",
+"note": "Passt am 12.12. gut zum Konzert von Double Drums nebenan.",
+"run": "woche",
+"first": "2026-12-06",
+"last": "2026-12-06"
+},
+{
+"name": "Kamishibai: Erzähltheater zur Weihnachtszeit",
+"where": "stadt",
+"io": "drinnen",
+"cat": "kinder",
+"wx": [
+"regen"
+],
+"date": "2026-12-09",
+"time": "16 Uhr",
+"place": "Stadtbibliothek Allach-Untermenzing",
+"travel": "🚆 S2 Allach",
+"price": "frei",
+"free": true,
+"age": 3,
+"kid": "ab 3 Jahren, ohne Anmeldung",
+"dur": "kurz",
+"link": "https://www.muenchner-stadtbibliothek.de/veranstaltungen/details/kamishibai-46661",
+"note": "Große Bilder im Holztheater, dazu weihnachtliche Geschichten.",
+"run": "woche",
+"first": "2026-12-06",
+"last": "2026-12-06"
+},
+{
+"name": "Karneval der Tiere: Familienkonzert zum Mitmachen",
+"where": "stadt",
+"io": "drinnen",
+"cat": "musik",
+"wx": [
+"regen"
+],
+"date": "2026-12-13",
+"time": "11–12 Uhr",
+"place": "Hoftheater, Sendling",
+"travel": "🚇 U6 Harras",
+"price": "Kinder 15 €, Erw. 18 €",
+"kid": "interaktiv, eine Stunde",
+"dur": "kurz",
+"link": "https://www.kindaling.de/kinderkonzerte/karneval-der-tiere-ein-interaktives-familienkonzert-hoftheater-muenchen/muenchen-sendling-westpark",
+"note": "Löwe, Elefant und Schwan in Musik, die Kinder machen mit.",
+"run": "woche",
+"first": "2026-12-06",
+"last": "2026-12-06"
+},
+{
+"name": "Kinderplanetarium: Ein Sternbild für Flappi",
+"where": "stadt",
+"io": "drinnen",
+"cat": "kultur",
+"wx": [
+"regen"
+],
+"date": "2026-12-16",
+"time": "17 Uhr",
+"place": "Volkssternwarte, Berg am Laim",
+"travel": "🚇 U2 Innsbrucker Ring",
+"price": "Tickets über pretix",
+"age": 4,
+"kid": "ab 4, nicht für Kinder mit Angst im Dunkeln",
+"dur": "kurz",
+"link": "https://www.in-muenchen.de/events/kinderplanetarium-ein-sternbild-fuer-flappi.html",
+"note": "Fledermaus Flappi entdeckt den Sternenhimmel unter der Kuppel.",
+"run": "woche",
+"first": "2026-12-06",
+"last": "2026-12-06"
+},
+{
+"name": "Kinderschminken im Winterrausch",
+"where": "stadt",
+"io": "draussen",
+"cat": "kinder",
+"wx": [
+"sonne"
+],
+"date": "2026-12-13",
+"time": "14–17 Uhr",
+"place": "Gans Woanders, Untergiesing",
+"travel": "🚇 U1/U2 Kolumbusplatz",
+"price": "frei",
+"free": true,
+"kid": "bei sehr schlechtem Wetter verschoben",
+"cafe": true,
+"dur": "kurz",
+"link": "https://www.kindaling.de/kreatives/kinderschminken-mit-isis-gans-woanders/muenchen-untergiesing-harlaching",
+"note": "Kleiner Weihnachtsmarkt unter der Bahnbrücke mit Feuerschalen.",
+"run": "woche",
+"first": "2026-12-06",
+"last": "2026-12-06"
+},
+{
+"name": "Klingender Zauberwald (Der Gasteig brummt)",
+"where": "stadt",
+"io": "drinnen",
+"cat": "musik",
+"wx": [
+"regen"
+],
+"date": "2026-12-10",
+"time": "10:45–11:30 Uhr",
+"place": "Gasteig HP8, Sendling",
+"travel": "🚇 U3 Brudermühlstraße",
+"price": "Tickets über München Ticket",
+"age": 3,
+"kid": "Klangimprovisation für 3- bis 6-Jährige",
+"dur": "kurz",
+"link": "https://www.in-muenchen.de/events/klingender-zauberwald.html",
+"note": "Mit Stimme und Instrumenten einen Zauberwald zum Klingen bringen.",
+"run": "woche",
+"first": "2026-12-06",
+"last": "2026-12-06"
+},
+{
+"name": "LUMAGICA: Lichterpark „In 80 Tagen um die Welt“",
+"where": "stadt",
+"io": "draussen",
+"cat": "natur",
+"wx": [
+"schnee"
+],
+"from": "2026-11-13",
+"to": "2027-01-24",
+"time": "Fr–So 16:30–20:30 Uhr",
+"place": "Showpalast Eventpark, Fröttmaning",
+"travel": "🚇 U6 Fröttmaning",
+"price": "Tickets beim Veranstalter",
+"kid": "1,5 km Rundweg, mit Kinderwagen machbar",
+"pram": true,
+"dur": "kurz",
+"link": "https://www.kindaling.de/sonstige-veranstaltungen/lumagica-muenchen-in-80-tagen-um-die-welt/muenchen-schwabing-freimann",
+"note": "Leuchtende Figuren im Dunkeln, schon ab halb fünf.",
+"run": "woche",
+"first": "2026-12-06",
+"last": "2026-12-06"
+},
+{
+"name": "Mitmachlesung: Der viel zu kleine Nussknacker am Mollsee",
+"where": "stadt",
+"io": "draussen",
+"cat": "kinder",
+"wx": [
+"sonne",
+"schnee"
+],
+"date": "2026-12-13",
+"time": "11–12 Uhr",
+"place": "Café Gans am Wasser, Westpark",
+"travel": "🚇 U6 Westpark",
+"price": "frei, Spende willkommen",
+"free": true,
+"kid": "draußen, aber überdacht; warm anziehen",
+"pram": true,
+"cafe": true,
+"dur": "kurz",
+"link": "https://www.kindaling.de/lesungen/mitmachlesung-die-geschichte-vom-viel-zu-kleinen-nussknacker-cafe-gans-am-wasser/muenchen-sendling-westpark",
+"note": "Lesung zum Mitmachen beim Winterzauber am Mollsee.",
+"run": "woche",
+"first": "2026-12-06",
+"last": "2026-12-06"
+},
+{
+"name": "Märchen in der großen Halle",
+"where": "stadt",
+"io": "drinnen",
+"cat": "kinder",
+"wx": [
+"regen"
+],
+"date": "2026-12-12",
+"time": "15 und 16 Uhr, je 30 Min",
+"place": "Bahnwärter Thiel, Schlachthofviertel",
+"travel": "🚇 U3/U6 Poccistraße",
+"price": "frei",
+"free": true,
+"age": 4,
+"kid": "kurze Erzählung, gut für Kleine",
+"dur": "kurz",
+"link": "https://www.in-muenchen.de/events/maerchen-in-der-grossen-halle-bahnwaerter-thiel-2026.html",
+"note": "Winter- und Weihnachtsgeschichten frei erzählt, nur eine halbe Stunde.",
+"run": "woche",
+"first": "2026-12-06",
+"last": "2026-12-06"
+},
+{
+"name": "Märchenbazar: Kasperl am Sonntag",
+"where": "stadt",
+"io": "beides",
+"cat": "fest",
+"wx": [
+"regen",
+"schnee"
+],
+"from": "2026-11-26",
+"to": "2026-12-28",
+"time": "Kasperl So 12, 13 und 14 Uhr; Basteln täglich",
+"place": "Olympiapark, Spiridon-Louis-Ring",
+"travel": "🚇 U3 Olympiazentrum",
+"price": "Kinderprogramm kostenlos",
+"free": true,
+"kid": "nostalgisches Kinderkarussell, Märchenstunde am Kamin",
+"cafe": true,
+"dur": "halb",
+"link": "https://www.in-muenchen.de/kids/weihnachtsmarkte-kinderprogramm.html",
+"note": "Am Sonntag 13.12. dreimal Kasperl, dazu Kerzenziehen und Karussell.",
+"run": "woche",
+"first": "2026-12-06",
+"last": "2026-12-06"
+},
+{
+"name": "Schloss Kaltenberg: Märchenwelt und Eisbahn",
+"where": "umland",
+"io": "draussen",
+"cat": "fest",
+"wx": [
+"schnee",
+"sonne"
+],
+"from": "2026-12-11",
+"to": "2026-12-13",
+"time": "Fr 16–21:30, Sa 12:30–21:30, So 11:30–20 Uhr",
+"place": "Schloss Kaltenberg",
+"travel": "🚗 50 Min",
+"price": "Erw. ab 9,90 €, Kinder bis 15 frei mit Online-Ticket",
+"kid": "Märchenwelt nach Grimm am Eingang",
+"cafe": true,
+"dur": "halb",
+"link": "https://www.in-muenchen.de/kids/weihnachtsmarkte-kinderprogramm.html",
+"note": "Großer Markt mit Märchen und Eislaufbahn in der Arena.",
+"run": "woche",
+"first": "2026-12-06",
+"last": "2026-12-06"
+},
+{
+"name": "Schwabinger Christkindlmarkt: Geschichten am Dienstag und Donnerstag",
+"where": "stadt",
+"io": "draussen",
+"cat": "fest",
+"wx": [
+"sonne"
+],
+"from": "2026-11-25",
+"to": "2026-12-24",
+"time": "Kinderprogramm meist Di und Do 15 Uhr",
+"place": "Münchner Freiheit",
+"travel": "🚇 U3/U6 Münchner Freiheit",
+"price": "frei",
+"free": true,
+"kid": "Geschichten- und Theaterprogramm auf der Musikbühne",
+"pram": true,
+"cafe": true,
+"dur": "kurz",
+"link": "https://www.in-muenchen.de/kids/weihnachtsmarkte-kinderprogramm.html",
+"note": "Kunsthandwerkermarkt mit kleinem Kinderprogramm.",
+"run": "woche",
+"first": "2026-12-06",
+"last": "2026-12-06"
+},
+{
+"name": "Spielplatz der Woche: Alter Botanischer Garten",
+"where": "stadt",
+"io": "draussen",
+"cat": "spiel",
+"top": true,
+"wx": [
+"sonne"
+],
+"from": "2026-12-07",
+"to": "2026-12-13",
+"time": "tagsüber",
+"place": "Alter Botanischer Garten, Maxvorstadt",
+"travel": "🚇 U4/U5, S-Bahn Karlsplatz",
+"price": "frei",
+"free": true,
+"kid": "großer eingezäunter Spielplatz mitten in der Stadt",
+"pram": true,
+"cafe": true,
+"dur": "kurz",
+"like": [
+"klettern"
+],
+"link": "https://www.kindaling.de/spielplaetze/alter-botanischer-garten/muenchen-maxvorstadt",
+"note": "Eingezäunt und zentral, ideal vor oder nach Eiszauber und Christkindlmarkt.",
+"run": "woche",
+"first": "2026-12-06",
+"last": "2026-12-06"
+},
+{
+"name": "Tollwood Winterfestival mit Kinderprogramm",
+"where": "stadt",
+"io": "beides",
+"cat": "fest",
+"wx": [
+"regen",
+"schnee"
+],
+"from": "2026-11-24",
+"to": "2026-12-23",
+"time": "Mo–Fr ab 14 Uhr, Sa/So ab 11 Uhr",
+"place": "Theresienwiese",
+"travel": "🚇 U4/U5 Theresienwiese",
+"price": "Eintritt frei, Kinderprogramm kostenlos",
+"free": true,
+"kid": "Zelte beheizt, Kinderprogramm laut Tollwood-Kalender",
+"cafe": true,
+"dur": "halb",
+"link": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/tollwood-winterfestival-2026",
+"note": "Viel unter Dach, gut auch bei Schmuddelwetter.",
+"run": "woche",
+"first": "2026-12-06",
+"last": "2026-12-06"
+},
+{
+"name": "Trubel in der Weihnachtsbäckerei",
+"where": "stadt",
+"io": "drinnen",
+"cat": "kinder",
+"wx": [
+"regen"
+],
+"date": "2026-12-13",
+"time": "15 Uhr",
+"place": "Fraunhofer Theater, Glockenbachviertel",
+"travel": "🚋 Tram 17 Fraunhoferstraße",
+"price": "Tickets beim Theater",
+"age": 4,
+"kid": "ab 4 Jahren, viel zum Mitmachen",
+"dur": "kurz",
+"link": "https://www.in-muenchen.de/events/trubel-in-der-weihnachtsbackerei.html",
+"note": "Plätzchenengel, Nikolaus und Krampus: Kindertheater mit Musik.",
+"run": "woche",
+"first": "2026-12-06",
+"last": "2026-12-06"
+},
+{
+"name": "Türkenfelder Bergweihnacht bei den Wildgehegen",
+"where": "umland",
+"io": "draussen",
+"cat": "tiere",
+"wx": [
+"sonne",
+"schnee"
+],
+"from": "2026-12-12",
+"to": "2026-12-13",
+"time": "Sa 12:30–23:30, So 11:30–19:30 Uhr",
+"place": "Wildgehege Türkenfeld",
+"travel": "🚆 S4 Türkenfeld, 50 Min",
+"price": "siehe Veranstalter",
+"kid": "großes Kinderprogramm, Tiere im Gehege",
+"cafe": true,
+"dur": "halb",
+"link": "https://aktuell.ganz-muenchen.de/christkindlmaerkte-und-weihnachtsmaerkte-im-muenchner-umland-2026/15986/",
+"note": "Letztes Wochenende des Markts am Hang mit Wildgehege.",
+"run": "woche",
+"first": "2026-12-06",
+"last": "2026-12-06"
+},
+{
+"name": "Weihnachtsmarkt am Chinesischen Turm mit Kindereisenbahn",
+"where": "stadt",
+"io": "draussen",
+"cat": "fahrzeug",
+"wx": [
+"sonne",
+"schnee"
+],
+"from": "2026-11-19",
+"to": "2026-12-23",
+"time": "Mi–Fr 11:30–20:30, Sa/So 11–20:30 Uhr",
+"place": "Englischer Garten, Chinesischer Turm",
+"travel": "🚌 Bus 54/154 Chinesischer Turm",
+"price": "frei, Fahrten extra",
+"kid": "Kindereisenbahn und historisches Kinderkarussell",
+"pram": true,
+"cafe": true,
+"dur": "kurz",
+"link": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/weihnachtsmarkt-am-chinesischen-turm",
+"note": "Mitten im Park, mit Spaziergang durch den Englischen Garten.",
+"run": "woche",
+"first": "2026-12-06",
+"last": "2026-12-06"
+},
+{
+"name": "Weihnachtsmarkt am Schneckenplatz mit Kinderkarussell",
+"where": "stadt",
+"io": "draussen",
+"cat": "fahrzeug",
+"wx": [
+"sonne"
+],
+"from": "2026-11-20",
+"to": "2026-12-22",
+"time": "Mo–Do 12–21:30, Fr 12–22, Sa 11–22, So 11–21 Uhr; ab 16 Uhr Programm",
+"place": "Bavariapark, vor dem Verkehrszentrum",
+"travel": "🚇 U4/U5 Schwanthalerhöhe",
+"price": "frei",
+"free": true,
+"kid": "Karussell mit Feuerwehrautos und Motorrädern",
+"pram": true,
+"cafe": true,
+"dur": "kurz",
+"link": "https://www.in-muenchen.de/kids/weihnachtsmarkte-kinderprogramm.html",
+"note": "Kleiner, entspannter Markt, gut mit dem Verkehrszentrum zu verbinden.",
+"run": "woche",
+"first": "2026-12-06",
+"last": "2026-12-06"
+},
+{
+"name": "Weihnachtsmarkt auf der Alten Utting",
+"where": "stadt",
+"io": "beides",
+"cat": "fest",
+"wx": [
+"sonne"
+],
+"from": "2026-11-18",
+"to": "2026-12-13",
+"time": "Mi–Fr 16–22 Uhr, Sa/So 14–22 Uhr",
+"place": "Alte Utting, Sendling (Schiff auf der Brücke)",
+"travel": "🚇 U3/U6 Poccistraße",
+"price": "frei",
+"free": true,
+"kid": "ein echtes Dampfschiff auf einer Bahnbrücke, nur bis 13.12.",
+"cafe": true,
+"dur": "kurz",
+"link": "https://www.kindaling.de/weihnachtsmaerkte/weihnachtsmarkt-auf-der-alten-utting/muenchen-sendling",
+"note": "Letztes Wochenende: Weihnachtsmarkt auf einem Schiff über den Gleisen.",
+"run": "woche",
+"first": "2026-12-06",
+"last": "2026-12-06"
+},
+{
+"name": "Weihnachtsmärchen mit Harfe und Drehleier",
+"where": "stadt",
+"io": "drinnen",
+"cat": "musik",
+"wx": [
+"regen"
+],
+"date": "2026-12-14",
+"time": "16 Uhr",
+"place": "Stadtbibliothek Pasing",
+"travel": "🚆 S-Bahn Pasing",
+"price": "frei",
+"free": true,
+"kid": "Märchen mit Liedern, Teil des lebendigen Adventskalenders",
+"dur": "kurz",
+"link": "https://www.muenchner-stadtbibliothek.de/veranstaltungen/details/weihnachtsmaerchen-mit-harfe-und-drehleier-46757",
+"note": "Märchen „Wie das Christkind zum König des Waldes kam“ mit Musik.",
+"run": "woche",
+"first": "2026-12-06",
+"last": "2026-12-06"
+},
+{
+"name": "Weihnachtssingen in der Bibliothek",
+"where": "stadt",
+"io": "drinnen",
+"cat": "musik",
+"wx": [
+"regen"
+],
+"date": "2026-12-16",
+"time": "16 Uhr",
+"place": "Stadtbibliothek Maxvorstadt",
+"travel": "🚇 U2 Theresienstraße",
+"price": "frei",
+"free": true,
+"kid": "für Jung und Alt, Texte liegen aus",
+"dur": "kurz",
+"link": "https://www.muenchner-stadtbibliothek.de/veranstaltungen/details/weihnachtssingen-46166",
+"note": "Gemeinsam Weihnachtslieder singen, ohne Anmeldung.",
+"run": "woche",
+"first": "2026-12-06",
+"last": "2026-12-06"
 }
 ]
 }
