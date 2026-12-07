@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-06",
-"n": 234,
+"updated": "2026-12-07",
+"n": 254,
 "items": [
 {
 "name": "Buddha Bowl mit Erdnusssoße",
@@ -9217,6 +9217,825 @@
 ],
 "first": "2026-12-06",
 "last": "2026-12-06"
+},
+{
+"name": "Bauerntopf mit Hackfleisch, Lauch und Möhren",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/bauerntopf-ein-einfacher-eintopf/#wprm-recipe-container-26442",
+"ing": [
+"350 g gemischtes Hackfleisch",
+"350 g festkochende Kartoffeln",
+"350 g Lauch",
+"270 g Möhren",
+"500 ml Gemüsebrühe",
+"100 g Doppelrahm-Frischkäse",
+"1 Zwiebel",
+"1 Knoblauchzehe",
+"1 EL Pflanzenöl",
+"1,5 TL mildes Paprikapulver",
+"Petersilie zum Servieren"
+],
+"min": 45,
+"wx": "kalt",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Grundlage|Kartoffeln",
+"Art|Eintopf",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Hackfleisch",
+"Zutaten|Kartoffel",
+"Zutaten|Lauch",
+"Zutaten|Möhre"
+],
+"note": "Deftiger Eintopf aus einem Topf für kalte Tage; Hack gut durchgaren. Mengen von 6 auf 4 Portionen umgerechnet.",
+"from": [
+"woche"
+],
+"first": "2026-12-07",
+"last": "2026-12-07"
+},
+{
+"name": "Blitz-Curry mit Fisch, Garnelen und Reis in Kokossoße",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/blitz-curry-mit-fisch-und-reis-99056#zutaten",
+"ing": [
+"400 g Fischfilet (z. B. Seelachs oder Kabeljau)",
+"200 g geschälte Garnelen",
+"2 EL Limettensaft",
+"250 g 10-Minuten-Reis",
+"1 Stück Ingwer (ca. 3 cm)",
+"6 Frühlingszwiebeln",
+"4 EL Rapsöl",
+"900 g TK-Asia-Gemüsemischung",
+"4 TL rote Thai-Currypaste",
+"200 ml Gemüsebrühe",
+"200 g Kokosmilch",
+"8 Stängel Koriandergrün"
+],
+"min": 30,
+"wx": "egal",
+"veg": false,
+"tags": [
+"Ernährung|Fisch",
+"Zeit|30 Min",
+"Grundlage|Reis",
+"Art|Pfanne",
+"Region|asiatisch",
+"Zutaten|Fisch",
+"Zutaten|Garnele",
+"Zutaten|Reis",
+"Zutaten|Kokosmilch"
+],
+"note": "Schnelles Curry mit TK-Gemüse; Fisch und Garnelen ganz durchgaren, fürs Kleinkind weniger Currypaste. Mengen von 2 auf 4 Portionen verdoppelt.",
+"from": [
+"woche"
+],
+"first": "2026-12-07",
+"last": "2026-12-07"
+},
+{
+"name": "Cremige Avocado-Pasta mit Kirschtomaten",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/avocado-pasta/#wprm-recipe-container-217251",
+"ing": [
+"400 g Spaghetti",
+"2 reife Avocados",
+"16 Kirschtomaten",
+"1 Handvoll Basilikum (10–15 g)",
+"2 Knoblauchzehen",
+"2,5 EL Olivenöl",
+"2 EL Zitronensaft",
+"1 Prise Cayennepfeffer",
+"80 g Parmesan (nach Wunsch)"
+],
+"min": 25,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Nudeln",
+"Art|Pfanne",
+"Region|italienisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Avocado",
+"Zutaten|Tomate",
+"Zutaten|Basilikum",
+"Zutaten|Parmesan"
+],
+"note": "Schnelle, frische Nudeln ohne Kochen der Soße; für das Kleinkind Cayennepfeffer weglassen.",
+"from": [
+"woche"
+],
+"first": "2026-12-07",
+"last": "2026-12-07"
+},
+{
+"name": "Hähnchen mit Rosenkohl und Kartoffeln in Kokos-Curry",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/haehnchen-mit-rosenkohl-4941#zutaten",
+"ing": [
+"400 g Hähnchenbrustfilet",
+"750 g Rosenkohl",
+"300 g Kartoffeln",
+"1 Bund Frühlingszwiebeln",
+"30 g frischer Ingwer",
+"3 Knoblauchzehen",
+"100 g Cashewkerne",
+"3 EL Öl",
+"1 TL Kurkuma",
+"400 ml Kokosmilch",
+"2 EL Ahornsirup",
+"Cayennepfeffer",
+"ca. 3 EL Zitronensaft"
+],
+"min": 45,
+"wx": "kalt",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Grundlage|Kartoffeln",
+"Art|Pfanne",
+"Region|asiatisch",
+"Saison|Winter",
+"Zutaten|Hähnchen",
+"Zutaten|Rosenkohl",
+"Zutaten|Kartoffel",
+"Zutaten|Kokosmilch",
+"Zutaten|Cashew"
+],
+"note": "Wärmendes, mildes Curry mit Wintergemüse; Hähnchen ganz durchgaren, Cayenne fürs Kind sparsam.",
+"from": [
+"woche"
+],
+"first": "2026-12-07",
+"last": "2026-12-07"
+},
+{
+"name": "Klassische Flädlesuppe mit Gemüse",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/flaedlesuppe/#wprm-recipe-container-44358",
+"ing": [
+"150 g Weizenmehl",
+"250 ml Milch",
+"3 Eier",
+"1 EL Sprudelwasser",
+"5 TL Pflanzenöl für die Pfannkuchen",
+"1,5 l Gemüsebrühe",
+"2 Möhren",
+"1 Stange Lauch (ca. 250 g)",
+"150 g Knollensellerie",
+"1 Knoblauchzehe",
+"1 EL Pflanzenöl zum Braten",
+"2 Lorbeerblätter",
+"Muskatnuss",
+"10 g Schnittlauch oder Petersilie"
+],
+"min": 40,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Brot/Teig",
+"Art|Suppe",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Pfannkuchen",
+"Zutaten|Möhre",
+"Zutaten|Lauch",
+"Zutaten|Sellerie"
+],
+"note": "Leichte, wärmende Suppe; Kinder mögen die Pfannkuchen-Streifen. Mit Gemüsebrühe vegetarisch.",
+"from": [
+"woche"
+],
+"first": "2026-12-07",
+"last": "2026-12-07"
+},
+{
+"name": "Knödelpfanne mit Hackbällchen in Tomaten-Sahnesoße",
+"source": "lecker.de",
+"link": "https://www.lecker.de/in-20-minuten-auf-dem-tisch-deftige-knoedelpfanne-mit-hackbaellchen-130203.html",
+"ing": [
+"375 g Mini-Kartoffelknödel (Kühlregal)",
+"500 g gemischtes Hackfleisch",
+"1 Ei",
+"2 EL Semmelbrösel",
+"1 TL Senf",
+"250 g Champignons",
+"2 Lauchzwiebeln",
+"1 Knoblauchzehe",
+"2 EL Öl",
+"500 ml passierte Tomaten",
+"100 g Schlagsahne",
+"2 EL Ajvar",
+"Chiliflocken",
+"3 Stiele Petersilie",
+"2 EL gehobelter Parmesan"
+],
+"min": 20,
+"wx": "kalt",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|bis 20 Min",
+"Grundlage|Kartoffeln",
+"Art|Pfanne",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Hackfleisch",
+"Zutaten|Knödel",
+"Zutaten|Champignon",
+"Zutaten|Tomate"
+],
+"note": "Deftig und in 20 Minuten fertig; Hackbällchen ganz durchgaren, Chiliflocken fürs Kleinkind weglassen.",
+"from": [
+"woche"
+],
+"first": "2026-12-07",
+"last": "2026-12-07"
+},
+{
+"name": "Kohlrabi-Kartoffel-Auflauf mit Kräuterfrischkäse-Soße und Käsekruste",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/kohlrabi-auflauf/#wprm-recipe-container-259286",
+"ing": [
+"800 g Kohlrabi",
+"600 g festkochende Kartoffeln",
+"1 kleine Zwiebel",
+"1 Knoblauchzehe",
+"15 g glatte Petersilie",
+"200 g Kräuterfrischkäse",
+"150 g Sahne",
+"150 ml Milch",
+"1 EL Zitronensaft",
+"1/2 TL Speisestärke",
+"1 Msp. Zucker",
+"1 Msp. Muskatnuss",
+"150 g Emmentaler",
+"etwas Butter für die Form"
+],
+"min": 45,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Kartoffeln",
+"Art|Auflauf/Ofen",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Kohlrabi",
+"Zutaten|Kartoffel",
+"Zutaten|Frischkäse",
+"Zutaten|Emmentaler"
+],
+"note": "Wärmender, milder Ofen-Auflauf mit weichem Gemüse, gut fürs Kleinkind.",
+"from": [
+"woche"
+],
+"first": "2026-12-07",
+"last": "2026-12-07"
+},
+{
+"name": "Königsberger Klopse in Kapern-Sahnesoße",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/koenigsberger-klopse-der-einfache-klassiker/#wprm-recipe-container-30692",
+"ing": [
+"500 g gemischtes Hackfleisch",
+"125 ml Milch",
+"1 Brötchen",
+"1–2 Zwiebeln (ca. 100 g)",
+"1 Ei",
+"1 EL Kapern für die Klopse",
+"3–4 Sardellenfilets (nach Belieben)",
+"1 TL mittelscharfer Senf",
+"Muskatnuss",
+"1 EL Butter",
+"2 l Wasser zum Garen",
+"1 Zwiebel für den Sud",
+"2 Lorbeerblätter",
+"3 Nelken",
+"5 Wacholderbeeren",
+"1 TL schwarze Pfefferkörner",
+"150 g Schlagsahne",
+"30 g Butter für die Soße",
+"30 g Mehl",
+"60 g Kapern für die Soße",
+"2 EL Zitronensaft",
+"1 Prise Zucker"
+],
+"min": 50,
+"wx": "kalt",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Grundlage|Kartoffeln",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Hackfleisch",
+"Zutaten|Kaper",
+"Zutaten|Sahne",
+"Zutaten|Zitrone"
+],
+"note": "Klassiker mit Salzkartoffeln für kalte Tage; Klopse ganz durchgaren, Sardellen können wegbleiben.",
+"from": [
+"woche"
+],
+"first": "2026-12-07",
+"last": "2026-12-07"
+},
+{
+"name": "Linsensalat mit gebackenem Feta und Senf-Vinaigrette",
+"source": "eatsmarter.de",
+"link": "https://eatsmarter.de/rezepte/linsensalat-mit-gebackenem-feta",
+"ing": [
+"250 g braune Linsen",
+"600 ml Gemüsebrühe",
+"2 rote Zwiebeln",
+"1 Knoblauchzehe",
+"3 rote Chilischoten",
+"5 Stiele Petersilie",
+"5 EL Olivenöl",
+"400 g Feta (4 Scheiben)",
+"3 EL Weißweinessig",
+"1 TL scharfer Senf",
+"3 EL Zitronensaft",
+"1/2 TL Honig"
+],
+"min": 45,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Hülsenfrüchte",
+"Art|Salat",
+"Region|orientalisch",
+"Familie|Vorkochen/Reste",
+"Zutaten|Linse",
+"Zutaten|Feta",
+"Zutaten|Zwiebel",
+"Zutaten|Petersilie"
+],
+"note": "Leichter, lauwarmer Linsensalat; für das Kleinkind die Chilischoten weglassen oder nur auf die Erwachsenen-Teller.",
+"from": [
+"woche"
+],
+"first": "2026-12-07",
+"last": "2026-12-07"
+},
+{
+"name": "Menemen – türkische Eierpfanne mit Paprika und Tomaten",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/menemen/#wprm-recipe-container-253116",
+"ing": [
+"6 Eier",
+"400 g stückige Tomaten (Dose)",
+"240 g grüne Paprika",
+"200 g rote Spitzpaprika",
+"150 g Feta",
+"100 g Zwiebeln",
+"15 g glatte Petersilie",
+"2 Knoblauchzehen",
+"2 EL Olivenöl",
+"1 EL Tomatenmark",
+"1 EL edelsüßes Paprikapulver",
+"1/8 TL Cayennepfeffer",
+"1 Spritzer Zitronensaft"
+],
+"min": 25,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Gemüse pur",
+"Art|Pfanne",
+"Region|orientalisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Ei",
+"Zutaten|Paprika",
+"Zutaten|Tomate",
+"Zutaten|Feta"
+],
+"note": "Schnelle Eierpfanne mit Brot; die Eier für das Kleinkind ganz stocken lassen, Cayennepfeffer weglassen.",
+"from": [
+"woche"
+],
+"first": "2026-12-07",
+"last": "2026-12-07"
+},
+{
+"name": "Paneer-Butter-Masala in Tomaten-Sahne-Soße mit Hafer",
+"source": "eatsmarter.de",
+"link": "https://eatsmarter.de/rezepte/paneer-butter-masala",
+"ing": [
+"400 g Paneer",
+"250 g Hafer (entspelzt) als Beilage",
+"75 g Cashewkerne",
+"600 g Tomaten",
+"100 g Schlagsahne",
+"3 EL Butter (45 g)",
+"3 TL Garam Masala",
+"30 g Ingwer",
+"3 Knoblauchzehen",
+"1 Zwiebel",
+"1 Zimtstange (3 cm)",
+"1 kleines Lorbeerblatt",
+"2 Kardamomkapseln",
+"2 Gewürznelken",
+"1/2 Bund Koriander",
+"1 Römersalatherz",
+"125 g Schafsmilchjoghurt"
+],
+"min": 40,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Region|asiatisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Paneer",
+"Zutaten|Tomate",
+"Zutaten|Cashew",
+"Zutaten|Hafer"
+],
+"note": "Mildes indisches Gericht mit Käsewürfeln, wärmend und kinderfreundlich; ganze Gewürze vor dem Servieren herausnehmen.",
+"from": [
+"woche"
+],
+"first": "2026-12-07",
+"last": "2026-12-07"
+},
+{
+"name": "Panierter Feta mit Rotkohl-Apfel-Gemüse und Salsa verde",
+"source": "eatsmarter.de",
+"link": "https://eatsmarter.de/rezepte/panierter-feta-mit-rotkohl-und-salsa-verde",
+"ing": [
+"400 g Feta",
+"400 g Rotkohl",
+"1 Apfel",
+"1 Ei",
+"1 EL Dinkel-Vollkornmehl",
+"6 EL helle Sesamsamen",
+"1 EL helles Sesamöl",
+"1/2 TL Kümmel",
+"1 TL Honig",
+"2 Msp. Zimt",
+"1 EL Kapern",
+"1 Knoblauchzehe",
+"1/2 Bund Petersilie",
+"1/2 Bund Basilikum",
+"1 Handvoll Dill",
+"1 EL Orangensaft",
+"3 EL Olivenöl"
+],
+"min": 30,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Gemüse pur",
+"Art|Pfanne",
+"Saison|Winter",
+"Zutaten|Feta",
+"Zutaten|Rotkohl",
+"Zutaten|Apfel",
+"Zutaten|Sesam"
+],
+"note": "Leichtes, winterliches Gericht in 30 Minuten; der Feta wird knusprig gebraten, die Salsa verde ist nach Wunsch.",
+"from": [
+"woche"
+],
+"first": "2026-12-07",
+"last": "2026-12-07"
+},
+{
+"name": "Reisauflauf mit Rotbarsch und Brokkoli in Paprika-Sahne",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/reisauflauf-mit-rotbarsch-101062#zutaten",
+"ing": [
+"400 g Rotbarschfilet (oder Kabeljau)",
+"500 g Express-Basmatireis (Beutel)",
+"300 g TK-Brokkoli",
+"150 g Kirschtomaten",
+"1 Zwiebel",
+"400 g Sahne",
+"2 TL edelsüßes Paprikapulver",
+"1 Prise Muskatnuss",
+"150 g geriebener Mozzarella"
+],
+"min": 50,
+"wx": "kalt",
+"veg": false,
+"tags": [
+"Ernährung|Fisch",
+"Zeit|länger",
+"Grundlage|Reis",
+"Art|Auflauf/Ofen",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Rotbarsch",
+"Zutaten|Reis",
+"Zutaten|Brokkoli",
+"Zutaten|Mozzarella"
+],
+"note": "Fisch im Ofen vollständig gegart und mild, ein guter Einstieg in Fisch für Kinder.",
+"from": [
+"woche"
+],
+"first": "2026-12-07",
+"last": "2026-12-07"
+},
+{
+"name": "Rote-Bete-Eintopf mit Weißkohl und Feta",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/rote-bete-eintopf-21393#zutaten",
+"ing": [
+"400 g Rote Bete",
+"300 g Kartoffeln",
+"250 g Möhren",
+"250 g Weißkohl",
+"1 Zwiebel",
+"1–2 Knoblauchzehen",
+"1–2 EL Öl",
+"2 Lorbeerblätter",
+"3 Pimentkörner",
+"1,25 l Gemüsebrühe",
+"100 g milder Feta",
+"1 Kästchen Kresse"
+],
+"min": 55,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Gemüse pur",
+"Art|Eintopf",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Rote Bete",
+"Zutaten|Weißkohl",
+"Zutaten|Kartoffel",
+"Zutaten|Möhre",
+"Zutaten|Feta"
+],
+"note": "Wärmender Wintereintopf wie Borschtsch, gut vorzukochen; Lorbeer und Piment vor dem Servieren herausnehmen.",
+"from": [
+"woche"
+],
+"first": "2026-12-07",
+"last": "2026-12-07"
+},
+{
+"name": "Rote-Bete-Pfanne mit Apfel und Petersilienkartoffeln",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/rote-bete-pfanne-mit-petersilienkartoffeln-86170#zutaten",
+"ing": [
+"750 g Rote Bete",
+"1 kg festkochende Kartoffeln",
+"2 Zwiebeln",
+"2 Äpfel (z. B. Boskop)",
+"200 ml Apfelsaft",
+"2 EL Rapsöl",
+"Currypulver",
+"1 Bund Petersilie"
+],
+"min": 60,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Ernährung|vegan",
+"Zeit|länger",
+"Grundlage|Kartoffeln",
+"Art|Pfanne",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Rote Bete",
+"Zutaten|Kartoffel",
+"Zutaten|Apfel",
+"Zutaten|Zwiebel"
+],
+"note": "Saisonales Wintergemüse, durch Apfel mild-süß, das mögen auch Kleinkinder.",
+"from": [
+"woche"
+],
+"first": "2026-12-07",
+"last": "2026-12-07"
+},
+{
+"name": "Schnelles Fisch-Tomaten-Ragout mit Minze",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/schnelles-fisch-tomaten-ragout-86387#zutaten",
+"ing": [
+"700 g Fischfilet ohne Haut (z. B. Seelachs oder Zander)",
+"500 g Cocktailtomaten",
+"4 Frühlingszwiebeln",
+"8 Zweige Minze",
+"2 EL neutrales Öl",
+"2 EL Butter"
+],
+"min": 20,
+"wx": "warm",
+"veg": false,
+"tags": [
+"Ernährung|Fisch",
+"Zeit|bis 20 Min",
+"Grundlage|Gemüse pur",
+"Art|Pfanne",
+"Familie|kleinkindtauglich",
+"Zutaten|Fisch",
+"Zutaten|Tomate",
+"Zutaten|Frühlingszwiebel",
+"Zutaten|Minze"
+],
+"note": "Leichtes Feierabendessen in 20 Minuten, dazu Reis oder Brot; Fisch ganz durchgaren und auf Gräten prüfen. Mengen von 2 auf 4 Portionen verdoppelt.",
+"from": [
+"woche"
+],
+"first": "2026-12-07",
+"last": "2026-12-07"
+},
+{
+"name": "Spinatlasagne mit Frischkäse in Tomatensoße",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/spinatlasagne-einfaches-rezept/#wprm-recipe-container-29775",
+"ing": [
+"10 Lasagneplatten (ohne Vorkochen)",
+"70 g Gouda",
+"35 g Parmesan",
+"Butter für die Form",
+"470 g passierte Tomaten",
+"1 kleine Zwiebel",
+"1 Knoblauchzehe für die Tomatensoße",
+"2 EL Tomatenmark",
+"1,5 EL Olivenöl",
+"1 TL getrockneter Oregano",
+"1 Prise Zucker",
+"400 g frischer Spinat (oder 330 g TK-Blattspinat)",
+"130 g Schmand",
+"100 g Doppelrahm-Frischkäse",
+"1 Knoblauchzehe für den Spinat",
+"1 Prise Muskatnuss"
+],
+"min": 60,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Nudeln",
+"Art|Auflauf/Ofen",
+"Region|italienisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Spinat",
+"Zutaten|Tomate",
+"Zutaten|Frischkäse",
+"Zutaten|Gouda"
+],
+"note": "Vegetarische Lasagne zum Vorbereiten, Reste schmecken am nächsten Tag. Mengen von 6 auf 4 Portionen umgerechnet.",
+"from": [
+"woche"
+],
+"first": "2026-12-07",
+"last": "2026-12-07"
+},
+{
+"name": "Tortellini alla Panna mit Schinken und Champignons in Sahnesoße",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/tortellini-alla-panna-rezept/#wprm-recipe-container-12876",
+"ing": [
+"500 g frische Tortellini (Kühlregal)",
+"300 g Sahne",
+"200 g gekochter Schinken",
+"150 g Champignons",
+"50 g Butter",
+"30 g Parmesan",
+"1 Knoblauchzehe",
+"1 TL Bio-Zitronenabrieb",
+"1 Msp. Muskatnuss",
+"Basilikum zum Garnieren"
+],
+"min": 20,
+"wx": "kalt",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|bis 20 Min",
+"Grundlage|Nudeln",
+"Art|Pfanne",
+"Region|italienisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Tortellini",
+"Zutaten|Schinken",
+"Zutaten|Champignon",
+"Zutaten|Sahne"
+],
+"note": "In 20 Minuten fertig und mild, Kinder lieben die cremigen Tortellini.",
+"from": [
+"woche"
+],
+"first": "2026-12-07",
+"last": "2026-12-07"
+},
+{
+"name": "Tortelloni mit Grünkohl in Tomaten-Cashew-Soße",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/tortelloni-mit-gruenkohl-101129#zutaten",
+"ing": [
+"750 g Tortellini mit Käsefüllung (Kühlregal)",
+"350 g TK-Grünkohl (aufgetaut)",
+"800 g passierte Tomaten",
+"150 g Cashewkerne",
+"500 ml Gemüsebrühe",
+"2 Zwiebeln",
+"2 Knoblauchzehen",
+"3 EL Öl",
+"200 g Feta",
+"1 Prise Chiliflocken"
+],
+"min": 30,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Nudeln",
+"Art|Pfanne",
+"Region|italienisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Tortellini",
+"Zutaten|Grünkohl",
+"Zutaten|Tomate",
+"Zutaten|Cashew"
+],
+"note": "Grünkohl einmal anders, schnell aus Tiefkühlware; Chiliflocken fürs Kleinkind weglassen.",
+"from": [
+"woche"
+],
+"first": "2026-12-07",
+"last": "2026-12-07"
+},
+{
+"name": "Weiße Bohnen mit Äpfeln und Pastinaken",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/bohnen-mit-aepfeln-und-pastinaken-59117#zutaten",
+"ing": [
+"500 g Pastinaken",
+"2 Zwiebeln",
+"2 EL Öl",
+"2 Dosen weiße Riesenbohnen (je ca. 250 g Abtropfgewicht)",
+"200 ml Gemüsebrühe",
+"2 TL gemahlener Koriander",
+"2 EL Tomatenmark",
+"4 Äpfel",
+"2 EL Butterschmalz",
+"12–16 Zweige Majoran"
+],
+"min": 20,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|bis 20 Min",
+"Grundlage|Hülsenfrüchte",
+"Art|Pfanne",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Bohne",
+"Zutaten|Pastinake",
+"Zutaten|Apfel",
+"Zutaten|Majoran"
+],
+"note": "Schnelles Wintergericht, mild-süß durch Apfel; dazu Brot oder Kartoffelpüree. Mengen von 2 auf 4 Portionen verdoppelt.",
+"from": [
+"woche"
+],
+"first": "2026-12-07",
+"last": "2026-12-07"
 }
 ]
 }
