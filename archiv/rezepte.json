@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-07",
-"n": 263,
+"updated": "2026-12-08",
+"n": 272,
 "items": [
 {
 "name": "Buddha Bowl mit Erdnusssoße",
@@ -10389,6 +10389,357 @@
 ],
 "first": "2026-12-07",
 "last": "2026-12-07"
+},
+{
+"name": "Endiviensalat mit Kartoffeln, Apfel und Speck",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/endiviensalat-mit-kartoffeln-und-speck/#wprm-recipe-container-246561",
+"ing": [
+"1 Endiviensalat (ca. 700 g ungeputzt)",
+"600 g Kartoffeln (vorwiegend festkochend)",
+"100 g Schinkenspeck",
+"1 roter Apfel (ca. 200 g)",
+"1 rote Zwiebel",
+"2 Lorbeerblätter",
+"2 EL Rapsöl",
+"100 ml Gemüsebrühe",
+"1 EL Weißweinessig",
+"2 EL weißer Balsamico",
+"2 EL Olivenöl",
+"2 TL Honig",
+"1 TL Senf (mittelscharf)"
+],
+"min": 35,
+"wx": "egal",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Grundlage|Kartoffeln",
+"Art|Salat",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Zutaten|Endivie",
+"Zutaten|Kartoffel",
+"Zutaten|Apfel",
+"Zutaten|Speck"
+],
+"note": "Leichter Wintersalat mit warmen Kartoffeln, Apfel und knusprigem Speck; Endivie hat jetzt Saison. Fürs Kleinkind Salat klein schneiden, die Kartoffeln mag es meist pur.",
+"from": [
+"emmi"
+],
+"first": "2026-12-08",
+"last": "2026-12-08"
+},
+{
+"name": "Haferflocken-Burger mit Rote Bete und Walnüssen",
+"cat": "gesund",
+"source": "eatsmarter.de",
+"link": "https://eatsmarter.de/rezepte/haferflocken-burger-mit-rote-bete-und-walnuessen-1",
+"ing": [
+"120 g feine Haferflocken",
+"80 g grobe Haferflocken",
+"4 EL Leinsamen (geschrotet)",
+"2 Rote Bete (vakuumverpackt)",
+"360 ml Rote-Bete-Saft",
+"2 rote Zwiebeln",
+"2 Knoblauchzehen",
+"3 EL Rapsöl",
+"2 TL Senfsamen",
+"2 TL Koriandersamen",
+"4 TL Paprikapulver edelsüß",
+"200 ml Gemüsebrühe",
+"6 EL Sojasauce",
+"2 Handvoll Rucola",
+"2 EL vegane Margarine",
+"3 TL Dinkelmehl Type 1050",
+"5 EL Hefeflocken",
+"1 TL Senf",
+"1 Prise Kurkuma",
+"4 Burgerbrötchen",
+"2 TL Ahornsirup",
+"20 g Walnusskernhälften"
+],
+"min": 40,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Ernährung|vegan",
+"Zeit|länger",
+"Grundlage|Brot/Teig",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Haferflocke",
+"Zutaten|Rote Bete",
+"Zutaten|Walnuss",
+"Zutaten|Zwiebel",
+"Zutaten|Leinsamen"
+],
+"note": "Vollkorn-Bratling aus Haferflocken mit Rote Bete, ballaststoffreich und ganz ohne Fleisch. Fürs Kleinkind die Walnüsse fein hacken und den Bratling klein schneiden.",
+"from": [
+"tag"
+],
+"first": "2026-12-08",
+"last": "2026-12-08"
+},
+{
+"name": "Japanische Omelettrollen mit Gemüse",
+"cat": "exotisch",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/japanische-omeletterollen-mit-gemuese-95002#zutaten",
+"ing": [
+"6 Eier (M)",
+"4 EL Sojasauce (für die Eier)",
+"½ TL Öl",
+"2 kleine Brokkoli (ca. 600 g)",
+"2 rote Paprika",
+"2 dicke Möhren",
+"30 g Ingwer",
+"2 Knoblauchzehen",
+"4 Frühlingszwiebeln",
+"2 Orangen",
+"6 EL Sojasauce (für die Soße)",
+"1 TL Honig",
+"4 EL Weißweinessig",
+"200 ml Gemüsebrühe",
+"2 TL Chili-Sauce (z. B. Sriracha)",
+"4 EL Öl"
+],
+"min": 30,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Gemüse pur",
+"Art|Pfanne",
+"Region|asiatisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Ei",
+"Zutaten|Brokkoli",
+"Zutaten|Paprika",
+"Zutaten|Möhre",
+"Zutaten|Orange"
+],
+"note": "Gerollte Omeletts nach Art von Tamagoyaki mit Gemüse in Orangen-Soja-Soße, dazu passt Reis. Rezept ist für 2, Mengen verdoppelt; die Eier ganz durchgaren und die Chili-Sauce erst am Tisch für die Großen dazugeben.",
+"from": [
+"tag"
+],
+"first": "2026-12-08",
+"last": "2026-12-08"
+},
+{
+"name": "Kabeljau in der Pfanne braten",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/kabeljau-braten/#wprm-recipe-container-253110",
+"ing": [
+"4 Kabeljaufilets (je 150 bis 200 g, ohne Haut)",
+"½ Zitrone (Saft)",
+"2 EL Pflanzenöl",
+"1 EL Butter",
+"Mehl (Type 405, zum Mehlieren)"
+],
+"min": 15,
+"wx": "egal",
+"veg": false,
+"tags": [
+"Ernährung|Fisch",
+"Zeit|bis 20 Min",
+"Art|Pfanne",
+"Familie|kleinkindtauglich",
+"Zutaten|Kabeljau",
+"Zutaten|Zitrone",
+"Zutaten|Butter"
+],
+"note": "In 15 Minuten fertig und leicht, dazu Salzkartoffeln oder Kartoffelpüree und etwas Gemüse. Fisch ganz durchbraten und fürs Kind vorsichtig auf Gräten prüfen.",
+"from": [
+"emmi"
+],
+"first": "2026-12-08",
+"last": "2026-12-08"
+},
+{
+"name": "Klassische Grießklößchensuppe",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/klassische-griesskloesschensuppe/#wprm-recipe-container-20875",
+"ing": [
+"120 g Hartweizengrieß",
+"40 g weiche Butter",
+"2 Eier (M)",
+"½ TL Salz",
+"1 Prise Muskat",
+"1,5 l Gemüsebrühe",
+"2 EL krause Petersilie (gehackt)"
+],
+"min": 20,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|bis 20 Min",
+"Art|Suppe",
+"Region|deutsch/bayerisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Grieß",
+"Zutaten|Ei",
+"Zutaten|Brühe",
+"Zutaten|Petersilie"
+],
+"note": "Leichte, schnelle Suppe mit weichen Klößchen, die Kleinkinder gut selbst löffeln. Die Klößchen ziehen ganz durch, die Eier sind also gar; mit Gemüsebrühe vegetarisch.",
+"from": [
+"emmi"
+],
+"first": "2026-12-08",
+"last": "2026-12-08"
+},
+{
+"name": "Schnelle Ravioli-Lasagne mit Ricotta und Spinat",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/schnelle-ravioli-lasagne-ricotta-spinat/#wprm-recipe-container-2941",
+"ing": [
+"500 g Ravioli oder Tortelli mit Spinatfüllung (Kühlregal)",
+"300 g TK-Spinat (aufgetaut, ausgedrückt)",
+"250 g Ricotta",
+"100 g Schmand",
+"400 g passierte Tomaten",
+"1 EL Tomatenmark",
+"125 g Mozzarella",
+"30 g Parmesan",
+"2 EL Oreganoblätter (frisch)",
+"30 Blätter Basilikum"
+],
+"min": 45,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Nudeln",
+"Art|Auflauf/Ofen",
+"Region|italienisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Ravioli",
+"Zutaten|Spinat",
+"Zutaten|Ricotta",
+"Zutaten|Tomate",
+"Zutaten|Mozzarella"
+],
+"note": "Wärmender Auflauf für kalte Tage, nur 15 Minuten Arbeit mit fertigen Ravioli. Alles wird überbacken, also auch fürs Kleinkind gut.",
+"from": [
+"emmi"
+],
+"first": "2026-12-08",
+"last": "2026-12-08"
+},
+{
+"name": "Schneller Käsereis mit Mais und Schinken",
+"cat": "kinder",
+"source": "lecker.de",
+"link": "https://www.lecker.de/schneller-kaesereis-mit-mais-und-schinken-83876.html",
+"ing": [
+"1 Zwiebel",
+"2 Knoblauchzehen",
+"3 EL Öl",
+"400 g Langkornreis",
+"2 TL Paprikapulver edelsüß",
+"1 Dose Mais (425 ml)",
+"125 g Gouda",
+"150 g gekochter Schinken in Scheiben",
+"6 Stiele Petersilie",
+"2 EL Butter"
+],
+"min": 30,
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|30 Min",
+"Grundlage|Reis",
+"Art|Pfanne",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Reis",
+"Zutaten|Mais",
+"Zutaten|Gouda",
+"Zutaten|Schinken"
+],
+"note": "Mild, cremig und bunt: Reis mit Mais, Käse und Schinkenwürfeln lässt sich gut mit dem Löffel selbst essen. Kochschinken ist gegart, also kleinkindtauglich.",
+"from": [
+"tag"
+],
+"first": "2026-12-08",
+"last": "2026-12-08"
+},
+{
+"name": "Schnelles Nudel-Spinat-Gratin",
+"cat": "schnell",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/schnelles-nudel-spinat-gratin-28337#zutaten",
+"ing": [
+"300 g Nudeln (z. B. Makkaroni)",
+"450 g TK-Blattspinat",
+"200 g Sahne",
+"1 Knoblauchzehe",
+"1 Prise Muskatnuss",
+"400 g Tomaten (ca. 6 Stück)",
+"250 g Feta"
+],
+"min": 30,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Nudeln",
+"Art|Auflauf/Ofen",
+"Familie|kleinkindtauglich",
+"Zutaten|Nudel",
+"Zutaten|Spinat",
+"Zutaten|Feta",
+"Zutaten|Tomate"
+],
+"note": "Mit TK-Spinat und Feta nur kurz unter dem Grill überbacken, in gut einer halben Stunde fertig. Für das Kind den Feta sparsam nehmen, er ist recht salzig.",
+"from": [
+"tag"
+],
+"first": "2026-12-08",
+"last": "2026-12-08"
+},
+{
+"name": "Topinambur-Tagliatelle mit Gremolata",
+"cat": "saisonal",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/topinambur-tagliatelle-mit-gremolata-100581#zutaten",
+"ing": [
+"60 g Walnusskerne",
+"1 Bio-Zitrone",
+"16 Stängel Petersilie",
+"10 Zweige Thymian",
+"2 Zweige Rosmarin",
+"4 EL frisch geriebener Parmesan",
+"600 g Topinambur",
+"500 g Tagliatelle",
+"2 Knoblauchzehen",
+"10 EL Olivenöl",
+"4 Spritzer Zitronensaft"
+],
+"min": 35,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Nudeln",
+"Art|Pfanne",
+"Region|italienisch",
+"Saison|Winter",
+"Zutaten|Topinambur",
+"Zutaten|Tagliatelle",
+"Zutaten|Walnuss",
+"Zutaten|Zitrone"
+],
+"note": "Topinambur hat jetzt im Winter Saison und wird hier goldbraun gebraten, mit Kräuter-Nuss-Gremolata. Rezept ist für 2, Mengen verdoppelt; fürs Kleinkind die Walnüsse sehr fein hacken und statt Parmesan einen Hartkäse aus pasteurisierter Milch nehmen.",
+"from": [
+"tag"
+],
+"first": "2026-12-08",
+"last": "2026-12-08"
 }
 ]
 }
