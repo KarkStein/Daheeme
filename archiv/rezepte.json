@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-08",
-"n": 272,
+"updated": "2026-12-09",
+"n": 281,
 "items": [
 {
 "name": "Buddha Bowl mit Erdnusssoße",
@@ -10740,6 +10740,340 @@
 ],
 "first": "2026-12-08",
 "last": "2026-12-08"
+},
+{
+"name": "20 Minuten Fisch mit Tomatensauce",
+"cat": "schnell",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/20-minuten-fisch-mit-tomatensauce-21572#zutaten",
+"ing": [
+"4 Frühlingszwiebeln",
+"4 EL Öl",
+"2 Dosen Tomaten (je 400 g)",
+"2 TL gekörnte Gemüsebrühe",
+"6 EL TK-Dill",
+"6 EL TK-Petersilie",
+"4 Lachsfilets (ca. 500 g)",
+"3 TL Zitronensaft"
+],
+"min": 20,
+"veg": false,
+"tags": [
+"Ernährung|Fisch",
+"Zeit|bis 20 Min",
+"Art|Pfanne",
+"Familie|kleinkindtauglich",
+"Zutaten|Lachs",
+"Zutaten|Tomate",
+"Zutaten|Frühlingszwiebel",
+"Zutaten|Dill"
+],
+"note": "In 20 Minuten fertig, dazu Reis oder Nudeln. Fürs Kind den Lachs ganz durchgaren und auf Gräten prüfen.",
+"from": [
+"tag"
+],
+"first": "2026-12-09",
+"last": "2026-12-09"
+},
+{
+"name": "Bandnudeln mit Gemüsesauce",
+"cat": "kinder",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/bandnudeln-mit-gemuesesauce-45528#zutaten",
+"ing": [
+"360 g Bandnudeln",
+"2 Zwiebeln",
+"1 rote Paprikaschote",
+"2 Zucchini",
+"2 EL Öl",
+"100 g Mais (aus der Dose)",
+"200 g Schmand",
+"4 EL Milch",
+"120 g Butterkäse"
+],
+"min": 30,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Nudeln",
+"Art|Pfanne",
+"Region|italienisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Bandnudel",
+"Zutaten|Zucchini",
+"Zutaten|Paprika",
+"Zutaten|Mais",
+"Zutaten|Butterkäse"
+],
+"note": "Mild, bunt und cremig mit Mais und Käse, das mögen Kinder. Gemüse fürs Kleinkind klein würfeln und weich dünsten.",
+"from": [
+"tag"
+],
+"first": "2026-12-09",
+"last": "2026-12-09"
+},
+{
+"name": "Doenjang Jjigae – Koreanischer Eintopf",
+"cat": "exotisch",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/doenjang-jjigae-koreanischer-eintopf-97280#zutaten",
+"ing": [
+"60 g Venusmuscheln",
+"50 g Zucchini",
+"40 g Austernpilze",
+"1 grüne Chilischote",
+"50 g Kartoffeln",
+"100 g Tofu",
+"600 ml Fisch- oder Gemüsebrühe",
+"2 EL Sojabohnen-Paste (Doenjang)",
+"1 TL gehackter Knoblauch",
+"2 TL koreanisches Chilipulver"
+],
+"min": 45,
+"veg": false,
+"tags": [
+"Ernährung|Fisch",
+"Zeit|länger",
+"Art|Eintopf",
+"Art|Suppe",
+"Region|asiatisch",
+"Saison|Winter",
+"Zutaten|Tofu",
+"Zutaten|Venusmuschel",
+"Zutaten|Austernpilz",
+"Zutaten|Kartoffel",
+"Zutaten|Zucchini"
+],
+"note": "Echter koreanischer Alltagseintopf mit fermentierter Sojapaste, dazu reichlich Reis. Fürs Kind Chili weglassen und erst am Tisch nachschärfen, Muscheln ganz durchgaren (geschlossene wegwerfen).",
+"from": [
+"tag"
+],
+"first": "2026-12-09",
+"last": "2026-12-09"
+},
+{
+"name": "Kräuter-Risotto aus dem Ofen",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/kraeuter-risotto-aus-dem-ofen/#wprm-recipe-container-7796",
+"ing": [
+"250 g Risottoreis",
+"1 l Gemüsebrühe",
+"100 g Frühlingszwiebeln",
+"2 Knoblauchzehen",
+"10 g Thymian",
+"10 g Rosmarin",
+"3 Stiele Oregano",
+"1 Topf Basilikum",
+"40 g Butter",
+"60 g Parmesan",
+"1-2 Limetten oder Zitronen"
+],
+"min": 45,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Reis",
+"Art|Auflauf/Ofen",
+"Region|italienisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Risottoreis",
+"Zutaten|Parmesan",
+"Zutaten|Kräuter"
+],
+"note": "Risotto ohne Rühren, der Ofen macht die Arbeit. Mit Gemüsebrühe vegetarisch; der Parmesan schmilzt im heißen Reis.",
+"from": [
+"emmi"
+],
+"first": "2026-12-09",
+"last": "2026-12-09"
+},
+{
+"name": "Käsespätzle mit Röstzwiebeln",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/kaesespaetzle-rezept-mit-roestzwiebeln/#wprm-recipe-container-30290",
+"ing": [
+"1000 g fertige Spätzle (Kühlregal)",
+"300 g Zwiebeln",
+"250 g würziger Hartkäse (z. B. Emmentaler)",
+"3 EL Weizenmehl",
+"75 g Sahne",
+"50 g Butterschmalz",
+"1/2 Bund Schnittlauch",
+"1 Prise Muskatnuss"
+],
+"min": 30,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Nudeln",
+"Art|Pfanne",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Spätzle",
+"Zutaten|Käse",
+"Zutaten|Zwiebel"
+],
+"note": "Deftig und wärmend in 30 Minuten. Fürs Kind einen Käse aus pasteurisierter Milch nehmen (z. B. Emmentaler) und Röstzwiebeln nicht zu dunkel.",
+"from": [
+"emmi"
+],
+"first": "2026-12-09",
+"last": "2026-12-09"
+},
+{
+"name": "Linsennudeln mit Pesto und Rosenkohl",
+"cat": "gesund",
+"source": "eatsmarter.de",
+"link": "https://eatsmarter.de/rezepte/linsennudeln-mit-pesto-und-rosenkohl",
+"ing": [
+"500 g Rosenkohl",
+"250 g Linsennudeln",
+"1 Knoblauchzehe",
+"80 g getrocknete Tomaten in Öl",
+"50 g Parmesan",
+"30 g Pinienkerne",
+"8 EL Olivenöl",
+"1/2 Bio-Zitrone (Schale und Saft)",
+"1 Handvoll Basilikum"
+],
+"min": 30,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Nudeln",
+"Art|Pfanne",
+"Region|italienisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Rosenkohl",
+"Zutaten|Linsennudel",
+"Zutaten|Tomate",
+"Zutaten|Parmesan"
+],
+"note": "Viel Eiweiß und Ballaststoffe, Rosenkohl hat jetzt Saison. Fürs Kind Rosenkohl gut weich garen, Pinienkerne fein mixen und statt Parmesan einen Hartkäse aus pasteurisierter Milch nehmen.",
+"from": [
+"tag"
+],
+"first": "2026-12-09",
+"last": "2026-12-09"
+},
+{
+"name": "Rote Bete Salat mit Feta und Walnüssen",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/rote-beete-salat-schnelle-rote-bete/#wprm-recipe-container-30405",
+"ing": [
+"500 g Rote Bete, vorgegart",
+"200 g Feta",
+"30 g Walnusshälften",
+"3 Frühlingszwiebeln",
+"4 EL Olivenöl",
+"2 EL Balsamico",
+"1 TL Honig"
+],
+"min": 15,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|bis 20 Min",
+"Grundlage|Gemüse pur",
+"Art|Salat",
+"Saison|Winter",
+"Saison|Herbst",
+"Zutaten|Rote Bete",
+"Zutaten|Feta",
+"Zutaten|Walnuss"
+],
+"note": "Leichtes Abendessen in 15 Minuten, dazu Brot. Fürs Kind Walnüsse fein hacken, Feta aus pasteurisierter Milch nehmen.",
+"from": [
+"emmi"
+],
+"first": "2026-12-09",
+"last": "2026-12-09"
+},
+{
+"name": "Wirsing-Champignon-Auflauf",
+"cat": "saisonal",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/wirsing-champignon-auflauf-99740#zutaten",
+"ing": [
+"1/2 Wirsing (ca. 500 g)",
+"2 Zwiebeln",
+"250 g braune Champignons",
+"40 g getrocknete Soft-Datteln",
+"1 EL Olivenöl",
+"200 ml Sojacreme",
+"1 EL Sojasauce",
+"1 1/2 TL edelsüßes Paprikapulver",
+"1 Prise Muskatnuss",
+"1 EL Sesam",
+"1 EL Mandelmus",
+"500 g Spätzle (Kühlregal)",
+"30 g gemahlene Erdmandeln oder Mandeln",
+"100 g Reibekäse (vegan oder normal)"
+],
+"min": 55,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Ernährung|vegan",
+"Zeit|länger",
+"Grundlage|Nudeln",
+"Art|Auflauf/Ofen",
+"Saison|Winter",
+"Saison|Herbst",
+"Familie|kleinkindtauglich",
+"Zutaten|Wirsing",
+"Zutaten|Champignon",
+"Zutaten|Spätzle",
+"Zutaten|Dattel"
+],
+"note": "Wirsing hat im Dezember Saison, der Auflauf wärmt an kalten Tagen. Statt veganer Spätzle und Käse gehen auch normale; Pilze fürs Kind klein schneiden.",
+"from": [
+"tag"
+],
+"first": "2026-12-09",
+"last": "2026-12-09"
+},
+{
+"name": "Überbackener Chicorée mit Schinken",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/ueberbackener-chicoree/#wprm-recipe-container-265377",
+"ing": [
+"8 Scheiben Kochschinken",
+"4 Chicorée-Köpfe",
+"200 ml Gemüsefond",
+"150 g junger Gouda, gerieben",
+"30 g Paniermehl",
+"2 EL Olivenöl",
+"3 Zweige Thymian"
+],
+"min": 40,
+"wx": "kalt",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Grundlage|Gemüse pur",
+"Art|Auflauf/Ofen",
+"Saison|Winter",
+"Zutaten|Chicorée",
+"Zutaten|Kochschinken",
+"Zutaten|Gouda"
+],
+"note": "Chicorée hat jetzt Saison, überbacken wird er mild. Dazu Kartoffelpüree oder Brot; fürs Kind den Strunk gut herausschneiden.",
+"from": [
+"emmi"
+],
+"first": "2026-12-09",
+"last": "2026-12-09"
 }
 ]
 }
