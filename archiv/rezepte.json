@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-09",
-"n": 281,
+"updated": "2026-12-10",
+"n": 290,
 "items": [
 {
 "name": "Buddha Bowl mit Erdnusssoße",
@@ -11074,6 +11074,349 @@
 ],
 "first": "2026-12-09",
 "last": "2026-12-09"
+},
+{
+"name": "Blumenkohl-Reisauflauf",
+"cat": "kinder",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/blumenkohl-reisauflauf-16233#zutaten",
+"ing": [
+"150 g Langkornreis",
+"1 Blumenkohl (ca. 1 kg)",
+"50 g Butter",
+"50 g Mehl",
+"500 ml Milch",
+"250 ml Gemüsebrühe",
+"100 g geräucherter durchwachsener Speck",
+"1 Bund Estragon",
+"100 g Sahneschmelzkäse"
+],
+"min": 60,
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Grundlage|Reis",
+"Art|Auflauf/Ofen",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Blumenkohl",
+"Zutaten|Reis",
+"Zutaten|Speck",
+"Zutaten|Schmelzkäse"
+],
+"note": "Mild, cremig und weich: Blumenkohl und Reis in heller Käsesoße mögen Kinder gern. Estragon sparsam nehmen, ohne Speck wird es vegetarisch.",
+"from": [
+"tag"
+],
+"first": "2026-12-10",
+"last": "2026-12-10"
+},
+{
+"name": "Cremige Pastinaken-Kartoffel-Suppe",
+"cat": "gesund",
+"source": "eatsmarter.de",
+"link": "https://eatsmarter.de/rezepte/cremige-pastinaken-kartoffel-suppe",
+"ing": [
+"4 kleine Zwiebeln",
+"600 g Pastinaken",
+"300 g mehligkochende Kartoffeln",
+"4 EL Rapsöl",
+"1,5 l Gemüsebrühe",
+"4 Scheiben Parmaschinken",
+"2 TL flüssiger Honig",
+"200 ml Sojacreme"
+],
+"min": 60,
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Grundlage|Kartoffeln",
+"Art|Suppe",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Pastinake",
+"Zutaten|Kartoffel",
+"Zutaten|Zwiebel",
+"Zutaten|Parmaschinken"
+],
+"note": "Leichte, sämige Wintersuppe mit wenig Fett. Den Schinken knusprig braten oder fürs Kleinkind ganz weglassen, dann ist die Suppe vegetarisch.",
+"from": [
+"tag"
+],
+"first": "2026-12-10",
+"last": "2026-12-10"
+},
+{
+"name": "Feldsalat mit Speck und Champignons",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/feldsalat-mit-speck/#wprm-recipe-container-35861",
+"ing": [
+"150 g Feldsalat",
+"150 g Champignons",
+"100 g Bauchspeck",
+"1 Schalotte",
+"5 EL neutrales Pflanzenöl",
+"2 EL dunkler Balsamico"
+],
+"min": 15,
+"wx": "warm",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|bis 20 Min",
+"Grundlage|Gemüse pur",
+"Art|Salat",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Zutaten|Feldsalat",
+"Zutaten|Champignon",
+"Zutaten|Speck"
+],
+"note": "Leichtes Winter-Abendessen in 15 Minuten, dazu Brot oder Bratkartoffeln. Speck und Pilze gut durchbraten, fürs Kleinkind den Salat klein zupfen.",
+"from": [
+"emmi"
+],
+"first": "2026-12-10",
+"last": "2026-12-10"
+},
+{
+"name": "Gemüselasagne",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/gemueselasagne/#wprm-recipe-container-35612",
+"ing": [
+"12 Lasagneplatten ohne Vorkochen",
+"1 Brokkoli (ca. 400 g)",
+"1 Kohlrabi (ca. 300 g)",
+"1 Stange Lauch (ca. 200 g)",
+"1 Möhre (ca. 140 g)",
+"1 Zwiebel",
+"1 Stange Staudensellerie",
+"1 Knoblauchzehe",
+"400 g passierte Tomaten",
+"400 g geschälte Tomaten (Dose)",
+"200 g Schmand",
+"100 g geriebener Käse (z. B. Gouda)",
+"3 EL Olivenöl",
+"1 EL Tomatenmark",
+"1 EL Senf",
+"1 EL italienische Kräuter",
+"1/4 TL Zucker"
+],
+"min": 50,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Nudeln",
+"Art|Auflauf/Ofen",
+"Region|italienisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Lasagneplatte",
+"Zutaten|Brokkoli",
+"Zutaten|Lauch",
+"Zutaten|Tomate",
+"Zutaten|Schmand"
+],
+"note": "Wärmende Lasagne mit viel Wintergemüse und ohne Béchamel. Gut vorzubereiten und am nächsten Tag noch lecker.",
+"from": [
+"emmi"
+],
+"first": "2026-12-10",
+"last": "2026-12-10"
+},
+{
+"name": "Japanischer Nudeltopf mit Soba und Tofu",
+"cat": "exotisch",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/japanischer-nudeltopf-11633#zutaten",
+"ing": [
+"200 g Soba-Nudeln (Buchweizennudeln)",
+"600 g Chinakohl",
+"4 cm frischer Ingwer",
+"4 Frühlingszwiebeln",
+"1 l Gemüsebrühe",
+"200 g TK-Erbsen",
+"320 g Mungbohnensprossen",
+"320 g Tofu",
+"8 EL Sherry",
+"4-6 EL Sojasauce"
+],
+"min": 20,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Ernährung|vegan",
+"Zeit|bis 20 Min",
+"Grundlage|Nudeln",
+"Art|Suppe",
+"Region|asiatisch",
+"Saison|Winter",
+"Zutaten|Soba-Nudel",
+"Zutaten|Chinakohl",
+"Zutaten|Tofu",
+"Zutaten|Sprosse",
+"Zutaten|Erbse"
+],
+"note": "Leichte japanische Nudelsuppe mit Wintergemüse, in 20 Minuten fertig. Die Sprossen fürs Kleinkind kurz in der Brühe mitgaren, den Sherry mitkochen oder weglassen.",
+"from": [
+"tag"
+],
+"first": "2026-12-10",
+"last": "2026-12-10"
+},
+{
+"name": "Kartoffel-Möhren-Stampf",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/kartoffel-moehren-stampf/#wprm-recipe-container-260630",
+"ing": [
+"800 g mehligkochende Kartoffeln",
+"400 g Möhren",
+"100 ml Milch",
+"50 g Butter",
+"1 Msp. Muskatnuss"
+],
+"min": 35,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Kartoffeln",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Kartoffel",
+"Zutaten|Möhre",
+"Zutaten|Butter"
+],
+"note": "Weicher, milder Familienstampf, den Kinder lieben. Mit Spiegelei, Würstchen oder Fischstäbchen wird ein Abendessen daraus.",
+"from": [
+"emmi"
+],
+"first": "2026-12-10",
+"last": "2026-12-10"
+},
+{
+"name": "Schnelle Gnocchi-Gemüse-Pfanne",
+"cat": "schnell",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/schnelle-gnocchi-gemuese-pfanne-98168#zutaten",
+"ing": [
+"2 EL Butter",
+"450 g TK-Kaisergemüse (ungewürzt)",
+"100 ml Milch",
+"600 g frische Gnocchi (Kühlregal)",
+"2 EL TK-Petersilie"
+],
+"min": 15,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|bis 20 Min",
+"Grundlage|Kartoffeln",
+"Art|Pfanne",
+"Familie|kleinkindtauglich",
+"Zutaten|Gnocchi",
+"Zutaten|Brokkoli",
+"Zutaten|Blumenkohl",
+"Zutaten|Möhre"
+],
+"note": "In 15 Minuten fertig, fast nur aus Vorrat und Tiefkühler. Weiche Gnocchi und Gemüse kann das Kleinkind gut selbst essen.",
+"from": [
+"tag"
+],
+"first": "2026-12-10",
+"last": "2026-12-10"
+},
+{
+"name": "Steckrüben-Möhren-Curry",
+"cat": "saisonal",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/steckrueben-moehren-curry-10432#zutaten",
+"ing": [
+"1 Gemüsezwiebel (200 g)",
+"2 Knoblauchzehen",
+"700 g Steckrüben",
+"700 g Möhren",
+"400 ml ungesüßte Kokosmilch",
+"1-2 TL rote Currypaste",
+"1 TL Currypulver",
+"1 TL gemahlener Koriander",
+"4-5 EL Schnittlauchröllchen"
+],
+"min": 70,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Ernährung|vegan",
+"Zeit|länger",
+"Grundlage|Gemüse pur",
+"Art|Eintopf",
+"Region|asiatisch",
+"Saison|Winter",
+"Familie|Vorkochen/Reste",
+"Zutaten|Steckrübe",
+"Zutaten|Möhre",
+"Zutaten|Kokosmilch",
+"Zutaten|Zwiebel"
+],
+"note": "Steckrüben und Möhren haben im Dezember Saison und lagern gut. Fürs Kleinkind nur wenig Currypaste nehmen, dazu Reis.",
+"from": [
+"tag"
+],
+"first": "2026-12-10",
+"last": "2026-12-10"
+},
+{
+"name": "Tortellini-Auflauf mit Gemüse und Schinken",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/tortellini-auflauf/#wprm-recipe-container-33235",
+"ing": [
+"500 g frische Tortellini (Kühlregal)",
+"200 g Kirschtomaten",
+"200 g Kochschinken",
+"200 g Sahne",
+"200 g Schmand",
+"150 g Gouda",
+"100 g rote Paprika",
+"100 g kleine braune Champignons",
+"50 g Zwiebel",
+"1 Knoblauchzehe",
+"2 EL Olivenöl",
+"1-2 TL Gemüsebrühe",
+"2 TL italienische Kräuter",
+"1 TL Zitronensaft",
+"1/2 TL Zucker"
+],
+"min": 30,
+"wx": "kalt",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|30 Min",
+"Grundlage|Nudeln",
+"Art|Auflauf/Ofen",
+"Region|italienisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Tortellini",
+"Zutaten|Kochschinken",
+"Zutaten|Champignon",
+"Zutaten|Gouda",
+"Zutaten|Paprika"
+],
+"note": "In 30 Minuten aus dem Ofen, gut für volle Tage. Mit Ricotta-Spinat-Tortellini und ohne Schinken auch vegetarisch.",
+"from": [
+"emmi"
+],
+"first": "2026-12-10",
+"last": "2026-12-10"
 }
 ]
 }
