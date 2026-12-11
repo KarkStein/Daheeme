@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-10",
-"n": 290,
+"updated": "2026-12-11",
+"n": 300,
 "items": [
 {
 "name": "Buddha Bowl mit Erdnusssoße",
@@ -11417,6 +11417,410 @@
 ],
 "first": "2026-12-10",
 "last": "2026-12-10"
+},
+{
+"name": "Djuvec-Reis",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/djuvec-reis/#wprm-recipe-container-37617",
+"ing": [
+"200 g Langkornreis",
+"400 ml Gemüsebrühe",
+"1 rote Paprika (ca. 180 g)",
+"1 Tomate (ca. 100 g)",
+"2 Zwiebeln (ca. 150 g)",
+"100 g TK-Erbsen",
+"100 g Ajvar (mild)",
+"30 g Butter",
+"2 Knoblauchzehen",
+"1 EL Paprikapulver edelsüß",
+"3 EL Tomatenmark",
+"3 EL Olivenöl"
+],
+"min": 30,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Reis",
+"Familie|kleinkindtauglich",
+"Zutaten|Reis",
+"Zutaten|Paprika",
+"Zutaten|Erbse",
+"Zutaten|Ajvar",
+"Zutaten|Tomate"
+],
+"note": "Bunter Gemüsereis aus einem Topf in 30 Minuten, gut als Hauptgericht. Ajvar mild wählen, dann isst das Kleinkind gut mit.",
+"from": [
+"emmi"
+],
+"first": "2026-12-11",
+"last": "2026-12-11"
+},
+{
+"name": "Einfacher Kartoffelauflauf mit Hackfleisch",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/einfacher-kartoffelauflauf-mit-hackfleisch/#wprm-recipe-container-32079",
+"ing": [
+"700 g Kartoffeln (vorwiegend festkochend)",
+"350 g Rinderhackfleisch",
+"350 ml Gemüsebrühe",
+"130 g Sahne",
+"130 g Käse (z. B. Gouda)",
+"35 g gewürfelter Bauchspeck",
+"1 Zwiebel",
+"1 Knoblauchzehe",
+"1,5 EL Senf",
+"2 TL Tomatenmark",
+"2 TL Majoran (getrocknet)",
+"2 TL Petersilie (getrocknet)",
+"1 TL Paprikapulver mild",
+"1 Prise Muskatnuss",
+"1 EL Pflanzenöl"
+],
+"min": 55,
+"wx": "kalt",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Grundlage|Kartoffeln",
+"Art|Auflauf/Ofen",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Kartoffel",
+"Zutaten|Hackfleisch",
+"Zutaten|Käse",
+"Zutaten|Sahne"
+],
+"note": "Deftiger Ofen-Auflauf für kalte Tage, Rezept von 6 auf 4 Portionen umgerechnet. Hackfleisch ganz durchbraten.",
+"from": [
+"emmi"
+],
+"first": "2026-12-11",
+"last": "2026-12-11"
+},
+{
+"name": "Ofengemüse mit Feta",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/ofengemuese-mit-feta/#wprm-recipe-container-251800",
+"ing": [
+"300 g Feta",
+"200 g Kirschtomaten",
+"2 rote Paprikaschoten (ca. 450 g)",
+"2 gelbe Paprikaschoten (ca. 450 g)",
+"1 Zucchini (ca. 350 g)",
+"1 Aubergine (ca. 300 g)",
+"2 EL schwarze Oliven (entsteint)",
+"1 Bio-Zitrone",
+"1 rote Zwiebel (ca. 80 g)",
+"3 Knoblauchzehen",
+"8 EL Olivenöl",
+"2 TL italienische Kräuter",
+"1 Prise Zucker",
+"1 Prise Cayennepfeffer"
+],
+"min": 50,
+"wx": "warm",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Gemüse pur",
+"Art|Auflauf/Ofen",
+"Region|italienisch",
+"Zutaten|Paprika",
+"Zutaten|Zucchini",
+"Zutaten|Aubergine",
+"Zutaten|Feta",
+"Zutaten|Kirschtomate"
+],
+"note": "Leichtes Blech-Gericht, das sich fast von allein macht; dazu Brot. Fürs Kleinkind Cayenne weglassen und Oliven klein schneiden.",
+"from": [
+"emmi"
+],
+"first": "2026-12-11",
+"last": "2026-12-11"
+},
+{
+"name": "Persischer Juwelenreis",
+"cat": "exotisch",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/persischer-juwelenreis-100860#zutaten",
+"ing": [
+"350 g Basmatireis",
+"1 Bio-Orange",
+"350 g Möhren",
+"1 Pck. Safranfäden (0,1 g)",
+"6 EL Ghee",
+"1 TL Advieh (oder Ras el Hanout)",
+"3 EL Honig",
+"1 Granatapfel",
+"50 g Pistazienkerne",
+"50 g Mandelstifte"
+],
+"min": 115,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Reis",
+"Region|orientalisch",
+"Saison|Winter",
+"Familie|Gäste",
+"Zutaten|Reis",
+"Zutaten|Möhre",
+"Zutaten|Granatapfel",
+"Zutaten|Orange",
+"Zutaten|Pistazie"
+],
+"note": "Festlicher Reis aus dem Iran mit Safran, Orangenschale und Granatapfel, passt gut in die Adventszeit. Fürs Kleinkind Pistazien und Mandeln fein hacken oder weglassen.",
+"from": [
+"tag"
+],
+"first": "2026-12-11",
+"last": "2026-12-11"
+},
+{
+"name": "Schnelle Kartoffelpfanne mit Pilzen",
+"cat": "schnell",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/schnelle-kartoffelpfanne-mit-pilzen-45422#zutaten",
+"ing": [
+"600 g kleine Kartoffeln",
+"4 EL Olivenöl",
+"300 g Champignons (oder Pfifferlinge)",
+"200 g Kirschtomaten",
+"2 Schalotten",
+"1 Zweig Rosmarin",
+"1 Knoblauchzehe",
+"50 g Rucola",
+"100 g Ricotta"
+],
+"min": 30,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Kartoffeln",
+"Art|Pfanne",
+"Region|italienisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Kartoffel",
+"Zutaten|Champignon",
+"Zutaten|Kirschtomate",
+"Zutaten|Ricotta",
+"Zutaten|Rucola"
+],
+"note": "In einer halben Stunde auf dem Tisch, im Winter einfach mit Champignons. Fürs Kleinkind die Kirschtomaten vierteln und die Pilze klein schneiden.",
+"from": [
+"tag"
+],
+"first": "2026-12-11",
+"last": "2026-12-11"
+},
+{
+"name": "Schneller Gemüse-Bohnen-Eintopf mit Nudeln",
+"cat": "kinder",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/schneller-gemuese-bohnen-eintopf-82590#zutaten",
+"ing": [
+"1 l Gemüsebrühe",
+"1 rote Paprikaschote",
+"1 kleiner Kohlrabi",
+"1 Möhre",
+"100 g Staudensellerie",
+"100 g Zuckerschoten",
+"100 g Champignons",
+"1 Dose Kidneybohnen (ca. 250 g Abtropfgewicht)",
+"2 EL Olivenöl",
+"80 g Suppennudeln (kurze Röhren)",
+"2 TL Bärlauch-Pesto (Glas)"
+],
+"min": 30,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Hülsenfrüchte",
+"Art|Eintopf",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Kidneybohne",
+"Zutaten|Kohlrabi",
+"Zutaten|Möhre",
+"Zutaten|Paprika",
+"Zutaten|Suppennudel"
+],
+"note": "Bunter, milder Löffel-Eintopf mit kleinen Nudeln, den Kinder gut selbst essen. Fürs Kleinkind Gemüse klein würfeln, Bohnen leicht zerdrücken und die Brühe salzarm wählen.",
+"from": [
+"tag"
+],
+"first": "2026-12-11",
+"last": "2026-12-11"
+},
+{
+"name": "Schwarzwurzelgratin mit Lachs",
+"cat": "saisonal",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/schwarzwurzelgratin-9408#zutaten",
+"ing": [
+"1,5 kg Schwarzwurzeln",
+"2-3 EL Essig",
+"500 g Lachsfilet",
+"1/2 Bund Schnittlauch",
+"1 EL Sahne-Meerrettich (oder 3 cm frischer Meerrettich)",
+"200 g Sahne",
+"100 ml Gemüsebrühe",
+"2 EL geriebener Parmesan",
+"Fett für die Form"
+],
+"min": 60,
+"veg": false,
+"tags": [
+"Ernährung|Fisch",
+"Zeit|länger",
+"Grundlage|Gemüse pur",
+"Art|Auflauf/Ofen",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Zutaten|Schwarzwurzel",
+"Zutaten|Lachs",
+"Zutaten|Sahne",
+"Zutaten|Meerrettich"
+],
+"note": "Schwarzwurzeln haben jetzt Hochsaison, im Sahne-Gratin schmecken sie mild und nussig. Lachs im Ofen ganz durchgaren und fürs Kind auf Gräten prüfen; Meerrettich sparsam nehmen.",
+"from": [
+"tag"
+],
+"first": "2026-12-11",
+"last": "2026-12-11"
+},
+{
+"name": "Spaghetti Napoli",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/spaghetti-napoli/#wprm-recipe-container-40463",
+"ing": [
+"500 g Spaghetti",
+"800 g passierte Tomaten",
+"1 große Zwiebel",
+"2 Knoblauchzehen",
+"3 EL Olivenöl",
+"1 EL Tomatenmark",
+"2 TL italienische Kräuter",
+"1 TL Zucker",
+"2 Stängel Basilikum",
+"Parmesan zum Servieren (optional)"
+],
+"min": 25,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Nudeln",
+"Region|italienisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Spaghetti",
+"Zutaten|Tomate",
+"Zutaten|Zwiebel"
+],
+"note": "Der schnelle Klassiker für volle Tage, mild und von allen gemocht. Fürs Kleinkind die Spaghetti kürzer brechen.",
+"from": [
+"emmi"
+],
+"first": "2026-12-11",
+"last": "2026-12-11"
+},
+{
+"name": "Vegane Wirsingrouladen mit Rotkohl",
+"cat": "gesund",
+"source": "eatsmarter.de",
+"link": "https://eatsmarter.de/rezepte/vegane-wirsingrouladen",
+"ing": [
+"1 kg Rotkohl",
+"2 Zwiebeln",
+"2 EL Rapsöl",
+"3 EL Apfelessig",
+"1 Prise Nelkenpulver",
+"1 Zimtstange",
+"2 Möhren",
+"150 g rote Linsen",
+"200 ml Gemüsebrühe",
+"100 ml Orangensaft",
+"8 Wirsingblätter (ca. 225 g)",
+"4 altbackene Vollkornbrötchen",
+"250 ml Haferdrink",
+"3 Stiele Petersilie",
+"3 EL Speisestärke",
+"1 Prise Muskatnuss",
+"6 Trockenpflaumen",
+"150 g Pflaumenmus",
+"1 Prise Zimt"
+],
+"min": 100,
+"veg": true,
+"tags": [
+"Ernährung|vegan",
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Gemüse pur",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|Vorkochen/Reste",
+"Zutaten|Wirsing",
+"Zutaten|Rotkohl",
+"Zutaten|Linse",
+"Zutaten|Möhre",
+"Zutaten|Pflaume"
+],
+"note": "Wintergemüse satt, mit Linsenfüllung und Rotkohl ballaststoffreich und ganz ohne Fleisch. Fürs Kleinkind die Roulade aufschneiden, die Füllung ist schön weich.",
+"from": [
+"tag"
+],
+"first": "2026-12-11",
+"last": "2026-12-11"
+},
+{
+"name": "Vegetarische Quesadillas",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/quesadillas/#wprm-recipe-container-224750",
+"ing": [
+"4 Tortilla-Wraps",
+"200 g Cheddar",
+"150 g rote Paprika",
+"100 g Kirschtomaten",
+"90 g rote Zwiebeln",
+"2 Knoblauchzehen",
+"2 Stängel Koriander (oder Petersilie)",
+"1 grüne Peperoni",
+"1 Dose Mais (140 g Abtropfgewicht)",
+"1 TL Limettensaft",
+"1 EL Olivenöl"
+],
+"min": 35,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Brot/Teig",
+"Art|Pfanne",
+"Region|mexikanisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Tortilla",
+"Zutaten|Cheddar",
+"Zutaten|Paprika",
+"Zutaten|Mais"
+],
+"note": "Knusprige Käse-Wraps zum In-die-Hand-Nehmen, Kinder lieben sie. Fürs Kleinkind die Peperoni weglassen und in Streifen schneiden.",
+"from": [
+"emmi"
+],
+"first": "2026-12-11",
+"last": "2026-12-11"
 }
 ]
 }
