@@ -34,10 +34,12 @@ async function needLater(id){const t=needTasks().find(x=>x.id===id);if(!t)return
   await S.store.setPath("food/needp/"+id,{until,by:S.me||"",at:Date.now()});toast("Eine Woche später");render()}
 function needBar(I){const p=Math.min(1,I.fill);return `<span class="needbar${I.st?" "+I.st:""}" aria-hidden="true"><i style="width:${Math.round(p*100)}%"></i></span>`}
 function needRow(I){const t=I.t,sub=[`etwa ${needEveryL(t.every||28)}`,I.last?`zuletzt ${needAgo(I.last.at)}${I.last.by?" ("+pInit(I.last.by)+")":""}`:"noch nie abgehakt",needWhoTxt(I)].join(" · ");
-  return `<li class="needrow${I.today?" hdone":""}"><div class="needl"><b>${esc(t.name)}${I.st==="voll"?' <em class="needst voll">voll</em>':I.st==="bald"?' <em class="needst">bald</em>':""}${I.later?' <em class="needst">⏭ später</em>':""}${!I.today&&needThisWeek(I)?' <em class="needst">voll bis '+DAYS[(new Date(I.due).getDay()+6)%7]+'</em>':""}</b>${needBar(I)}<span class="freq">${esc(sub)}</span></div><button class="hchk" data-need="${esc(t.id)}" aria-pressed="${!!I.today}" aria-label="${esc(t.name)} ${I.today?"heute erledigt, Tipp nimmt den Haken zurück":"abhaken"}">${I.today?"✓":""}</button></li>`}
+  return `<li class="needrow${I.today?" hdone":""}"><div class="needl"><b>${esc(t.name)}${I.st==="voll"?' <em class="needst voll">voll</em>':I.st==="bald"?' <em class="needst">bald</em>':""}${I.later?' <em class="needst">⏭ später</em>':""}${!I.today&&needThisWeek(I)?' <em class="needst">voll bis '+DAYS[(new Date(I.due).getDay()+6)%7]+'</em>':!I.today&&needSoon(I)?' <em class="needst nowrap">voll etwa '+DAYS[(new Date(I.due).getDay()+6)%7]+' '+new Date(I.due).getDate()+'.</em>':""}</b>${needBar(I)}<span class="freq">${esc(sub)}</span></div><button class="hchk" data-need="${esc(t.id)}" aria-pressed="${!!I.today}" aria-label="${esc(t.name)} ${I.today?"heute erledigt, Tipp nimmt den Haken zurück":"abhaken"}">${I.today?"✓":""}</button></li>`}
 // Abschnitt im Haushalt (zugeklappt), volle zuerst
 // Jetzt dran (voll oder heute erledigt): steht in „Diese Woche“
 // Florian 22.11.2026: „Wenn es spätestens diese Woche gemacht werden muss, dann auch hoch“: voll wird bis Sonntagabend
+// Florian 12.12.2026: „Erst ab einer Woche Rest“: Datum, wann der Balken voll ist, nur bei höchstens 7 Tagen Rest
+const needSoon=I=>I.fill<1&&I.due-Date.now()<=7*NEED_DAY;
 const needWkEnd=()=>+addDays(mondayOf(new Date()),7),needThisWeek=I=>I.fill<1&&I.due<needWkEnd();
 const needDue=I=>I.fill>=1||!!I.today||needThisWeek(I);
 function needDueHtml(){const L=needTasks().map(t=>needInfo(t)).filter(needDue).sort((a,b)=>b.fill-a.fill);return L.length?`<div class="donesep needsep">🫧 Nach Bedarf, diese Woche dran</div><ul class="needlist needdue">${L.map(needRow).join("")}</ul>`:""}
