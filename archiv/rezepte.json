@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-11",
-"n": 300,
+"updated": "2026-12-12",
+"n": 310,
 "items": [
 {
 "name": "Buddha Bowl mit Erdnusssoße",
@@ -11821,6 +11821,384 @@
 ],
 "first": "2026-12-11",
 "last": "2026-12-11"
+},
+{
+"name": "Blumenkohl im Backofen geröstet",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/blumenkohl-im-backofen/#wprm-recipe-container-594",
+"ing": [
+"1 Blumenkohl (ca. 1 kg)",
+"2 Knoblauchzehen",
+"2 EL Zitronensaft",
+"3 EL Olivenöl",
+"Parmesan zum Servieren"
+],
+"min": 30,
+"wx": "warm",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Gemüse pur",
+"Art|Auflauf/Ofen",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Blumenkohl",
+"Zutaten|Parmesan",
+"Zutaten|Knoblauch"
+],
+"note": "Leicht und schnell: gerösteter Blumenkohl mit Parmesan, dazu Brot, Couscous oder ein Dip. Röschen sind gut mit der Hand zu essen.",
+"from": [
+"emmi"
+],
+"first": "2026-12-12",
+"last": "2026-12-12"
+},
+{
+"name": "Filoteig-Tarte mit Wurzelgemüse und Ziegenkäse",
+"cat": "gesund",
+"source": "eatsmarter.de",
+"link": "https://eatsmarter.de/rezepte/filoteig-tarte-mit-wurzelgemuese-und-ziegenkaese",
+"ing": [
+"550 g Pastinaken",
+"700 g bunte Baby-Möhren",
+"1 EL Honig",
+"2 TL Fenchelsamen",
+"2 EL Olivenöl",
+"150 g Babyspinat",
+"0,5 Bund Schnittlauch",
+"300 g Ricotta",
+"150 g Ziegenfrischkäse",
+"2 Eier",
+"0,5 Bio-Zitrone",
+"50 g Butter",
+"6 Filoteigblätter",
+"2 Zweige Thymian"
+],
+"min": 90,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Brot/Teig",
+"Art|Auflauf/Ofen",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Pastinake",
+"Zutaten|Möhre",
+"Zutaten|Ricotta",
+"Zutaten|Spinat",
+"Zutaten|Ziegenkäse"
+],
+"note": "Knusprige Tarte mit süßlichem Wurzelgemüse aus dem Ofen, viel Gemüse und Ballaststoffe. Ziegenfrischkäse aus pasteurisierter Milch nehmen; die Eier stocken im Ofen ganz durch.",
+"from": [
+"tag"
+],
+"first": "2026-12-12",
+"last": "2026-12-12"
+},
+{
+"name": "Hähnchenkeulen mit Möhrenpommes",
+"cat": "kinder",
+"source": "lecker.de",
+"link": "https://www.lecker.de/haehnchenkeulen-mit-moehrenpommes-63385.html",
+"ing": [
+"8 Hähnchenunterkeulen",
+"3 EL Olivenöl",
+"1 TL Honig",
+"1 TL Paprikapulver edelsüß",
+"3 EL Sesam",
+"500 g Möhren",
+"1 Prise Zucker",
+"250 g Express-Reis Risi-Bisi",
+"5 Stiele Petersilie",
+"6 Halme Schnittlauch",
+"150 g Schmand",
+"2 EL Milch",
+"1 TL Apfelessig"
+],
+"min": 30,
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|30 Min",
+"Grundlage|Reis",
+"Art|Auflauf/Ofen",
+"Familie|kleinkindtauglich",
+"Zutaten|Hähnchen",
+"Zutaten|Möhre",
+"Zutaten|Reis",
+"Zutaten|Schmand"
+],
+"note": "Keulen zum Anfassen, Möhren als Pommes und ein milder Schmand-Dip: das essen Kinder gern selbst. Keulen ganz durchgaren (kein rosa Saft am Knochen), fürs Kleinkind das Fleisch vom Knochen lösen.",
+"from": [
+"tag"
+],
+"first": "2026-12-12",
+"last": "2026-12-12"
+},
+{
+"name": "Kartoffelpuffer",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/omas-kartoffelpuffer-rezept/#wprm-recipe-container-31822",
+"ing": [
+"1 kg vorwiegend festkochende Kartoffeln",
+"2 Eier",
+"2 Zwiebeln",
+"1 TL Zitronensaft",
+"1 Prise Muskatnuss",
+"Pflanzenöl zum Braten"
+],
+"min": 35,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Kartoffeln",
+"Art|Pfanne",
+"Region|deutsch/bayerisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Kartoffel",
+"Zutaten|Zwiebel",
+"Zutaten|Ei"
+],
+"note": "Klassiker mit Apfelmus, den Kinder lieben. Puffer gut durchbraten, damit das Ei ganz gar ist.",
+"from": [
+"emmi"
+],
+"first": "2026-12-12",
+"last": "2026-12-12"
+},
+{
+"name": "Lachs braten",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/lachs-braten/#wprm-recipe-container-253596",
+"ing": [
+"4 Lachsfilets (je ca. 125–150 g)",
+"1 EL Rapsöl",
+"1 EL Butter",
+"1 Knoblauchzehe",
+"einige Zweige Thymian oder Rosmarin",
+"0,5 Bio-Zitrone"
+],
+"min": 15,
+"wx": "warm",
+"veg": false,
+"tags": [
+"Ernährung|Fisch",
+"Zeit|bis 20 Min",
+"Art|Pfanne",
+"Familie|kleinkindtauglich",
+"Zutaten|Lachs",
+"Zutaten|Zitrone",
+"Zutaten|Knoblauch"
+],
+"note": "Leichtes Abendessen in 15 Minuten, dazu Reis oder Kartoffeln und Gemüse. Fürs Kleinkind den Lachs ganz durchgaren (nicht glasig) und auf Gräten prüfen.",
+"from": [
+"emmi"
+],
+"first": "2026-12-12",
+"last": "2026-12-12"
+},
+{
+"name": "Lasagnesuppe",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/lasagnesuppe/#wprm-recipe-container-263344",
+"ing": [
+"8 Lasagneplatten (ca. 150 g)",
+"1 l Rinder- oder Gemüsefond",
+"500 g Rinderhackfleisch",
+"400 g passierte Tomaten",
+"50 g Knollensellerie",
+"2 Zwiebeln",
+"2 Knoblauchzehen",
+"1 Möhre",
+"2 EL Tomatenmark",
+"1 TL Oregano",
+"1 TL Basilikum getrocknet",
+"1 Prise Zucker",
+"2 EL Olivenöl",
+"Crème fraîche zum Servieren",
+"Basilikumblätter zum Servieren"
+],
+"min": 40,
+"wx": "kalt",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Grundlage|Nudeln",
+"Art|Suppe",
+"Region|italienisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Hackfleisch",
+"Zutaten|Lasagneplatte",
+"Zutaten|Tomate",
+"Zutaten|Möhre"
+],
+"note": "Deftiger One-Pot für kalte, nasse Tage: schmeckt wie Lasagne, geht aber schneller. Hack ganz durchgaren, fürs Kind die Nudelstücke klein brechen.",
+"from": [
+"emmi"
+],
+"first": "2026-12-12",
+"last": "2026-12-12"
+},
+{
+"name": "Schnelle Asia-Nudelpfanne mit Tofu",
+"cat": "schnell",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/schnelle-asia-nudelpfanne-mit-tofu-93993#zutaten",
+"ing": [
+"3 EL Rapsöl",
+"500 g Asia-Gemüsemix (TK)",
+"2 EL Speisestärke",
+"400 g Natur-Tofu",
+"200 g Mie-Nudeln",
+"6 EL süßsaure Chili-Sauce",
+"4 EL Sojasauce",
+"2 EL Limettensaft"
+],
+"min": 20,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Ernährung|vegan",
+"Zeit|bis 20 Min",
+"Grundlage|Nudeln",
+"Art|Pfanne",
+"Region|asiatisch",
+"Zutaten|Mie-Nudel",
+"Zutaten|Tofu",
+"Zutaten|Asia-Gemüse"
+],
+"note": "In 20 Minuten fertig, mit Tiefkühlgemüse kaum Schnippelarbeit. Fürs Kleinkind eine Portion vor der Chili-Sauce abnehmen und die Nudeln klein schneiden.",
+"from": [
+"tag"
+],
+"first": "2026-12-12",
+"last": "2026-12-12"
+},
+{
+"name": "Steckrübenpuffer",
+"cat": "saisonal",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/steckruebenpuffer-58773#zutaten",
+"ing": [
+"400 g Steckrübe",
+"300 g festkochende Kartoffeln",
+"1 Zwiebel",
+"1 Ei",
+"2 EL Mehl",
+"1 TL getrockneter Majoran",
+"2 TL körniger Senf",
+"Öl zum Braten"
+],
+"min": 60,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Kartoffeln",
+"Art|Pfanne",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Steckrübe",
+"Zutaten|Kartoffel",
+"Zutaten|Zwiebel",
+"Zutaten|Ei"
+],
+"note": "Steckrüben haben jetzt im Winter Saison und machen die Puffer leicht süßlich. Dazu passen Apfelmus oder Kräuterquark; fürs Kind die Puffer gut durchbraten.",
+"from": [
+"tag"
+],
+"first": "2026-12-12",
+"last": "2026-12-12"
+},
+{
+"name": "Tortellini al Forno",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/tortellini-al-forno/#wprm-recipe-container-238997",
+"ing": [
+"750 g Tortellini mit Ricotta-Füllung (Kühlregal)",
+"800 g geschälte Tomaten (Dose)",
+"250 g Sahne",
+"150 g milder Gouda",
+"50 g Zwiebel",
+"1 Knoblauchzehe",
+"1 EL italienische Kräuter",
+"1/4 TL Zucker"
+],
+"min": 30,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Nudeln",
+"Art|Auflauf/Ofen",
+"Region|italienisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Tortellini",
+"Zutaten|Tomate",
+"Zutaten|Gouda",
+"Zutaten|Sahne"
+],
+"note": "Überbackene Tortellini in Tomaten-Sahne-Soße, in 30 Minuten fertig und wärmend. Mild genug fürs Kleinkind.",
+"from": [
+"emmi"
+],
+"first": "2026-12-12",
+"last": "2026-12-12"
+},
+{
+"name": "Türkische Hackfleischpastete",
+"cat": "exotisch",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/tuerkische-hackfleischpastete-73412#zutaten",
+"ing": [
+"125 g Mehl",
+"125 g kalte Butter",
+"125 g Magerquark",
+"4 grüne Spitzpaprika",
+"2 kleine Zwiebeln",
+"1 Knoblauchzehe",
+"0,5 Bund Petersilie",
+"8 Stängel Minze",
+"120 g Feta",
+"4 EL Olivenöl",
+"500 g Lammhackfleisch",
+"1 TL getrockneter Oregano",
+"1 TL Pul Biber",
+"4 EL Tomatenmark",
+"200 g Naturjoghurt",
+"2 Eier"
+],
+"min": 80,
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Grundlage|Brot/Teig",
+"Art|Auflauf/Ofen",
+"Region|orientalisch",
+"Familie|Vorkochen/Reste",
+"Familie|Gäste",
+"Zutaten|Lammhack",
+"Zutaten|Spitzpaprika",
+"Zutaten|Feta",
+"Zutaten|Joghurt",
+"Zutaten|Minze"
+],
+"note": "Türkisch gewürzte Lammhack-Füllung mit Minze und Feta unter einem Joghurt-Guss im Quark-Mürbeteig, schmeckt auch kalt am nächsten Tag. Pul Biber für das Kleinkind reduzieren oder weglassen; das Hack ganz durchgaren.",
+"from": [
+"tag"
+],
+"first": "2026-12-12",
+"last": "2026-12-12"
 }
 ]
 }
