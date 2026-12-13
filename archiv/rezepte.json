@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-12",
-"n": 310,
+"updated": "2026-12-13",
+"n": 320,
 "items": [
 {
 "name": "Buddha Bowl mit Erdnusssoße",
@@ -12199,6 +12199,381 @@
 ],
 "first": "2026-12-12",
 "last": "2026-12-12"
+},
+{
+"name": "Fenchel-Fleisch-Bällchen in Tomatensoße",
+"cat": "kinder",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/fenchel-fleisch-baellchen-96522#zutaten",
+"ing": [
+"1/2 Fenchelknolle",
+"120 g Möhren",
+"400 g Rinderhackfleisch",
+"1 TL mildes Currypulver",
+"2 EL Öl",
+"400 g passierte Tomaten"
+],
+"min": 35,
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Art|Pfanne",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Hackfleisch",
+"Zutaten|Fenchel",
+"Zutaten|Möhre",
+"Zutaten|Tomate"
+],
+"note": "Kleine Bällchen mit versteckt geriebenem Gemüse, die Kinder gut mit der Hand oder Gabel essen. Cayenne weglassen und die Bällchen ganz durchgaren; dazu Nudeln oder Reis.",
+"from": [
+"tag"
+],
+"first": "2026-12-13",
+"last": "2026-12-13"
+},
+{
+"name": "Gebackene Tortellini mit Pastinake und Brokkoli",
+"cat": "saisonal",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/gebackene-tortellini-mit-pastinake-98708#zutaten",
+"ing": [
+"350 g Pastinaken",
+"2 Schalotten",
+"2 Knoblauchzehen",
+"250 g Sahne",
+"250 ml Milch",
+"400 g Brokkoli",
+"700 g Tortellini mit Käse- oder Gemüsefüllung (Kühlregal)",
+"120 g Emmentaler",
+"6 Stängel Petersilie",
+"4 EL Semmelbrösel"
+],
+"min": 50,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Nudeln",
+"Art|Auflauf/Ofen",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Pastinake",
+"Zutaten|Tortellini",
+"Zutaten|Brokkoli",
+"Zutaten|Emmentaler"
+],
+"note": "Pastinaken haben gerade Hochsaison und machen die Soße mild und leicht süßlich. Mengen auf 4 Personen verdoppelt.",
+"from": [
+"tag"
+],
+"first": "2026-12-13",
+"last": "2026-12-13"
+},
+{
+"name": "Hähnchen-Curry-Geschnetzeltes",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/haehnchen-curry-geschnetzeltes/#wprm-recipe-container-435",
+"ing": [
+"600 g Hähnchenbrustfilet",
+"1 mittelgroße Zwiebel",
+"2 gehäufte TL mildes Currypulver",
+"200 ml Schlagsahne",
+"500 ml Hühnerbrühe",
+"1 EL Mehl",
+"2 EL Pflanzenöl",
+"Petersilie zum Garnieren"
+],
+"min": 30,
+"wx": "egal",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|30 Min",
+"Art|Pfanne",
+"Familie|kleinkindtauglich",
+"Zutaten|Hähnchen",
+"Zutaten|Sahne",
+"Zutaten|Zwiebel"
+],
+"note": "In 30 Minuten fertig, mit Reis ein mildes Familienessen. Mildes Currypulver nehmen und das Hähnchen ganz durchgaren.",
+"from": [
+"emmi"
+],
+"first": "2026-12-13",
+"last": "2026-12-13"
+},
+{
+"name": "Kichererbsensalat mit Feta und Gurke",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/kichererbsensalat/#wprm-recipe-container-220732",
+"ing": [
+"250 g Kirschtomaten",
+"150 g Feta",
+"30 g glatte Petersilie",
+"2 Dosen Kichererbsen (je ca. 240 g abgetropft)",
+"1 Salatgurke (ca. 450 g)",
+"1 rote Zwiebel",
+"5 EL Olivenöl",
+"1 TL gemahlener Kreuzkümmel",
+"1 TL Piment (nach Belieben)",
+"4 EL Zitronensaft",
+"1 Knoblauchzehe",
+"1 TL Honig"
+],
+"min": 25,
+"wx": "warm",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Hülsenfrüchte",
+"Art|Salat",
+"Region|orientalisch",
+"Familie|Vorkochen/Reste",
+"Zutaten|Kichererbse",
+"Zutaten|Feta",
+"Zutaten|Gurke"
+],
+"note": "Leichtes, schnelles Abendessen ohne Kochen, gut mit Fladenbrot. Fürs Kleinkind Kichererbsen leicht zerdrücken.",
+"from": [
+"emmi"
+],
+"first": "2026-12-13",
+"last": "2026-12-13"
+},
+{
+"name": "Kohlrabischnitzel",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/kohlrabischnitzel/#wprm-recipe-container-224720",
+"ing": [
+"3 mittelgroße Kohlrabi",
+"2 Eier (M)",
+"100 g Paniermehl",
+"60 g Mehl",
+"1 EL Senf",
+"4 Zitronenscheiben",
+"Pflanzenöl zum Braten"
+],
+"min": 35,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Gemüse pur",
+"Art|Pfanne",
+"Familie|kleinkindtauglich",
+"Zutaten|Kohlrabi",
+"Zutaten|Ei",
+"Zutaten|Paniermehl"
+],
+"note": "Knusprig panierte Kohlrabischeiben, dazu Kartoffeln oder Kartoffelsalat. Die Panade wird ganz durchgebraten, für Kinder in Streifen schneiden.",
+"from": [
+"emmi"
+],
+"first": "2026-12-13",
+"last": "2026-12-13"
+},
+{
+"name": "Koreanische Gemüse-Pancakes (Yachaejeon)",
+"cat": "exotisch",
+"source": "eatsmarter.de",
+"link": "https://eatsmarter.de/rezepte/koreanische-gemuese-pancakes",
+"ing": [
+"2 Frühlingszwiebeln",
+"2 Möhren",
+"1 Zucchini",
+"3 Knoblauchzehen",
+"100 g Dinkel-Vollkornmehl",
+"30 g Reismehl",
+"20 g Kartoffelstärke",
+"2 EL Rapsöl",
+"60 ml Sojasauce",
+"1 EL geröstetes Sesamöl",
+"1 EL Reissirup",
+"1 Prise Chiliflocken",
+"1 EL Sesam"
+],
+"min": 30,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Ernährung|vegan",
+"Zeit|30 Min",
+"Grundlage|Gemüse pur",
+"Art|Pfanne",
+"Region|asiatisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Zucchini",
+"Zutaten|Möhre",
+"Zutaten|Frühlingszwiebel"
+],
+"note": "Knusprige Gemüsepfannkuchen aus Korea mit Sojasoßen-Dip, vegan und schnell. Fürs Kleinkind die Chiliflocken weglassen und den Dip sparsam nehmen.",
+"from": [
+"tag"
+],
+"first": "2026-12-13",
+"last": "2026-12-13"
+},
+{
+"name": "Linsen-Mandel-Braten mit Tomaten-Sugo",
+"cat": "gesund",
+"source": "eatsmarter.de",
+"link": "https://eatsmarter.de/rezepte/linsen-mandel-braten-mit-sugo",
+"ing": [
+"200 g braune Linsen",
+"1 große Zwiebel",
+"2 Knoblauchzehen",
+"1 Stange Staudensellerie",
+"130 g Champignons",
+"1/3 Bund Petersilie",
+"2 EL Olivenöl",
+"3 EL Mandelkerne",
+"3 EL Vollkorn-Semmelbrösel",
+"25 g Rosinen",
+"1 großes Ei",
+"270 g Kirschtomaten",
+"40 g gegrillte Paprika (Glas, abgetropft)",
+"1 EL Weißweinessig"
+],
+"min": 120,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Hülsenfrüchte",
+"Art|Auflauf/Ofen",
+"Saison|Winter",
+"Familie|Vorkochen/Reste",
+"Familie|Gäste",
+"Zutaten|Linse",
+"Zutaten|Mandel",
+"Zutaten|Champignon",
+"Zutaten|Kirschtomate"
+],
+"note": "Vegetarischer Braten mit viel Eiweiß und Ballaststoffen, passt gut in die Adventszeit. Das Ei gart im Braten ganz durch; Scheiben fürs Kleinkind klein schneiden.",
+"from": [
+"tag"
+],
+"first": "2026-12-13",
+"last": "2026-12-13"
+},
+{
+"name": "Rindfleischsuppe nach Omas Rezept",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/rindfleischsuppe/#wprm-recipe-container-44507",
+"ing": [
+"350 g Suppenfleisch vom Rind (z. B. Brust oder Tafelspitz)",
+"1 Beinscheibe",
+"2 Möhren (ca. 230 g)",
+"1 große Zwiebel",
+"1 kleine Lauchstange (ca. 170 g)",
+"80 g Sellerie",
+"20 g krause Petersilie",
+"8 Pfefferkörner",
+"4 Nelken",
+"3 Wacholderbeeren",
+"1 Lorbeerblatt",
+"Suppennudeln (nach Belieben)"
+],
+"min": 125,
+"wx": "kalt",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Art|Suppe",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|Vorkochen/Reste",
+"Familie|kleinkindtauglich",
+"Zutaten|Rindfleisch",
+"Zutaten|Möhre",
+"Zutaten|Lauch",
+"Zutaten|Sellerie"
+],
+"note": "Wärmende Brühe mit Gemüse für kalte, nasse Wintertage, lässt sich gut vorkochen. Fleisch weich garen und fürs Kleinkind klein zupfen; Gewürze vorher herausnehmen.",
+"from": [
+"emmi"
+],
+"first": "2026-12-13",
+"last": "2026-12-13"
+},
+{
+"name": "Schnelle Gemüsepfanne mit Schafskäse",
+"cat": "schnell",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/schnelle-gemuesepfanne-mit-schafskaese-45420#zutaten",
+"ing": [
+"3 Paprikaschoten (rot, gelb, orange)",
+"2 kleine Zucchini (à ca. 150 g)",
+"2 Zwiebeln",
+"2 Knoblauchzehen",
+"8 Zweige Thymian",
+"4 EL Olivenöl",
+"150 ml Gemüsebrühe",
+"1 Bund Basilikum",
+"200 g Schafskäse (Feta)"
+],
+"min": 25,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Gemüse pur",
+"Art|Pfanne",
+"Familie|kleinkindtauglich",
+"Zutaten|Paprika",
+"Zutaten|Zucchini",
+"Zutaten|Feta"
+],
+"note": "In 25 Minuten fertig, dazu Fladenbrot, Couscous oder Reis. Bunt und mild, Feta ist pasteurisiert und darf mit.",
+"from": [
+"tag"
+],
+"first": "2026-12-13",
+"last": "2026-12-13"
+},
+{
+"name": "Schneller Nudelauflauf mit Tomate und Mozzarella",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/nudelauflauf-tomate-mozzarella/#wprm-recipe-container-17567",
+"ing": [
+"500 g Kirschtomaten",
+"400 g Nudeln (z. B. Penne Rigate)",
+"500 g passierte Tomaten",
+"200 g Sahne",
+"30 g Parmesan",
+"20 g Basilikum",
+"2 Kugeln Mozzarella (à 125 g)",
+"2 Knoblauchzehen",
+"1 rote Zwiebel",
+"1 Peperoni (nach Belieben)",
+"1 Prise Zucker",
+"2 EL Olivenöl"
+],
+"min": 35,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Nudeln",
+"Art|Auflauf/Ofen",
+"Region|italienisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Nudel",
+"Zutaten|Tomate",
+"Zutaten|Mozzarella"
+],
+"note": "Warmer, käsiger Ofen-Klassiker für kalte Tage, den Kinder lieben. Peperoni fürs Kleinkind weglassen.",
+"from": [
+"emmi"
+],
+"first": "2026-12-13",
+"last": "2026-12-13"
 }
 ]
 }
