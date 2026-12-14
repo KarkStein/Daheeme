@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-13",
-"n": 320,
+"updated": "2026-12-14",
+"n": 340,
 "items": [
 {
 "name": "Buddha Bowl mit Erdnusssoße",
@@ -12574,6 +12574,781 @@
 ],
 "first": "2026-12-13",
 "last": "2026-12-13"
+},
+{
+"name": "Bandnudeln mit Kohl und Feta in Saure-Sahne-Soße",
+"source": "www.kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/nudeln-mit-kohl-und-feta-28295#zutaten",
+"ing": [
+"600 g Weißkohl oder Spitzkohl",
+"2 Schalotten",
+"400 g breite Bandnudeln",
+"2 TL Kümmelsamen",
+"2 EL Butter",
+"200 g saure Sahne",
+"1 TL Paprikapulver, edelsüß",
+"1 TL Paprikapulver, rosenscharf",
+"150 g Feta",
+"1 Bund Schnittlauch"
+],
+"min": 20,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|bis 20 Min",
+"Grundlage|Nudeln",
+"Art|Pfanne",
+"Familie|kleinkindtauglich",
+"Saison|Winter",
+"Zutaten|Weißkohl",
+"Zutaten|Bandnudel",
+"Zutaten|Feta"
+],
+"note": "Schnelles Wintergemüse-Pastagericht (auf 4 Personen verdoppelt); fürs Kind nur edelsüßes Paprikapulver.",
+"from": [
+"woche"
+],
+"first": "2026-12-14",
+"last": "2026-12-14"
+},
+{
+"name": "Gebratener Rosenkohl mit Berglinsen und Balsamico",
+"source": "www.kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/gebratener-rosenkohl-mit-linsen-93741#zutaten",
+"ing": [
+"6 getrocknete Tomaten",
+"1 EL Rosinen",
+"60 ml Gemüsebrühe (statt Weißwein)",
+"400 g Rosenkohl",
+"150 g Berglinsen",
+"4 EL Rapsöl",
+"1 EL Honig",
+"1 TL frisch geriebener Meerrettich",
+"1 EL Aceto balsamico"
+],
+"min": 30,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Hülsenfrüchte",
+"Art|Pfanne",
+"Art|Salat",
+"Saison|Winter",
+"Zutaten|Rosenkohl",
+"Zutaten|Linse",
+"Zutaten|Tomate"
+],
+"note": "Leichtes, warmes Linsengericht; den Weißwein durch Brühe ersetzen und den Meerrettich fürs Kind weglassen. Dazu Brot.",
+"from": [
+"woche"
+],
+"first": "2026-12-14",
+"last": "2026-12-14"
+},
+{
+"name": "Gebratenes Fischfilet auf Paprika-Sauerkraut mit saurer Sahne",
+"source": "www.kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/schnelle-gebratene-fischfilets-mit-sauerkraut-86386#zutaten",
+"ing": [
+"2 große Zwiebeln",
+"4 EL neutrales Öl",
+"2 TL Kümmelsamen",
+"4 Fischfilets à ca. 180 g (z. B. Zander oder Seelachs)",
+"2 EL Zitronensaft",
+"2 EL Butter",
+"600 g gegartes Sauerkraut",
+"2 TL Paprikapulver, edelsüß",
+"1 TL Paprikapulver, rosenscharf",
+"100 g saure Sahne",
+"1 Prise Zucker"
+],
+"min": 20,
+"wx": "egal",
+"veg": false,
+"tags": [
+"Ernährung|Fisch",
+"Zeit|bis 20 Min",
+"Art|Pfanne",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Zutaten|Fisch",
+"Zutaten|Sauerkraut",
+"Zutaten|Zwiebel"
+],
+"note": "Schnelle Winterküche mit Fisch (auf 4 Personen verdoppelt); dazu Kartoffelstampf, fürs Kind nur edelsüßes Paprikapulver.",
+"from": [
+"woche"
+],
+"first": "2026-12-14",
+"last": "2026-12-14"
+},
+{
+"name": "Gefüllte Paprika mit Reis und Feta in Tomatensoße",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/gefuellte-paprika-vegetarisch/#wprm-recipe-container-226861",
+"ing": [
+"4 Paprikaschoten",
+"150 g Langkornreis",
+"150 g TK-Erbsen",
+"100 g Ajvar (für die Füllung)",
+"100 g Feta",
+"3 Frühlingszwiebeln",
+"2 Knoblauchzehen",
+"4 EL Tomatenmark",
+"4 EL Olivenöl",
+"2 TL Paprikapulver, edelsüß",
+"1 TL Thymian, getrocknet",
+"400 g stückige Tomaten",
+"2 Zwiebeln",
+"2 EL Ajvar (für die Soße)",
+"1 TL italienische Kräuter",
+"1 Prise Zucker"
+],
+"min": 65,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Reis",
+"Art|Auflauf/Ofen",
+"Region|orientalisch",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Saison|Winter",
+"Zutaten|Paprika",
+"Zutaten|Reis",
+"Zutaten|Feta",
+"Zutaten|Erbse"
+],
+"note": "Wärmendes Ofengericht ohne Fleisch; mildes Ajvar und edelsüßes Paprikapulver nehmen.",
+"from": [
+"woche"
+],
+"first": "2026-12-14",
+"last": "2026-12-14"
+},
+{
+"name": "Geschmorter Wirsing mit gebratenen Schupfnudeln",
+"source": "www.kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/geschmorter-wirsing-mit-gebratenen-schupfnudeln-9017#zutaten",
+"ing": [
+"20 g getrocknete Steinpilze",
+"1,5 kg Wirsing",
+"2 Zwiebeln",
+"1 Stängel Rosmarin",
+"6 Stängel glatte Petersilie",
+"40 g Margarine oder Butter",
+"200 ml Gemüsebrühe",
+"Muskatnuss",
+"4 EL Crème fraîche",
+"400 g Schupfnudeln (Kühlregal)"
+],
+"min": 50,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Kartoffeln",
+"Art|Pfanne",
+"Region|deutsch/bayerisch",
+"Familie|kleinkindtauglich",
+"Saison|Winter",
+"Zutaten|Wirsing",
+"Zutaten|Schupfnudel",
+"Zutaten|Steinpilz"
+],
+"note": "Deftig und wärmend (auf 4 Personen verdoppelt); Schupfnudeln mögen Kinder gern.",
+"from": [
+"woche"
+],
+"first": "2026-12-14",
+"last": "2026-12-14"
+},
+{
+"name": "Gnocchi mit Rote Bete, Schafskäse und Thymianbutter",
+"source": "www.kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/gnocchi-mit-rote-bete-und-meerettich-18443#zutaten",
+"ing": [
+"800 g Gnocchi (Kühlregal)",
+"4 Rote-Bete-Knollen (vorgegart)",
+"1 EL frisch geriebener Meerrettich",
+"4 EL Schafskäse",
+"8 Zweige Thymian",
+"1 EL Butter",
+"4 EL Olivenöl"
+],
+"min": 20,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|bis 20 Min",
+"Grundlage|Kartoffeln",
+"Art|Pfanne",
+"Familie|kleinkindtauglich",
+"Saison|Winter",
+"Zutaten|Gnocchi",
+"Zutaten|Rote Bete",
+"Zutaten|Schafskäse"
+],
+"note": "Leichte, schnelle Pfanne (von 1 auf 4 Portionen hochgerechnet); den Meerrettich fürs Kind weglassen oder erst am Tisch dazu.",
+"from": [
+"woche"
+],
+"first": "2026-12-14",
+"last": "2026-12-14"
+},
+{
+"name": "Ingwer-Fisch mit Rosenkohl in Kokossoße",
+"source": "www.kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/ingwer-fisch-mit-rosenkohl-7839#zutaten",
+"ing": [
+"800 g Rosenkohl",
+"1 Zwiebel",
+"2 Knoblauchzehen",
+"1 Stück Ingwer (ca. 2 cm)",
+"500 g festes Fischfilet (z. B. Kabeljau, Rotbarsch)",
+"4 EL Erdnussöl",
+"200 ml Gemüsefond",
+"150 g ungesüßte Kokosmilch",
+"2 TL Zitronensaft",
+"1 Bund Petersilie"
+],
+"min": 50,
+"wx": "egal",
+"veg": false,
+"tags": [
+"Ernährung|Fisch",
+"Zeit|länger",
+"Grundlage|Gemüse pur",
+"Art|Pfanne",
+"Region|asiatisch",
+"Saison|Winter",
+"Zutaten|Fisch",
+"Zutaten|Rosenkohl",
+"Zutaten|Kokosmilch",
+"Zutaten|Ingwer"
+],
+"note": "Milde Fischpfanne mit Wintergemüse; Fisch ganz durchgaren und fürs Kind auf Gräten prüfen. Dazu Reis.",
+"from": [
+"woche"
+],
+"first": "2026-12-14",
+"last": "2026-12-14"
+},
+{
+"name": "Kartoffel-Reis-Gratin mit Ajvar und Mozzarella",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/kartoffel-reis-gratin-im-balkan-style/#wprm-recipe-container-19432",
+"ing": [
+"800 g vorwiegend festkochende Kartoffeln",
+"750 ml Gemüsebrühe",
+"350 g Langkornreis",
+"250 g Mozzarella",
+"200 g Zwiebeln",
+"100 ml Olivenöl",
+"2 EL Ajvar, mild",
+"Butter für die Form"
+],
+"min": 60,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Kartoffeln",
+"Grundlage|Reis",
+"Art|Auflauf/Ofen",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Saison|Winter",
+"Zutaten|Kartoffel",
+"Zutaten|Reis",
+"Zutaten|Mozzarella",
+"Zutaten|Ajvar"
+],
+"note": "Wärmendes Ofengericht im Balkan-Stil; mildes Ajvar nehmen, dann isst das Kind gut mit.",
+"from": [
+"woche"
+],
+"first": "2026-12-14",
+"last": "2026-12-14"
+},
+{
+"name": "Käsepolenta mit Tomaten-Pilz-Soße",
+"source": "www.kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/kaesepolenta-mit-tomatenpilzen-3065#zutaten",
+"ing": [
+"500 ml Gemüsebrühe",
+"500 ml Milch",
+"200 g feiner Maisgrieß (Polenta)",
+"150 g Bergkäse oder Gouda (statt Taleggio/Fontina)",
+"1 EL Butter",
+"500 g Champignons",
+"1 Zwiebel",
+"2 Knoblauchzehen",
+"1/4 Bund Thymian",
+"2 EL Olivenöl",
+"1 Dose geschälte Tomaten (400 g)"
+],
+"min": 30,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Art|Pfanne",
+"Region|italienisch",
+"Familie|kleinkindtauglich",
+"Saison|Winter",
+"Zutaten|Polenta",
+"Zutaten|Champignon",
+"Zutaten|Tomate",
+"Zutaten|Käse"
+],
+"note": "Cremige, wärmende Polenta in 30 Minuten; Käse aus pasteurisierter Milch nehmen (Fontina ist oft Rohmilch).",
+"from": [
+"woche"
+],
+"first": "2026-12-14",
+"last": "2026-12-14"
+},
+{
+"name": "Labskaus vegetarisch mit Rote Bete und Spiegelei",
+"source": "eatsmarter.de",
+"link": "https://eatsmarter.de/rezepte/labskaus-vegetarisch",
+"ing": [
+"600 g mehligkochende Kartoffeln",
+"2 Zwiebeln",
+"2 Rote-Bete-Knollen",
+"2 EL Rapsöl",
+"1/4 TL Kümmelpulver",
+"1 Blatt Nori-Alge",
+"1 EL Sesam",
+"2 Stiele Dill",
+"1 EL Kapern",
+"60 g Senfgurke",
+"4 Eier"
+],
+"min": 45,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Kartoffeln",
+"Art|Pfanne",
+"Region|deutsch/bayerisch",
+"Familie|kleinkindtauglich",
+"Saison|Winter",
+"Zutaten|Kartoffel",
+"Zutaten|Rote Bete",
+"Zutaten|Ei",
+"Zutaten|Senfgurke"
+],
+"note": "Norddeutscher Klassiker ohne Fleisch; das Spiegelei fürs Kind von beiden Seiten durchbraten.",
+"from": [
+"woche"
+],
+"first": "2026-12-14",
+"last": "2026-12-14"
+},
+{
+"name": "Maultaschenauflauf in Tomaten-Sahnesoße",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/maultaschenauflauf/#wprm-recipe-container-182584",
+"ing": [
+"720 g Maultaschen aus dem Kühlregal",
+"400 g passierte Tomaten",
+"250 g Kirschtomaten",
+"125 ml Sahne",
+"100 g Emmentaler",
+"1 Bund Frühlingszwiebeln",
+"1 Knoblauchzehe",
+"15 g Butter",
+"1,5 EL Pflanzenöl",
+"1 EL Tomatenmark",
+"1 TL Zucker",
+"1,5 TL Oregano"
+],
+"min": 35,
+"wx": "kalt",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Grundlage|Brot/Teig",
+"Art|Auflauf/Ofen",
+"Region|deutsch/bayerisch",
+"Familie|kleinkindtauglich",
+"Saison|Winter",
+"Zutaten|Maultasche",
+"Zutaten|Tomate",
+"Zutaten|Emmentaler"
+],
+"note": "Fast ohne Arbeit aus dem Ofen; mit Gemüse-Maultaschen wird es vegetarisch.",
+"from": [
+"woche"
+],
+"first": "2026-12-14",
+"last": "2026-12-14"
+},
+{
+"name": "Ramen mit Huhn, Brokkoli und Ei",
+"source": "eatsmarter.de",
+"link": "https://eatsmarter.de/rezepte/ramen-mit-huhn-und-ei",
+"ing": [
+"450 g Hähnchenbrustfilet",
+"4 EL Sesamöl",
+"3 EL Reisessig",
+"3 EL Sojasauce",
+"350 g Brokkoli",
+"150 g grüne Bohnen",
+"200 g Ramen-Nudeln",
+"4 Eier",
+"1 rote Chilischote",
+"4 Frühlingszwiebeln",
+"1 Knoblauchzehe",
+"20 g Ingwer",
+"800 ml Geflügelbrühe",
+"1 Blatt Nori-Alge",
+"1/2 Scheibe Vollkorntoast",
+"1 TL schwarzer Sesam"
+],
+"min": 45,
+"wx": "kalt",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Grundlage|Nudeln",
+"Art|Suppe",
+"Region|asiatisch",
+"Saison|Winter",
+"Zutaten|Hähnchen",
+"Zutaten|Ramen-Nudel",
+"Zutaten|Brokkoli",
+"Zutaten|Ei"
+],
+"note": "Wärmende Nudelsuppe; die Eier 10 Minuten hart kochen statt wachsweich und die Chili erst am Tisch dazugeben.",
+"from": [
+"woche"
+],
+"first": "2026-12-14",
+"last": "2026-12-14"
+},
+{
+"name": "Reisnudeln mit Wirsing und Austernpilzen",
+"source": "www.kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/reisnudeln-mit-wirsing-1871#zutaten",
+"ing": [
+"300 g breite Reisnudeln",
+"400 g junge Wirsingblätter",
+"400 g Austernpilze",
+"1 rote Paprikaschote",
+"100 ml Gemüsebrühe",
+"4 EL Limettensaft",
+"4 EL helle Sojasauce",
+"4 EL Öl",
+"1 Prise Cayennepfeffer",
+"Koriander zum Bestreuen"
+],
+"min": 25,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Ernährung|vegan",
+"Zeit|30 Min",
+"Grundlage|Nudeln",
+"Art|Pfanne",
+"Region|asiatisch",
+"Saison|Winter",
+"Zutaten|Reisnudel",
+"Zutaten|Wirsing",
+"Zutaten|Austernpilz",
+"Zutaten|Paprika"
+],
+"note": "Leichte Asia-Pfanne mit Wintergemüse (auf 4 Personen verdoppelt); Cayenne fürs Kind weglassen, Pilze klein schneiden.",
+"from": [
+"woche"
+],
+"first": "2026-12-14",
+"last": "2026-12-14"
+},
+{
+"name": "Risi-Bisi-Reispfanne mit Kohlrabi in Sahne",
+"source": "www.kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/risi-bisi-reispfanne-58919#zutaten",
+"ing": [
+"2 Kohlrabi",
+"2 kleine Möhren",
+"2 kleine Zwiebeln",
+"1 EL Butter",
+"250 g 10-Minuten-Reis",
+"600 ml Gemüsebrühe",
+"200 g TK-Erbsen",
+"250 g Sahne"
+],
+"min": 20,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|bis 20 Min",
+"Grundlage|Reis",
+"Art|Pfanne",
+"Region|italienisch",
+"Familie|kleinkindtauglich",
+"Saison|Winter",
+"Zutaten|Reis",
+"Zutaten|Erbse",
+"Zutaten|Kohlrabi",
+"Zutaten|Möhre"
+],
+"note": "Milde, cremige Reispfanne in 20 Minuten (auf 4 Personen verdoppelt); ideal fürs Kleinkind.",
+"from": [
+"woche"
+],
+"first": "2026-12-14",
+"last": "2026-12-14"
+},
+{
+"name": "Spaghetti mit Hackbällchen in Tomatensoße",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/hackbaellchen-in-tomatensosse/#wprm-recipe-container-172",
+"ing": [
+"400 g Spaghetti",
+"400 g Rinderhackfleisch",
+"1 Kartoffel",
+"1 Ei",
+"1 Zwiebel",
+"4 EL Blattpetersilie",
+"2 EL Mehl zum Bestäuben",
+"5 EL Olivenöl",
+"500 ml passierte Tomaten",
+"2 EL Tomatenmark",
+"1 Prise Zucker",
+"Basilikum",
+"Parmesan zum Bestreuen"
+],
+"min": 35,
+"wx": "egal",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Grundlage|Nudeln",
+"Art|Pfanne",
+"Region|italienisch",
+"Familie|kleinkindtauglich",
+"Saison|Winter",
+"Zutaten|Hackfleisch",
+"Zutaten|Spaghetti",
+"Zutaten|Tomate"
+],
+"note": "Kinder-Klassiker mit milder Tomatensoße; Bällchen ganz durchgaren.",
+"from": [
+"woche"
+],
+"first": "2026-12-14",
+"last": "2026-12-14"
+},
+{
+"name": "Spanische Tortilla de patatas",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/spanische-tortilla-de-patatas/#wprm-recipe-container-188362",
+"ing": [
+"6 Eier",
+"300 g festkochende Kartoffeln",
+"100 ml Olivenöl",
+"2 Zwiebeln"
+],
+"min": 45,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Kartoffeln",
+"Art|Pfanne",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Saison|Winter",
+"Zutaten|Ei",
+"Zutaten|Kartoffel",
+"Zutaten|Zwiebel"
+],
+"note": "Einfaches Eier-Kartoffel-Gericht; ganz durchstocken lassen, damit das Ei fürs Kind fest ist. Dazu ein Salat.",
+"from": [
+"woche"
+],
+"first": "2026-12-14",
+"last": "2026-12-14"
+},
+{
+"name": "Türkischer Linsentopf mit roten Linsen",
+"source": "www.kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/tuerkischer-linsentopf-mit-roten-linsen-89423#zutaten",
+"ing": [
+"250 g festkochende Kartoffeln",
+"250 g Möhren",
+"2 Stangen Staudensellerie",
+"2 Zwiebeln",
+"2 Knoblauchzehen",
+"50 g Butter",
+"2 EL Tomatenmark",
+"1 TL Paprikapulver, edelsüß",
+"1,5 TL Currypulver",
+"1 l Gemüsefond",
+"150 g rote Linsen",
+"200 g stückige Tomaten",
+"1 Stängel Minze",
+"1 Bio-Zitrone",
+"4 EL Joghurt"
+],
+"min": 35,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Hülsenfrüchte",
+"Art|Eintopf",
+"Region|orientalisch",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Saison|Winter",
+"Zutaten|Linse",
+"Zutaten|Kartoffel",
+"Zutaten|Möhre",
+"Zutaten|Tomate"
+],
+"note": "Sämiger, wärmender Eintopf; rote Linsen zerfallen weich und sind gut fürs Kind.",
+"from": [
+"woche"
+],
+"first": "2026-12-14",
+"last": "2026-12-14"
+},
+{
+"name": "Vegetarische Tomatensuppe mit Nudeln und Gemüse",
+"source": "www.kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/tomatensuppe-mit-nudeln-97959#zutaten",
+"ing": [
+"100 g Suppennudeln (z. B. Hörnchen)",
+"1 EL Olivenöl",
+"750 g TK-Suppengemüse",
+"2 EL Tomatenmark",
+"1,2 l Gemüsebrühe"
+],
+"min": 25,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Ernährung|vegan",
+"Zeit|30 Min",
+"Grundlage|Gemüse pur",
+"Grundlage|Nudeln",
+"Art|Suppe",
+"Familie|kleinkindtauglich",
+"Saison|Winter",
+"Zutaten|Tomate",
+"Zutaten|Suppengemüse",
+"Zutaten|Nudel"
+],
+"note": "Leichte, schnelle Suppe aus dem Vorrat; Kinder mögen die Nudeln darin.",
+"from": [
+"woche"
+],
+"first": "2026-12-14",
+"last": "2026-12-14"
+},
+{
+"name": "Winter-Ratatouille mit Rosenkohl in Tomatensoße",
+"source": "www.kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/winter-ratatouille-mit-rosenkohl-21912#zutaten",
+"ing": [
+"500 g Rosenkohl",
+"2 Gemüsezwiebeln",
+"200 g Möhren",
+"200 g Staudensellerie",
+"4 EL Olivenöl",
+"400 g stückige Tomaten (Dose)",
+"250 ml kräftige Gemüsebrühe",
+"1-2 TL Kräuter der Provence"
+],
+"min": 45,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Ernährung|vegan",
+"Zeit|länger",
+"Grundlage|Gemüse pur",
+"Art|Eintopf",
+"Region|französisch",
+"Familie|Vorkochen/Reste",
+"Saison|Winter",
+"Zutaten|Rosenkohl",
+"Zutaten|Möhre",
+"Zutaten|Sellerie",
+"Zutaten|Tomate"
+],
+"note": "Ratatouille mit Wintergemüse; dazu Baguette, Reis oder Polenta. Gemüse fürs Kind weich schmoren.",
+"from": [
+"woche"
+],
+"first": "2026-12-14",
+"last": "2026-12-14"
+},
+{
+"name": "Würstchengulasch mit Paprika in Schmandsoße",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/wuerstchengulasch/#wprm-recipe-container-37752",
+"ing": [
+"500 g Wiener Würstchen",
+"250 ml Gemüsebrühe",
+"1 Dose ganze geschälte Tomaten (400 g)",
+"1 rote Paprika",
+"1 gelbe Paprika",
+"1 Zwiebel",
+"200 g Schmand",
+"1 Knoblauchzehe",
+"2 EL Mehl",
+"2 EL Pflanzenöl",
+"1 EL Tomatenmark",
+"1/2 TL Majoran",
+"1/2 TL Zitronensaft",
+"1 Prise Zucker"
+],
+"min": 30,
+"wx": "kalt",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|30 Min",
+"Art|Eintopf",
+"Region|deutsch/bayerisch",
+"Familie|kleinkindtauglich",
+"Saison|Winter",
+"Zutaten|Würstchen",
+"Zutaten|Paprika",
+"Zutaten|Tomate",
+"Zutaten|Schmand"
+],
+"note": "Schnell, deftig und bei Kindern beliebt; dazu Nudeln, Reis oder Brot.",
+"from": [
+"woche"
+],
+"first": "2026-12-14",
+"last": "2026-12-14"
 }
 ]
 }
