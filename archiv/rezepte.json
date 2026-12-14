@@ -1,6 +1,6 @@
 {
 "updated": "2026-12-14",
-"n": 340,
+"n": 350,
 "items": [
 {
 "name": "Buddha Bowl mit Erdnusssoße",
@@ -12732,6 +12732,41 @@
 "last": "2026-12-14"
 },
 {
+"name": "Gefüllter Spaghettikürbis mit Spinat und Mozzarella",
+"cat": "gesund",
+"source": "eatsmarter.de",
+"link": "https://eatsmarter.de/rezepte/gefuellter-spaghettikuerbis-mit-spinat-und-mozzarella",
+"ing": [
+"2 Spaghettikürbisse",
+"4 EL Olivenöl",
+"250 g Babyspinat",
+"2 rote Chilischoten",
+"250 g Mozzarella",
+"4 EL Pinienkerne"
+],
+"min": 60,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Gemüse pur",
+"Art|Auflauf/Ofen",
+"Saison|Herbst",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Spaghettikürbis",
+"Zutaten|Spinat",
+"Zutaten|Mozzarella",
+"Zutaten|Pinienkern"
+],
+"note": "Leicht und gemüsereich, der Kürbis wird im Ofen zu Spaghetti-Fäden. Fürs Kind die Chili weglassen oder erst am Tisch dazugeben.",
+"from": [
+"tag"
+],
+"first": "2026-12-14",
+"last": "2026-12-14"
+},
+{
 "name": "Geschmorter Wirsing mit gebratenen Schupfnudeln",
 "source": "www.kuechengoetter.de",
 "link": "https://www.kuechengoetter.de/rezepte/geschmorter-wirsing-mit-gebratenen-schupfnudeln-9017#zutaten",
@@ -12799,6 +12834,84 @@
 "note": "Leichte, schnelle Pfanne (von 1 auf 4 Portionen hochgerechnet); den Meerrettich fürs Kind weglassen oder erst am Tisch dazu.",
 "from": [
 "woche"
+],
+"first": "2026-12-14",
+"last": "2026-12-14"
+},
+{
+"name": "Gnocchi-Zwiebel-Pfanne",
+"cat": "schnell",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/gnocchi-zwiebel-pfanne-21659#zutaten",
+"ing": [
+"800 g Gnocchi (Kühlregal)",
+"2 weiße Zwiebeln (ca. 300 g)",
+"4 EL Mehl",
+"4 EL Öl",
+"100 g Sahne",
+"100 ml Gemüsebrühe",
+"2 TL Dijonsenf",
+"100 g geriebener Emmentaler",
+"1 Prise Muskatnuss",
+"4 EL Schnittlauchröllchen (TK)"
+],
+"min": 20,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|bis 20 Min",
+"Grundlage|Kartoffeln",
+"Art|Pfanne",
+"Region|deutsch/bayerisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Gnocchi",
+"Zutaten|Zwiebel",
+"Zutaten|Sahne",
+"Zutaten|Emmentaler"
+],
+"note": "In 20 Minuten fertig, mild und cremig wie Käsespätzle in schnell. Emmentaler aus pasteurisierter Milch nehmen (steht auf der Packung).",
+"from": [
+"tag"
+],
+"first": "2026-12-14",
+"last": "2026-12-14"
+},
+{
+"name": "Gratinierte Blumenkohl-Nudeln",
+"cat": "kinder",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/gratinierte-blumenkohl-nudeln-88502#zutaten",
+"ing": [
+"1/2 Blumenkohl (ca. 500 g)",
+"3 TL Butter",
+"3 TL Mehl",
+"250 ml Vollmilch",
+"125 g geriebener Gratinkäse",
+"1/2 TL Senf",
+"1 Spritzer Zitronensaft",
+"1 Msp. Muskatnuss",
+"300 g kurze Nudeln",
+"3 EL gehackte Walnüsse",
+"2 EL TK-Petersilie",
+"2 EL geriebener Parmesan"
+],
+"min": 30,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Nudeln",
+"Art|Auflauf/Ofen",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Blumenkohl",
+"Zutaten|Nudel",
+"Zutaten|Käse",
+"Zutaten|Milch"
+],
+"note": "Nudeln mit Blumenkohl in Käsesoße, überbacken: mild und gut mit der Gabel zu essen. Die Walnüsse fürs Kleinkind weglassen oder sehr fein mahlen.",
+"from": [
+"tag"
 ],
 "first": "2026-12-14",
 "last": "2026-12-14"
@@ -12875,6 +12988,44 @@
 "note": "Wärmendes Ofengericht im Balkan-Stil; mildes Ajvar nehmen, dann isst das Kind gut mit.",
 "from": [
 "woche"
+],
+"first": "2026-12-14",
+"last": "2026-12-14"
+},
+{
+"name": "Kumpir – gefüllte Kartoffel aus dem Ofen",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/kumpir/#wprm-recipe-container-217321",
+"ing": [
+"4 große mehligkochende Kartoffeln",
+"1 TL Pflanzenöl",
+"100 g Gouda",
+"60 g Butter",
+"50 g Radicchio",
+"10 g Petersilie",
+"2 Frühlingszwiebeln",
+"1 Beet Kresse",
+"4 Pfefferonen aus dem Glas (nach Belieben)"
+],
+"min": 70,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Kartoffeln",
+"Art|Auflauf/Ofen",
+"Region|orientalisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Kartoffel",
+"Zutaten|Gouda",
+"Zutaten|Radicchio",
+"Zutaten|Frühlingszwiebel"
+],
+"note": "Türkische Ofenkartoffel mit Butter und Käse, jeder belegt selbst. Wer mag, gibt Kochschinken dazu; fürs Kind ohne Pfefferonen.",
+"from": [
+"emmi"
 ],
 "first": "2026-12-14",
 "last": "2026-12-14"
@@ -12959,6 +13110,45 @@
 "last": "2026-12-14"
 },
 {
+"name": "Lauchquiche mit Schinken",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/quiche-mit-lauch-und-schinken/#wprm-recipe-container-5613",
+"ing": [
+"1 Rolle Blätterteig (ca. 275 g)",
+"4 Eier (M)",
+"2 Stangen Lauch",
+"1 Zwiebel",
+"150 g gewürfelter Schinken (mild geräuchert)",
+"150 g Emmentaler",
+"200 g Sahne",
+"30 g Butter",
+"1/2 TL Paprikapulver edelsüß"
+],
+"min": 45,
+"wx": "kalt",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Grundlage|Brot/Teig",
+"Art|Auflauf/Ofen",
+"Region|französisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Lauch",
+"Zutaten|Schinken",
+"Zutaten|Ei",
+"Zutaten|Emmentaler",
+"Zutaten|Blätterteig"
+],
+"note": "Lauch hat im Winter Saison, die Quiche ist in 45 Minuten fertig. Eier und Schinken backen ganz durch; Emmentaler aus pasteurisierter Milch nehmen.",
+"from": [
+"emmi"
+],
+"first": "2026-12-14",
+"last": "2026-12-14"
+},
+{
 "name": "Maultaschenauflauf in Tomaten-Sahnesoße",
 "source": "emmikochteinfach.de",
 "link": "https://emmikochteinfach.de/maultaschenauflauf/#wprm-recipe-container-182584",
@@ -12994,6 +13184,92 @@
 "note": "Fast ohne Arbeit aus dem Ofen; mit Gemüse-Maultaschen wird es vegetarisch.",
 "from": [
 "woche"
+],
+"first": "2026-12-14",
+"last": "2026-12-14"
+},
+{
+"name": "Nasi Goreng",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/nasi-goreng/#wprm-recipe-container-45188",
+"ing": [
+"200 g Langkornreis (oder 450 g gekochter Reis vom Vortag)",
+"150 g TK-Erbsen",
+"2 Möhren (ca. 150 g)",
+"5 Frühlingszwiebeln",
+"4 Eier",
+"2 Knoblauchzehen",
+"1 gelbe Paprika",
+"1 rote Paprika",
+"1 Stück Ingwer (ca. 15 g)",
+"1 Peperoni",
+"5 EL Pflanzenöl",
+"1 EL geröstetes Sesamöl",
+"2 EL Sojasoße",
+"2 TL Currypulver",
+"1 TL Kreuzkümmel",
+"1 Limette",
+"1/2 Bund Koriander"
+],
+"min": 30,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Reis",
+"Art|Pfanne",
+"Region|asiatisch",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Reis",
+"Zutaten|Ei",
+"Zutaten|Möhre",
+"Zutaten|Paprika",
+"Zutaten|Erbse"
+],
+"note": "Schnell und bunt, am besten mit Reis vom Vortag. Das Ei wird als Rührei ganz durchgebraten; die Peperoni fürs Kind weglassen.",
+"from": [
+"emmi"
+],
+"first": "2026-12-14",
+"last": "2026-12-14"
+},
+{
+"name": "Persischer Safranreis mit Möhren und Mandeln",
+"cat": "exotisch",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/persischer-safranreis-mit-moehren-und-mandeln-58756#zutaten",
+"ing": [
+"500 g Möhren",
+"120 g getrocknete Sauerkirschen",
+"1 große Zwiebel",
+"350 g Basmatireis",
+"6 EL Butterschmalz",
+"100 g Mandelstifte",
+"5 Stängel Petersilie",
+"1 EL Honig",
+"2 EL gehackte Petersilie",
+"1/4 TL Safranfäden"
+],
+"min": 75,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Reis",
+"Region|orientalisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Familie|Gäste",
+"Zutaten|Reis",
+"Zutaten|Möhre",
+"Zutaten|Sauerkirsche",
+"Zutaten|Mandel"
+],
+"note": "Echte persische Küche: süßlicher Möhren-Safranreis mit knuspriger Kruste vom Topfboden (Tahdig). Fürs Kleinkind die Mandelstifte fein hacken; dazu passt Joghurt.",
+"from": [
+"tag"
 ],
 "first": "2026-12-14",
 "last": "2026-12-14"
@@ -13119,6 +13395,45 @@
 "last": "2026-12-14"
 },
 {
+"name": "Schwarzwurzelcremesuppe mit Walnüssen",
+"cat": "saisonal",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/schwarzwurzelcremesuppe-mit-walnuessen-4706#zutaten",
+"ing": [
+"Saft von 4 Zitronen (zum Einlegen)",
+"600 g Schwarzwurzeln",
+"1 Zwiebel",
+"2 EL Butter",
+"1 l Gemüsebrühe",
+"4 EL Walnusskerne (ca. 50 g)",
+"500 ml Milch",
+"4 EL Crème fraîche",
+"1 Prise Muskatnuss",
+"1 Prise Zucker"
+],
+"min": 25,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Gemüse pur",
+"Art|Suppe",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Schwarzwurzel",
+"Zutaten|Walnuss",
+"Zutaten|Milch",
+"Zutaten|Zwiebel"
+],
+"note": "Schwarzwurzeln haben jetzt Saison und schmecken fein nussig, mit Brot ein warmes Abendessen. Beim Schälen Handschuhe tragen; die Walnüsse fürs Kind weglassen.",
+"from": [
+"tag"
+],
+"first": "2026-12-14",
+"last": "2026-12-14"
+},
+{
 "name": "Spaghetti mit Hackbällchen in Tomatensoße",
 "source": "emmikochteinfach.de",
 "link": "https://emmikochteinfach.de/hackbaellchen-in-tomatensosse/#wprm-recipe-container-172",
@@ -13192,6 +13507,46 @@
 "last": "2026-12-14"
 },
 {
+"name": "Szegediner Gulasch mit Schweinefleisch und Sauerkraut",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/szegediner-gulasch/#wprm-recipe-container-264381",
+"ing": [
+"750 g Schweineschulter",
+"500 g Sauerkraut",
+"400 ml Fleischbrühe",
+"200 g saure Sahne",
+"150 g durchwachsener Speck",
+"150 g Zwiebeln (ca. 2 große)",
+"60 g Schweineschmalz",
+"2 Knoblauchzehen",
+"2 Lorbeerblätter",
+"2 EL Paprikapulver edelsüß",
+"1 EL Mehl",
+"1 TL Kümmel"
+],
+"min": 110,
+"wx": "kalt",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Art|Eintopf",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Schweinefleisch",
+"Zutaten|Sauerkraut",
+"Zutaten|Speck",
+"Zutaten|Zwiebel"
+],
+"note": "Deftig und wärmend für kalte Tage, schmeckt aufgewärmt noch besser. Mit edelsüßem Paprika mild; dazu Salzkartoffeln oder Brot.",
+"from": [
+"emmi"
+],
+"first": "2026-12-14",
+"last": "2026-12-14"
+},
+{
 "name": "Türkischer Linsentopf mit roten Linsen",
 "source": "www.kuechengoetter.de",
 "link": "https://www.kuechengoetter.de/rezepte/tuerkischer-linsentopf-mit-roten-linsen-89423#zutaten",
@@ -13232,6 +13587,49 @@
 "note": "Sämiger, wärmender Eintopf; rote Linsen zerfallen weich und sind gut fürs Kind.",
 "from": [
 "woche"
+],
+"first": "2026-12-14",
+"last": "2026-12-14"
+},
+{
+"name": "Vegetarische Tacos mit mexikanischer Füllung",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/vegetarische-tacos/#wprm-recipe-container-253664",
+"ing": [
+"8 Taco Shells",
+"8 Blätter Eisbergsalat",
+"500 g Sojahack",
+"100 g geriebener Cheddar",
+"4 Strauchtomaten (ca. 280 g)",
+"3 Frühlingszwiebeln",
+"1 kleine Dose Kidneybohnen (ca. 140 g Abtropfgewicht)",
+"1 Dose Mais (140 g Abtropfgewicht)",
+"1 rote Paprika",
+"1 Knoblauchzehe",
+"2 EL Olivenöl",
+"1 EL Paprikapulver edelsüß",
+"1/2 TL Kreuzkümmel",
+"1/4 TL Cayennepfeffer"
+],
+"min": 30,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Hülsenfrüchte",
+"Art|Pfanne",
+"Region|mexikanisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Sojahack",
+"Zutaten|Kidneybohne",
+"Zutaten|Mais",
+"Zutaten|Paprika",
+"Zutaten|Tomate"
+],
+"note": "Leicht und zum Selberfüllen, in 30 Minuten fertig. Cayenne fürs Kind weglassen; harte Taco Shells zerbröseln, oder für das Kind die Füllung auf einen weichen Wrap geben.",
+"from": [
+"emmi"
 ],
 "first": "2026-12-14",
 "last": "2026-12-14"
