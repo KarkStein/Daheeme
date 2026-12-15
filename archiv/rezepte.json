@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-14",
-"n": 350,
+"updated": "2026-12-15",
+"n": 360,
 "items": [
 {
 "name": "Buddha Bowl mit Erdnusssoße",
@@ -13747,6 +13747,383 @@
 ],
 "first": "2026-12-14",
 "last": "2026-12-14"
+},
+{
+"name": "Cacio e Pepe – Spaghetti mit Käse und Pfeffer",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/cacio-e-pepe/#wprm-recipe-container-256097",
+"ing": [
+"400 g Spaghetti",
+"200 g junger Pecorino",
+"1 TL schwarzer Pfeffer"
+],
+"min": 20,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|bis 20 Min",
+"Grundlage|Nudeln",
+"Region|italienisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Spaghetti",
+"Zutaten|Pecorino"
+],
+"note": "Römischer Klassiker aus drei Zutaten in 20 Minuten. Pecorino aus pasteurisierter Milch wählen und fürs Kind weniger Pfeffer.",
+"from": [
+"emmi"
+],
+"first": "2026-12-15",
+"last": "2026-12-15"
+},
+{
+"name": "Chili con Carne schnell und einfach",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/chili-con-carne-rezept-schnell-und-einfach/#wprm-recipe-container-5669",
+"ing": [
+"500 g Rinderhackfleisch",
+"800 g passierte Tomaten",
+"1-2 rote Paprikaschoten",
+"1 Dose Kidneybohnen (250 g abgetropft)",
+"1 Dose Mais (140 g abgetropft)",
+"1 Zwiebel",
+"1 große Knoblauchzehe",
+"50 g Tomatenmark",
+"1-2 TL Paprikapulver edelsüß",
+"2 EL Olivenöl",
+"1/4 TL Cayennepfeffer",
+"1 Prise Zucker",
+"Crème fraîche zum Servieren"
+],
+"min": 30,
+"wx": "kalt",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|30 Min",
+"Grundlage|Hülsenfrüchte",
+"Art|Eintopf",
+"Region|mexikanisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Hackfleisch",
+"Zutaten|Kidneybohne",
+"Zutaten|Mais",
+"Zutaten|Paprika"
+],
+"note": "Wärmt an kalten Tagen und ist in 30 Minuten fertig. Fürs Kind den Cayennepfeffer weglassen, Schärfe gibt es mit Tabasco für die Großen; Hack ganz durchgaren.",
+"from": [
+"emmi"
+],
+"first": "2026-12-15",
+"last": "2026-12-15"
+},
+{
+"name": "Gefüllte Champignons mit Spinat und Crème fraîche",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/gefuellte-champignons-mit-spinat/#wprm-recipe-container-20890",
+"ing": [
+"4 Riesenchampignons",
+"150 g junger Blattspinat",
+"75 g Kräuter-Crème-fraîche",
+"1 Schalotte",
+"2 Knoblauchzehen",
+"40 g Butter",
+"4-6 EL geriebener Gouda",
+"1 Msp. Muskatnuss"
+],
+"min": 35,
+"wx": "warm",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Gemüse pur",
+"Art|Auflauf/Ofen",
+"Familie|kleinkindtauglich",
+"Zutaten|Champignon",
+"Zutaten|Spinat",
+"Zutaten|Gouda"
+],
+"note": "Leichtes Abendessen aus dem Ofen, dazu Baguette oder Salat. Pilze gut durchbacken, für das Kind in Stücke schneiden.",
+"from": [
+"emmi"
+],
+"first": "2026-12-15",
+"last": "2026-12-15"
+},
+{
+"name": "Gefüllte Pfannkuchen mit Lauch und Käse",
+"cat": "kinder",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/gefuellte-pfannkuchen-mit-lauch-und-kaese-14427#zutaten",
+"ing": [
+"200 g Mehl",
+"150 ml Milch",
+"2 Eier (L)",
+"Butterschmalz zum Braten",
+"2 dünne Stangen Lauch",
+"3 EL Butter",
+"400 g Sahne",
+"1 Prise Muskatnuss",
+"150 g milder Camembert",
+"2 Knoblauchzehen",
+"3 EL gehackte Kräuter (Petersilie, Kerbel, Dill)"
+],
+"min": 60,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Brot/Teig",
+"Art|Auflauf/Ofen",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Pfannkuchen",
+"Zutaten|Lauch",
+"Zutaten|Camembert",
+"Zutaten|Sahne"
+],
+"note": "Pfannkuchen-Röllchen mit mildem Lauch und Käse, die Kinder gut selbst mit der Gabel essen. Camembert aus pasteurisierter Milch nehmen.",
+"from": [
+"tag"
+],
+"first": "2026-12-15",
+"last": "2026-12-15"
+},
+{
+"name": "Gnocchi mit Paprikasahne",
+"cat": "schnell",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/gnocchi-mit-paprikasahne-282#zutaten",
+"ing": [
+"1 kg Kartoffelgnocchi (Kühlregal)",
+"1 rote Paprikaschote",
+"1 grüne Paprikaschote",
+"1 Zwiebel",
+"2 EL Olivenöl",
+"125 ml Gemüsebrühe",
+"150 g Sahne",
+"1 TL Paprikapulver edelsüß",
+"1/2 TL Paprikapulver rosenscharf"
+],
+"min": 20,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|bis 20 Min",
+"Grundlage|Kartoffeln",
+"Art|Pfanne",
+"Familie|kleinkindtauglich",
+"Zutaten|Gnocchi",
+"Zutaten|Paprika",
+"Zutaten|Sahne"
+],
+"note": "In 20 Minuten aus einer Pfanne, mild und cremig. Fürs Kind das rosenscharfe Paprikapulver weglassen.",
+"from": [
+"tag"
+],
+"first": "2026-12-15",
+"last": "2026-12-15"
+},
+{
+"name": "Indischer Spinat mit Paneer (Palak Paneer)",
+"cat": "exotisch",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/indischer-spinat-85006#zutaten",
+"ing": [
+"450 g TK-Spinat (gehackt)",
+"250 g Paneer (Fertigprodukt)",
+"150 g Zwiebeln",
+"1-2 Knoblauchzehen",
+"40 g frischer Ingwer",
+"300 g Fleischtomaten",
+"2 EL Ghee (oder Rapsöl)",
+"1 TL Kreuzkümmelsamen",
+"1-2 TL Schwarzkümmel",
+"2-3 TL Garam Masala",
+"1 Prise Chiliflocken",
+"150 g Joghurt"
+],
+"min": 40,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Gemüse pur",
+"Art|Pfanne",
+"Region|asiatisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Spinat",
+"Zutaten|Paneer",
+"Zutaten|Tomate",
+"Zutaten|Joghurt"
+],
+"note": "Nordindischer Klassiker, dazu Reis oder Naan. Mit fertigem Paneer in gut 35 Minuten; Chiliflocken erst am Tisch für die Großen.",
+"from": [
+"tag"
+],
+"first": "2026-12-15",
+"last": "2026-12-15"
+},
+{
+"name": "Kartoffel-Zucchini-Auflauf",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/kartoffel-zucchini-auflauf/#wprm-recipe-container-40719",
+"ing": [
+"800 g festkochende Kartoffeln",
+"600 g Zucchini",
+"250 g Sahne",
+"100 ml Vollmilch",
+"180 g würziger Bergkäse",
+"2 Knoblauchzehen",
+"2 EL frische Kräuter (Oregano, Thymian, Rosmarin)",
+"1 TL Butter für die Form",
+"1 Msp. Muskatnuss"
+],
+"min": 60,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Kartoffeln",
+"Art|Auflauf/Ofen",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Kartoffel",
+"Zutaten|Zucchini",
+"Zutaten|Bergkäse",
+"Zutaten|Sahne"
+],
+"note": "Cremiger, wärmender Auflauf, den Kinder gern essen. Bergkäse aus pasteurisierter Milch nehmen.",
+"from": [
+"emmi"
+],
+"first": "2026-12-15",
+"last": "2026-12-15"
+},
+{
+"name": "Ofenrisotto mit Zitrone, Thymian und Basilikum",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/ofenrisotto-zitrone-thymian-basilikum/#wprm-recipe-container-617",
+"ing": [
+"250 g Risottoreis",
+"1 l Hühnerbrühe",
+"1 Zwiebel",
+"3 EL Thymianblättchen",
+"2 Knoblauchzehen",
+"40 g Butter",
+"1 Bio-Zitrone (Schale)",
+"3 EL Zitronensaft",
+"80 g Parmesan",
+"2 Handvoll Basilikumblätter"
+],
+"min": 40,
+"wx": "egal",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Grundlage|Reis",
+"Art|Auflauf/Ofen",
+"Region|italienisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Risottoreis",
+"Zutaten|Zitrone",
+"Zutaten|Parmesan",
+"Zutaten|Thymian"
+],
+"note": "Frisches, leichtes Risotto ohne Rühren, gart allein im Ofen. Mit Gemüsebrühe statt Hühnerbrühe wird es vegetarisch.",
+"from": [
+"emmi"
+],
+"first": "2026-12-15",
+"last": "2026-12-15"
+},
+{
+"name": "Pichelsteiner Eintopf – smarter",
+"cat": "gesund",
+"source": "eatsmarter.de",
+"link": "https://eatsmarter.de/rezepte/pichelsteiner-eintopf-smarter",
+"ing": [
+"300 g festkochende Kartoffeln",
+"350 g Möhren",
+"250 g Zwiebeln",
+"1 Knoblauchzehe",
+"350 g Wirsing",
+"150 g mageres Lammfleisch (Keule)",
+"150 g Schweinefleisch (Oberschale)",
+"100 g mageres Rindergulasch",
+"2 Zweige Thymian",
+"1 Zweig Rosmarin",
+"1 Stiel Majoran",
+"1 EL Rapsöl",
+"500 ml Gemüsebrühe"
+],
+"min": 120,
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Grundlage|Kartoffeln",
+"Art|Eintopf",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Wirsing",
+"Zutaten|Kartoffel",
+"Zutaten|Möhre",
+"Zutaten|Rindfleisch",
+"Zutaten|Lammfleisch"
+],
+"note": "Leichter Klassiker mit viel Wintergemüse und wenig Fett, schmort fast allein. Fürs Kind das Fleisch klein schneiden, es ist nach 2 Stunden ganz weich. (Original für 6 Portionen, auf 4 umgerechnet.)",
+"from": [
+"tag"
+],
+"first": "2026-12-15",
+"last": "2026-12-15"
+},
+{
+"name": "Steckrübengratin",
+"cat": "saisonal",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/steckruebengratin-9409#zutaten",
+"ing": [
+"500 g Steckrüben",
+"500 g Kartoffeln",
+"2 kleine rote Äpfel",
+"200 g Sahne",
+"100 ml Apfelsaft",
+"1-2 Knoblauchzehen",
+"75 g Blauschimmelkäse (z. B. Gorgonzola)",
+"Fett für die Form"
+],
+"min": 95,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Kartoffeln",
+"Art|Auflauf/Ofen",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Steckrübe",
+"Zutaten|Kartoffel",
+"Zutaten|Apfel",
+"Zutaten|Gorgonzola"
+],
+"note": "Steckrüben haben jetzt Saison, mit Apfel schmeckt das Gratin leicht süßlich. Gorgonzola aus pasteurisierter Milch nehmen oder fürs Kind durch milden Bergkäse ersetzen.",
+"from": [
+"tag"
+],
+"first": "2026-12-15",
+"last": "2026-12-15"
 }
 ]
 }
