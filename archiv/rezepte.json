@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-15",
-"n": 360,
+"updated": "2026-12-16",
+"n": 369,
 "items": [
 {
 "name": "Buddha Bowl mit Erdnusssoße",
@@ -14124,6 +14124,358 @@
 ],
 "first": "2026-12-15",
 "last": "2026-12-15"
+},
+{
+"name": "Blumenkohlauflauf mit Kartoffeln",
+"cat": "kinder",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/kartoffel-blumenkohl-auflauf-52613#zutaten",
+"ing": [
+"500 g vorwiegend festkochende Kartoffeln",
+"1/2 Blumenkohl (ca. 500 g)",
+"1/2 Bund Petersilie",
+"125 g Crème fraîche",
+"150 g Schmelzkäse",
+"100 ml Geflügelbrühe",
+"2 Prisen Cayennepfeffer",
+"1 Prise Muskatnuss",
+"150 g gekochter Schinken",
+"75 g Gouda"
+],
+"min": 80,
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Grundlage|Kartoffeln",
+"Art|Auflauf/Ofen",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Kartoffel",
+"Zutaten|Blumenkohl",
+"Zutaten|Schinken",
+"Zutaten|Schmelzkäse"
+],
+"note": "Mild, cremig und mit weichen Stücken, die ein Kleinkind gut selbst essen kann. Cayennepfeffer weglassen; ohne Schinken wird es vegetarisch.",
+"from": [
+"tag"
+],
+"first": "2026-12-16",
+"last": "2026-12-16"
+},
+{
+"name": "Buntes Ofengemüse mit Kartoffelstampf",
+"cat": "gesund",
+"source": "eatsmarter.de",
+"link": "https://eatsmarter.de/rezepte/buntes-ofengemuese-mit-kartoffelstampf",
+"ing": [
+"400 g Bundmöhren",
+"200 g Rote Bete",
+"200 g Ringelbete",
+"1 Süßkartoffel",
+"200 g Mangold",
+"4 EL Olivenöl",
+"2 Zweige Rosmarin",
+"2 Zweige Thymian",
+"2 Frühlingszwiebeln",
+"600 g mehligkochende Kartoffeln",
+"200 ml Gemüsefond",
+"1 EL körniger Senf",
+"1 Prise Muskatnuss"
+],
+"min": 45,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Ernährung|vegan",
+"Zeit|länger",
+"Grundlage|Kartoffeln",
+"Grundlage|Gemüse pur",
+"Art|Auflauf/Ofen",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Rote Bete",
+"Zutaten|Möhre",
+"Zutaten|Süßkartoffel",
+"Zutaten|Kartoffel",
+"Zutaten|Mangold"
+],
+"note": "Viel buntes Wintergemüse aus dem Ofen mit cremigem Stampf, ganz ohne Sahne. Fürs Kleinkind das Gemüse weich garen und klein schneiden.",
+"from": [
+"tag"
+],
+"first": "2026-12-16",
+"last": "2026-12-16"
+},
+{
+"name": "Cannelloni mit Spinat",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/cannelloni-mit-spinat/#wprm-recipe-container-8977",
+"ing": [
+"21 Cannelloni-Röhren (ungekocht)",
+"1000 g TK-Blattspinat",
+"400 g stückige Tomaten (Dose)",
+"300 g Kräuterfrischkäse",
+"250 ml Sahne",
+"175 g Gouda, gerieben",
+"2 TL Kräuter-Crème-fraîche",
+"1 Zwiebel",
+"2 Knoblauchzehen",
+"2 EL Pflanzenöl",
+"1 Prise Zucker",
+"1 TL Muskatnuss"
+],
+"min": 60,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Nudeln",
+"Art|Auflauf/Ofen",
+"Region|italienisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Spinat",
+"Zutaten|Cannelloni",
+"Zutaten|Frischkäse",
+"Zutaten|Gouda"
+],
+"note": "Wärmender Ofen-Auflauf für kalte Tage, der sich gut vorbereiten lässt. Kinder mögen die weiche Spinat-Käse-Füllung.",
+"from": [
+"emmi"
+],
+"first": "2026-12-16",
+"last": "2026-12-16"
+},
+{
+"name": "Gerstensuppe mit Rosenkohl",
+"cat": "saisonal",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/gerstensuppe-mit-rosenkohl-3058#zutaten",
+"ing": [
+"1 große Zwiebel",
+"1/4 unbehandelte Zitrone (Schale)",
+"1/2 Bund Petersilie",
+"3 EL Butter",
+"2 TL Kümmelsamen",
+"100 g Gerstengraupen",
+"1,4 l Gemüsebrühe",
+"500 g Rosenkohl",
+"75 g Sahne",
+"3 EL Pinienkerne"
+],
+"min": 60,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Gemüse pur",
+"Art|Suppe",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|Vorkochen/Reste",
+"Zutaten|Rosenkohl",
+"Zutaten|Graupe",
+"Zutaten|Sahne",
+"Zutaten|Zwiebel"
+],
+"note": "Rosenkohl hat im Dezember Hochsaison, die Graupen machen die Suppe sättigend. Pinienkerne fürs Kleinkind weglassen oder fein hacken (Verschluckgefahr).",
+"from": [
+"tag"
+],
+"first": "2026-12-16",
+"last": "2026-12-16"
+},
+{
+"name": "Knusprige Gnocchi aus dem Airfryer",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/gnocchi-airfryer/#wprm-recipe-container-263508",
+"ing": [
+"500 g Kartoffel-Gnocchi aus dem Kühlregal",
+"30 g Parmesan, gerieben",
+"5 Salbeiblätter",
+"1 EL Olivenöl",
+"etwas Olivenöl zum Beträufeln"
+],
+"min": 15,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|bis 20 Min",
+"Grundlage|Kartoffeln",
+"Region|italienisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Gnocchi",
+"Zutaten|Parmesan",
+"Zutaten|Salbei"
+],
+"note": "In 15 Minuten fertig und leicht, gut für volle Tage. Mit Salat oder Gemüse ergänzen; Kleinkinder mögen die knusprigen Gnocchi, vorher etwas abkühlen lassen.",
+"from": [
+"emmi"
+],
+"first": "2026-12-16",
+"last": "2026-12-16"
+},
+{
+"name": "Pizzasuppe mit Hackfleisch",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/pizzasuppe-rezept-mit-hackfleisch/#wprm-recipe-container-9722",
+"ing": [
+"400 g Rinderhackfleisch",
+"150 g Champignons",
+"3 Frühlingszwiebeln",
+"1 rote Paprika",
+"1 rote Zwiebel",
+"1 kleine Dose Mais (140 g abgetropft)",
+"400 g stückige Tomaten mit Basilikum (Dose)",
+"250 ml Gemüsebrühe",
+"150 g Sahne",
+"150 g Doppelrahm-Frischkäse",
+"1 EL Olivenöl",
+"2 TL Oregano",
+"frisches Basilikum",
+"Greyerzer, gerieben, zum Servieren"
+],
+"min": 30,
+"wx": "kalt",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|30 Min",
+"Art|Suppe",
+"Art|Eintopf",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Hackfleisch",
+"Zutaten|Champignon",
+"Zutaten|Paprika",
+"Zutaten|Mais",
+"Zutaten|Tomate"
+],
+"note": "Deftige, wärmende Suppe in 30 Minuten, schmeckt wie Pizza und kommt bei Kindern gut an. Hackfleisch ganz durchbraten.",
+"from": [
+"emmi"
+],
+"first": "2026-12-16",
+"last": "2026-12-16"
+},
+{
+"name": "Schnelle Käsekartoffeln mit Sahne-Lauch",
+"cat": "schnell",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/schnelle-kaesekartoffeln-mit-sahne-lauch-28331#zutaten",
+"ing": [
+"1 kg festkochende Kartoffeln",
+"1 Zwiebel",
+"3 Stangen Lauch (ca. 700 g)",
+"2 EL Butter",
+"150 ml Weißwein (ersatzweise Wasser)",
+"100 g Sahne",
+"200 g geriebener Emmentaler",
+"1 Prise Muskatnuss"
+],
+"min": 25,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Kartoffeln",
+"Art|Pfanne",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Kartoffel",
+"Zutaten|Lauch",
+"Zutaten|Emmentaler",
+"Zutaten|Sahne"
+],
+"note": "In 25 Minuten fertig, Lauch hat gerade Saison. Für das Kind statt Weißwein einfach Wasser nehmen.",
+"from": [
+"tag"
+],
+"first": "2026-12-16",
+"last": "2026-12-16"
+},
+{
+"name": "Türkische Teigtaschen mit Joghurtdip (Manti)",
+"cat": "exotisch",
+"source": "eatsmarter.de",
+"link": "https://eatsmarter.de/rezepte/tuerkische-teigtaschen-mit-joghurtdip-manti-0",
+"ing": [
+"400 g Dinkelmehl Type 1050",
+"3 EL Butter",
+"1 Ei",
+"200 g Lammhackfleisch",
+"1 Zwiebel",
+"1/2 Bund Petersilie",
+"2 TL scharfes Paprikapulver",
+"300 g Joghurt",
+"1 EL Zitronensaft"
+],
+"min": 70,
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Grundlage|Brot/Teig",
+"Region|orientalisch",
+"Familie|Gäste",
+"Zutaten|Lammhackfleisch",
+"Zutaten|Joghurt",
+"Zutaten|Dinkelmehl",
+"Zutaten|Petersilie"
+],
+"note": "Klassische türkische Mini-Teigtaschen mit Joghurt und Paprikabutter, gut zum gemeinsamen Falten. Füllung ganz durchgaren und fürs Kind edelsüßes statt scharfes Paprikapulver nehmen.",
+"from": [
+"tag"
+],
+"first": "2026-12-16",
+"last": "2026-12-16"
+},
+{
+"name": "Vichyssoise – Kartoffel-Lauch-Suppe",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/vichyssoise/#wprm-recipe-container-256835",
+"ing": [
+"500 ml Gemüsefond",
+"420 g Lauch (ca. 2 Stangen)",
+"400 g mehligkochende Kartoffeln",
+"90 g Zwiebeln",
+"1 Knoblauchzehe",
+"150 g Crème fraîche",
+"30 g Butter",
+"1 TL Dijon-Senf",
+"1 TL Thymian, gerebelt",
+"1 Prise Muskatnuss",
+"10–20 g Schnittlauch"
+],
+"min": 35,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Kartoffeln",
+"Art|Suppe",
+"Region|französisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Lauch",
+"Zutaten|Kartoffel",
+"Zutaten|Crème fraîche"
+],
+"note": "Leichte, samtige Suppe mit Lauch, der jetzt Saison hat. Im Original kalt, im Winter einfach warm servieren; mild und gut löffelbar fürs Kind.",
+"from": [
+"emmi"
+],
+"first": "2026-12-16",
+"last": "2026-12-16"
 }
 ]
 }
