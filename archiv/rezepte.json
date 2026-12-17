@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-16",
-"n": 369,
+"updated": "2026-12-17",
+"n": 379,
 "items": [
 {
 "name": "Buddha Bowl mit Erdnusssoße",
@@ -14476,6 +14476,378 @@
 ],
 "first": "2026-12-16",
 "last": "2026-12-16"
+},
+{
+"name": "Cremige Salsiccia-Pasta",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/salsiccia-pasta/#wprm-recipe-container-256825",
+"ing": [
+"400 g Nudeln (z. B. Penne Rigate)",
+"400 g stückige Tomaten aus der Dose",
+"300 g Salsiccia",
+"2 Knoblauchzehen",
+"1 Zwiebel",
+"1 Peperoni",
+"2 EL Olivenöl",
+"1 EL Tomatenmark",
+"1 Prise Cayennepfeffer",
+"1 Prise Zucker",
+"50 g Parmesan",
+"Basilikum zum Garnieren"
+],
+"min": 20,
+"wx": "egal",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|bis 20 Min",
+"Grundlage|Nudeln",
+"Art|Pfanne",
+"Region|italienisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Nudel",
+"Zutaten|Salsiccia",
+"Zutaten|Tomate",
+"Zutaten|Parmesan"
+],
+"note": "Schnelles Feierabendessen in 20 Minuten. Salsiccia ist Rohwurst: das Brät ganz durchbraten, Peperoni und Cayenne fürs Kleinkind weglassen.",
+"from": [
+"emmi"
+],
+"first": "2026-12-17",
+"last": "2026-12-17"
+},
+{
+"name": "Deftiges Bauernfrühstück aus der Pfanne",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/bauernfruehstueck/#wprm-recipe-container-182164",
+"ing": [
+"800 g festkochende Kartoffeln",
+"150 g gekochter Schinken",
+"150 g Speck",
+"100 g Zwiebeln",
+"100 g Cornichons",
+"40 g Butterschmalz",
+"4 Eier",
+"1/4 TL Paprikapulver",
+"1 EL Schnittlauchröllchen"
+],
+"min": 40,
+"wx": "kalt",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Grundlage|Kartoffeln",
+"Art|Pfanne",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Kartoffel",
+"Zutaten|Schinken",
+"Zutaten|Speck",
+"Zutaten|Ei"
+],
+"note": "Deftige Bratkartoffeln mit Ei für kalte Tage. Die Eier ganz stocken lassen; fürs Kleinkind weniger Speck und keine Cornichons.",
+"from": [
+"emmi"
+],
+"first": "2026-12-17",
+"last": "2026-12-17"
+},
+{
+"name": "Gebackene Möhren auf Pastinaken-Kartoffel-Püree mit Leinölquark",
+"cat": "gesund",
+"source": "eatsmarter.de",
+"link": "https://eatsmarter.de/rezepte/gebackene-moehren-auf-pastinaken-kartoffel-pueree-mit-leinoelquark-0",
+"ing": [
+"800 g Möhren",
+"1 EL Honig",
+"1 EL Olivenöl",
+"1/2 TL getrocknete Kräuter",
+"600 g mehligkochende Kartoffeln",
+"2 Pastinaken",
+"400 g Quark (20 % Fett)",
+"150 g Joghurt",
+"1 Kästchen Kresse",
+"4 EL Leinöl",
+"200 ml Haferdrink",
+"1 EL Butter",
+"1 Prise Muskatnuss",
+"2 TL Leinsamen"
+],
+"min": 35,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Kartoffeln",
+"Art|Auflauf/Ofen",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Möhre",
+"Zutaten|Pastinake",
+"Zutaten|Kartoffel",
+"Zutaten|Quark"
+],
+"note": "Wurzelgemüse der Saison mit Quark: viel Eiweiß, Ballaststoffe und gute Fette aus dem Leinöl. Weiches Püree und süßliche Ofenmöhren mag auch das Kleinkind.",
+"from": [
+"tag"
+],
+"first": "2026-12-17",
+"last": "2026-12-17"
+},
+{
+"name": "Gemüse-Pommes mit Ketchup",
+"cat": "kinder",
+"source": "eatsmarter.de",
+"link": "https://eatsmarter.de/rezepte/gemuese-pommes-mit-ketchup",
+"ing": [
+"1 kg gemischtes Gemüse (Kartoffeln, Süßkartoffeln, bunte Möhren, Knollensellerie, Rote Bete)",
+"2 Zweige Thymian",
+"4 EL Olivenöl",
+"150 g Apfel (1 kleiner)",
+"1 kleine Zwiebel (40 g)",
+"80 g Tomatenmark"
+],
+"min": 45,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Ernährung|vegan",
+"Zeit|länger",
+"Grundlage|Gemüse pur",
+"Art|Auflauf/Ofen",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Kartoffel",
+"Zutaten|Süßkartoffel",
+"Zutaten|Möhre",
+"Zutaten|Rote Bete",
+"Zutaten|Apfel"
+],
+"note": "Bunte Ofen-Pommes zum Selberessen mit milder Apfel-Ketchup-Soße, die Kinder beim Gemüse-Aussuchen mitmachen lassen. Fürs Kleinkind weich backen, wenig salzen; dazu passt ein Quark-Dip.",
+"from": [
+"tag"
+],
+"first": "2026-12-17",
+"last": "2026-12-17"
+},
+{
+"name": "Grünkohlpfanne mit Nudeln",
+"cat": "saisonal",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/gruenkohlpfanne-mit-nudeln-86187#zutaten",
+"ing": [
+"1 kg Grünkohl (500 g geputzt)",
+"2 Zwiebeln",
+"4 EL Olivenöl",
+"2 Knoblauchzehen",
+"150 g roher Schinken (in Würfeln)",
+"500 g Bandnudeln"
+],
+"min": 50,
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Grundlage|Nudeln",
+"Art|Pfanne",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Grünkohl",
+"Zutaten|Nudel",
+"Zutaten|Schinken",
+"Zutaten|Zwiebel"
+],
+"note": "Grünkohl hat im Dezember Hochsaison und schmeckt nach dem ersten Frost milder. Den Schinken richtig knusprig mitbraten (nicht roh ans Kind) und den Kohl fürs Kleinkind klein hacken; ohne Schinken ist es vegetarisch.",
+"from": [
+"tag"
+],
+"first": "2026-12-17",
+"last": "2026-12-17"
+},
+{
+"name": "Kaiserschmarrn ganz klassisch",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/kaiserschmarrn-ganz-klassisch/#wprm-recipe-container-5023",
+"ing": [
+"4 Eier (Größe M)",
+"300 ml Vollmilch",
+"125 g Mehl (Type 405)",
+"75 ml Mineralwasser mit Kohlensäure",
+"60 g Zucker",
+"40 g Butter",
+"1 Päckchen Bourbon-Vanillezucker",
+"Puderzucker zum Bestäuben",
+"40 g Rosinen",
+"2 EL Apfelsaft zum Einlegen"
+],
+"min": 20,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|bis 20 Min",
+"Grundlage|Brot/Teig",
+"Art|Süßes",
+"Art|Pfanne",
+"Region|deutsch/bayerisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Ei",
+"Zutaten|Mehl",
+"Zutaten|Milch",
+"Zutaten|Rosine"
+],
+"note": "Süßes Abendessen nach bayerischer Art in 20 Minuten, dazu Apfelmus. Gut durchbacken; Rosinen fürs Kleinkind halbieren oder weglassen.",
+"from": [
+"emmi"
+],
+"first": "2026-12-17",
+"last": "2026-12-17"
+},
+{
+"name": "Maispuffer – schnell und einfach",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/maispuffer/#wprm-recipe-container-209432",
+"ing": [
+"2 Dosen Mais (je 285 g Abtropfgewicht)",
+"3 Eier",
+"100 g Mehl",
+"100 g Emmentaler",
+"50 g zarte Haferflocken",
+"15 g Schnittlauch",
+"2 EL Pflanzenöl zum Ausbacken"
+],
+"min": 20,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|bis 20 Min",
+"Grundlage|Gemüse pur",
+"Art|Pfanne",
+"Familie|kleinkindtauglich",
+"Zutaten|Mais",
+"Zutaten|Ei",
+"Zutaten|Emmentaler",
+"Zutaten|Haferflocke"
+],
+"note": "Leichtes Abendessen in 20 Minuten, mit Kräuterquark oder Salat. Kleine Puffer kann das Kleinkind gut selbst halten; ganz durchbraten.",
+"from": [
+"emmi"
+],
+"first": "2026-12-17",
+"last": "2026-12-17"
+},
+{
+"name": "Nudeln mit schneller Rote-Bete-Salsa",
+"cat": "schnell",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/nudeln-mit-schneller-rote-bete-salsa-94868#zutaten",
+"ing": [
+"400 g kurze Nudeln (z. B. Penne)",
+"200 g vorgegarte Rote Bete (2 Knollen)",
+"4 EL Olivenöl",
+"1 EL flüssiger Honig",
+"2 EL Limettensaft",
+"1/4 TL gemahlener Kreuzkümmel",
+"200 g Feta",
+"1 EL gerösteter Sesam"
+],
+"min": 15,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|bis 20 Min",
+"Grundlage|Nudeln",
+"Art|Pfanne",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Nudel",
+"Zutaten|Rote Bete",
+"Zutaten|Feta",
+"Zutaten|Limette"
+],
+"note": "In 15 Minuten fertig, nur Nudeln kochen und Salsa rühren. Pinke Nudeln finden Kinder lustig; Sesam fürs Kleinkind weglassen oder mahlen.",
+"from": [
+"tag"
+],
+"first": "2026-12-17",
+"last": "2026-12-17"
+},
+{
+"name": "Pajeon – Koreanischer Pfannkuchen mit Frühlingszwiebeln",
+"cat": "exotisch",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/haemul-pajeon-koreanischer-herzhafter-pfannkuchen-97279#zutaten",
+"ing": [
+"400 g koreanisches Pfannkuchenmehl (Buchimgaru) oder Weizenmehl",
+"400 ml Wasser",
+"2 Eier",
+"200 g Frühlingszwiebeln",
+"20 g grüne Chili",
+"20 g rote Chili",
+"6 EL Pflanzenöl",
+"2 EL Sojasauce",
+"4 TL Zucker",
+"2 EL Essig"
+],
+"min": 20,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|bis 20 Min",
+"Grundlage|Brot/Teig",
+"Art|Pfanne",
+"Region|asiatisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Frühlingszwiebel",
+"Zutaten|Mehl",
+"Zutaten|Ei",
+"Zutaten|Sojasauce"
+],
+"note": "Echter koreanischer Pfannkuchen, knusprig ausgebacken und in Stücke geschnitten, gut zum Teilen. Die Chili nur auf die Erwachsenen-Hälfte geben und den Pfannkuchen ganz durchbacken.",
+"from": [
+"tag"
+],
+"first": "2026-12-17",
+"last": "2026-12-17"
+},
+{
+"name": "Risotto klassisch",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/risotto-rezept-klassisch/#wprm-recipe-container-33108",
+"ing": [
+"1 l Gemüsebrühe",
+"250 g Risotto-Reis",
+"75 g Parmesan",
+"50 g Zwiebel",
+"50 g Butter",
+"1 EL Pflanzenöl",
+"Basilikum oder Petersilie zum Garnieren"
+],
+"min": 40,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Reis",
+"Art|Pfanne",
+"Region|italienisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Reis",
+"Zutaten|Parmesan",
+"Zutaten|Butter"
+],
+"note": "Cremig und wärmend für nasskalte Abende, ganz ohne Wein. Mild und weich, ideal fürs Kleinkind; nach Lust mit Erbsen oder Pilzen ergänzen.",
+"from": [
+"emmi"
+],
+"first": "2026-12-17",
+"last": "2026-12-17"
 }
 ]
 }
