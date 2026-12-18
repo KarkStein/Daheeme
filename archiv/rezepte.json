@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-17",
-"n": 379,
+"updated": "2026-12-18",
+"n": 389,
 "items": [
 {
 "name": "Buddha Bowl mit Erdnusssoße",
@@ -14848,6 +14848,380 @@
 ],
 "first": "2026-12-17",
 "last": "2026-12-17"
+},
+{
+"name": "Kartoffelgratin – einfach und klassisch",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/kartoffelgratin-rezept-klassisch-und-einfach/#wprm-recipe-container-600",
+"ing": [
+"800 g festkochende Kartoffeln",
+"200 ml Kochsahne",
+"100 g Kräuterfrischkäse",
+"100 g geriebener Emmentaler",
+"20 g Butter",
+"1 TL Butter für die Form",
+"0,5 TL Muskat"
+],
+"min": 60,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Kartoffeln",
+"Art|Auflauf/Ofen",
+"Region|französisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Kartoffel",
+"Zutaten|Sahne",
+"Zutaten|Frischkäse",
+"Zutaten|Emmentaler"
+],
+"note": "Cremig und wärmend aus dem Ofen, mit einem Salat dazu ein ganzes Abendessen. Emmentaler aus pasteurisierter Milch nehmen.",
+"from": [
+"emmi"
+],
+"first": "2026-12-18",
+"last": "2026-12-18"
+},
+{
+"name": "Köttbullar einfach selber machen",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/koettbullar/#wprm-recipe-container-38276",
+"ing": [
+"500 g Hackfleisch (halb und halb)",
+"50 g Butter",
+"50 g Zwiebeln",
+"1 Ei",
+"3 EL Sahne",
+"2 EL Semmelbrösel",
+"1 EL Sojasauce",
+"1 EL Preiselbeermarmelade",
+"1 EL Pflanzenöl",
+"250 ml Sahne",
+"250 ml Bratenfond",
+"3 EL dunkle Sojasauce",
+"2–3 EL Preiselbeermarmelade",
+"1 EL Speisestärke",
+"1 EL Wasser"
+],
+"min": 45,
+"wx": "kalt",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Art|Pfanne",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Hackfleisch",
+"Zutaten|Sahne",
+"Zutaten|Preiselbeere"
+],
+"note": "Schwedische Hackbällchen in Rahmsoße, deftig für kalte Tage; dazu Kartoffelpüree. Die Bällchen fürs Kind ganz durchbraten, innen nicht rosa.",
+"from": [
+"emmi"
+],
+"first": "2026-12-18",
+"last": "2026-12-18"
+},
+{
+"name": "Nudelauflauf mit Erbsen und Schinken",
+"cat": "kinder",
+"source": "eatsmarter.de",
+"link": "https://eatsmarter.de/rezepte/nudelauflauf-grundrezept",
+"ing": [
+"400 g Makkaroni",
+"1 Zwiebel",
+"200 g TK-Erbsen",
+"200 g gekochter Schinken",
+"50 g Butter",
+"250 g Käse, gerieben (z. B. Gruyère)",
+"2 EL Dinkelmehl Type 1050",
+"500 ml Milch",
+"1 Prise Muskat"
+],
+"min": 60,
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Grundlage|Nudeln",
+"Art|Auflauf/Ofen",
+"Region|deutsch/bayerisch",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Makkaroni",
+"Zutaten|Erbse",
+"Zutaten|Schinken",
+"Zutaten|Käse"
+],
+"note": "Mild, cremig und mit grünen Erbsen: kleine Nudeln kann das Kind gut selbst löffeln. Gruyère ist oft aus Rohmilch, also einen Käse aus pasteurisierter Milch nehmen (z. B. Gouda oder Emmentaler).",
+"from": [
+"tag"
+],
+"first": "2026-12-18",
+"last": "2026-12-18"
+},
+{
+"name": "Omelett – einfaches Grundrezept",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/omelett-grundrezept/#wprm-recipe-container-215399",
+"ing": [
+"12 Eier",
+"4 EL Sahne oder Milch",
+"2 EL Mineralwasser",
+"2 EL Butter"
+],
+"min": 10,
+"wx": "warm",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|bis 20 Min",
+"Art|Pfanne",
+"Familie|kleinkindtauglich",
+"Zutaten|Ei",
+"Zutaten|Sahne",
+"Zutaten|Butter"
+],
+"note": "Leichtes Abendessen in 10 Minuten, gern mit Brot und Salat oder Resten als Füllung. Fürs Kind ganz durchgaren, nicht flüssig lassen.",
+"from": [
+"emmi"
+],
+"first": "2026-12-18",
+"last": "2026-12-18"
+},
+{
+"name": "Pastinaken-Möhren-Suppe",
+"cat": "gesund",
+"source": "eatsmarter.de",
+"link": "https://eatsmarter.de/rezepte/pastinaken-moehren-suppe-0",
+"ing": [
+"80 g Zwiebeln",
+"2 Knoblauchzehen",
+"20 g Ingwer",
+"450 g Möhren",
+"300 g Pastinaken",
+"5 g Kräuter (Kresse oder Petersilie)",
+"2 EL Olivenöl",
+"1 EL rote Currypaste",
+"150 ml Orangensaft",
+"600 ml Gemüsebrühe",
+"1 TL Kurkumapulver",
+"0,5 TL gemahlener Koriander",
+"4 EL Schlagsahne",
+"80 g Kichererbsen (Dose, abgetropft)",
+"2 TL Mohn"
+],
+"min": 40,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Gemüse pur",
+"Art|Suppe",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Pastinake",
+"Zutaten|Möhre",
+"Zutaten|Kichererbse",
+"Zutaten|Orange"
+],
+"note": "Leichte, wärmende Wintersuppe mit viel Gemüse und Kichererbsen. Fürs Kind die Currypaste sparsam nehmen.",
+"from": [
+"tag"
+],
+"first": "2026-12-18",
+"last": "2026-12-18"
+},
+{
+"name": "Schnelle Gemüse-Nudeln mit Tofu",
+"cat": "schnell",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/schnelle-gemuese-nudeln-mit-tofu-45440#zutaten",
+"ing": [
+"250 g fester Tofu",
+"50 ml Teriyaki-Sauce",
+"0,5 TL Wasabipaste",
+"1 rote Paprikaschote",
+"1 gelbe Paprikaschote",
+"4 Frühlingszwiebeln",
+"150 g Shiitakepilze",
+"200 g Soba-Nudeln (oder Mie-Nudeln)",
+"4 EL Erdnussöl",
+"1–2 EL Sesamöl",
+"0,5 Bund Koriandergrün (oder Petersilie)"
+],
+"min": 30,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Ernährung|vegan",
+"Zeit|30 Min",
+"Grundlage|Nudeln",
+"Art|Pfanne",
+"Region|asiatisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Tofu",
+"Zutaten|Soba-Nudel",
+"Zutaten|Paprika",
+"Zutaten|Shiitake"
+],
+"note": "Bunte Wok-Nudeln in einer halben Stunde. Wasabi erst am Tisch für die Großen dazugeben, fürs Kind Nudeln und Pilze klein schneiden.",
+"from": [
+"tag"
+],
+"first": "2026-12-18",
+"last": "2026-12-18"
+},
+{
+"name": "Spaghetti aglio e olio wie in Italien",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/spaghetti-aglio-e-olio/#wprm-recipe-container-35227",
+"ing": [
+"500 g Spaghetti",
+"125 ml Olivenöl",
+"30 g glatte Petersilie",
+"3 rote Peperoni (mild)",
+"5 Knoblauchzehen",
+"Parmesan zum Servieren"
+],
+"min": 20,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|bis 20 Min",
+"Grundlage|Nudeln",
+"Art|Pfanne",
+"Region|italienisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Spaghetti",
+"Zutaten|Knoblauch",
+"Zutaten|Petersilie"
+],
+"note": "In 20 Minuten fertig, ideal für volle Tage. Fürs Kind eine Portion vor den Peperoni abnehmen.",
+"from": [
+"emmi"
+],
+"first": "2026-12-18",
+"last": "2026-12-18"
+},
+{
+"name": "Toast Hawaii – das Original",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/toast-hawaii/#wprm-recipe-container-38096",
+"ing": [
+"8 Scheiben Toastbrot",
+"8 Scheiben Kochschinken",
+"8 Scheiben Ananas (Dose, ungezuckert)",
+"8 Scheiben Emmentaler",
+"Preiselbeeren zum Servieren"
+],
+"min": 20,
+"wx": "egal",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|bis 20 Min",
+"Grundlage|Brot/Teig",
+"Art|Auflauf/Ofen",
+"Region|deutsch/bayerisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Toastbrot",
+"Zutaten|Schinken",
+"Zutaten|Ananas",
+"Zutaten|Käse"
+],
+"note": "Schneller Klassiker, den Kinder lieben; Menge auf 2 Toasts pro Person verdoppelt. Fürs Kind in kleine Stücke schneiden, Käse aus pasteurisierter Milch.",
+"from": [
+"emmi"
+],
+"first": "2026-12-18",
+"last": "2026-12-18"
+},
+{
+"name": "Topinambur-Risotto",
+"cat": "saisonal",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/topinambur-risotto-85059#zutaten",
+"ing": [
+"500–700 ml Gemüsebrühe",
+"1 große Schalotte",
+"150 g Topinambur",
+"60 g vegetarischer Bergkäse",
+"1,5 EL Olivenöl",
+"200 g Risottoreis (z. B. Carnaroli)",
+"2 EL Noilly Prat",
+"50 ml Weißwein",
+"1 Lorbeerblatt",
+"75 g Sahne"
+],
+"min": 45,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Reis",
+"Region|italienisch",
+"Saison|Winter",
+"Saison|Herbst",
+"Familie|kleinkindtauglich",
+"Zutaten|Topinambur",
+"Zutaten|Risottoreis",
+"Zutaten|Bergkäse"
+],
+"note": "Topinambur hat gerade Saison und macht das Risotto nussig-cremig; für 4 eher etwas mehr Topinambur nehmen. Fürs Kind Wein und Noilly Prat durch Brühe ersetzen und Bergkäse aus pasteurisierter Milch nehmen.",
+"from": [
+"tag"
+],
+"first": "2026-12-18",
+"last": "2026-12-18"
+},
+{
+"name": "Tunesisches Gemüseragout",
+"cat": "exotisch",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/tunesisches-gemueseragout-501#zutaten",
+"ing": [
+"300 g Möhren",
+"4 Stangen Staudensellerie",
+"2 Zwiebeln",
+"2 EL Olivenöl",
+"1 Stange Zimt",
+"2 EL Tomatenmark",
+"300 ml Gemüsebrühe",
+"300 g grüne Bohnen (TK)",
+"0,25 TL Harissa",
+"0,25 TL Kurkumapulver",
+"3 EL Rosinen",
+"Saft von 2 Orangen"
+],
+"min": 45,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Ernährung|vegan",
+"Zeit|länger",
+"Grundlage|Gemüse pur",
+"Art|Eintopf",
+"Region|orientalisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Möhre",
+"Zutaten|Bohne",
+"Zutaten|Staudensellerie",
+"Zutaten|Rosine"
+],
+"note": "Nordafrikanisch mit Zimt, Orange und Rosinen, süßlich und mild; dazu passt Couscous. Harissa fürs Kind weglassen und am Tisch nachwürzen.",
+"from": [
+"tag"
+],
+"first": "2026-12-18",
+"last": "2026-12-18"
 }
 ]
 }
