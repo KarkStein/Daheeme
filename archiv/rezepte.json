@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-18",
-"n": 389,
+"updated": "2026-12-19",
+"n": 399,
 "items": [
 {
 "name": "Buddha Bowl mit Erdnusssoße",
@@ -15222,6 +15222,396 @@
 ],
 "first": "2026-12-18",
 "last": "2026-12-18"
+},
+{
+"name": "Falafel selber machen",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/falafel-rezept-einfach-selber-machen/#wprm-recipe-container-31666",
+"ing": [
+"200 g getrocknete Kichererbsen",
+"600 ml Wasser zum Einweichen",
+"15 g frischer Koriander",
+"15 g glatte Petersilie",
+"20 g Mehl",
+"2 Knoblauchzehen",
+"1 rote Zwiebel",
+"1 Selleriestange",
+"1 rote Peperoni",
+"1 TL gemahlener Koriander",
+"1 TL Kreuzkümmel",
+"1 TL schwarzer Pfeffer",
+"1 TL Backpulver",
+"Pflanzenöl zum Ausbacken"
+],
+"min": 35,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Ernährung|vegan",
+"Zeit|länger",
+"Grundlage|Hülsenfrüchte",
+"Region|orientalisch",
+"Zutaten|Kichererbse",
+"Zutaten|Petersilie",
+"Zutaten|Koriander",
+"Zutaten|Zwiebel"
+],
+"note": "Die Kichererbsen müssen am Vortag 12 Stunden einweichen, dann sind die Falafel in 35 Minuten fertig. Fürs Kleinkind ohne Peperoni und mit Joghurt-Dip im Fladenbrot.",
+"from": [
+"emmi"
+],
+"first": "2026-12-19",
+"last": "2026-12-19"
+},
+{
+"name": "Gyrossuppe",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/gyrossuppe/#wprm-recipe-container-36676",
+"ing": [
+"650 g Schweineschnitzel (oder Hähnchenbrust)",
+"650 ml Gemüsebrühe",
+"270 g ganze Tomaten aus der Dose",
+"270 g rote Paprika",
+"100 g gelbe Paprika",
+"100 g Zwiebeln",
+"130 g Schmand",
+"130 g Sahne",
+"1 Knoblauchzehe",
+"1 Peperoni (nach Belieben)",
+"5 TL Gyrosgewürz",
+"2 TL Mehl",
+"2 TL Majoran",
+"1 Spritzer Zitronensaft",
+"2 TL Tomatenmark",
+"3 EL Pflanzenöl"
+],
+"min": 30,
+"wx": "kalt",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|30 Min",
+"Art|Suppe",
+"Region|orientalisch",
+"Familie|Vorkochen/Reste",
+"Saison|Winter",
+"Zutaten|Schweinefleisch",
+"Zutaten|Paprika",
+"Zutaten|Tomate",
+"Zutaten|Schmand"
+],
+"note": "Wärmende, cremige Suppe in 30 Minuten, von 6 auf 4 Portionen umgerechnet. Fürs Kleinkind die Peperoni weglassen und das Fleisch klein schneiden.",
+"from": [
+"emmi"
+],
+"first": "2026-12-19",
+"last": "2026-12-19"
+},
+{
+"name": "Italienisches Omelett mit Erbsen",
+"cat": "kinder",
+"source": "eatsmarter.de",
+"link": "https://eatsmarter.de/rezepte/italienisches-omelett-mit-erbsen",
+"ing": [
+"7 Eier",
+"150 ml Schlagsahne",
+"500 g TK-Erbsen",
+"1 Schalotte",
+"1 Knoblauchzehe",
+"1 EL Olivenöl",
+"40 g Rucola"
+],
+"min": 55,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Gemüse pur",
+"Art|Auflauf/Ofen",
+"Region|italienisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Ei",
+"Zutaten|Erbse",
+"Zutaten|Sahne"
+],
+"note": "Mild, weich und in Stücken gut mit den Fingern zu essen, die grünen Erbsen mögen Kinder gern. Das Omelett im Ofen ganz durchstocken lassen, damit nichts flüssig bleibt.",
+"from": [
+"tag"
+],
+"first": "2026-12-19",
+"last": "2026-12-19"
+},
+{
+"name": "Kartoffel-Rote-Bete-Auflauf",
+"cat": "saisonal",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/kartoffel-rote-bete-auflauf-15452#zutaten",
+"ing": [
+"600 g gekochte Pellkartoffeln (vom Vortag)",
+"350 g vorgegarte Rote Bete",
+"1 Bund Dill",
+"1/2 Bund Schnittlauch",
+"175 g Crème fraîche",
+"150 g Sahne",
+"2 Eier",
+"1 EL körniger Senf",
+"Butter für die Form"
+],
+"min": 75,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Kartoffeln",
+"Art|Auflauf/Ofen",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Kartoffel",
+"Zutaten|Rote Bete",
+"Zutaten|Dill",
+"Zutaten|Crème fraîche"
+],
+"note": "Rote Bete ist jetzt im Winter aus dem Lager da und färbt den Auflauf schön pink. Gut, wenn vom Vortag Pellkartoffeln übrig sind; Mengen von 6 bis 8 auf 4 Personen umgerechnet.",
+"from": [
+"tag"
+],
+"first": "2026-12-19",
+"last": "2026-12-19"
+},
+{
+"name": "Penne Arrabiata",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/penne-arrabiata/#wprm-recipe-container-220646",
+"ing": [
+"400 g Penne Rigate",
+"2 Dosen stückige Tomaten (à 400 g)",
+"4 Knoblauchzehen",
+"4 rote Peperoni",
+"6 EL Olivenöl",
+"1 EL Tomatenmark",
+"1 TL brauner Zucker",
+"1 Handvoll Basilikum",
+"100 g Parmesan"
+],
+"min": 25,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Nudeln",
+"Region|italienisch",
+"Zutaten|Nudel",
+"Zutaten|Tomate",
+"Zutaten|Parmesan",
+"Zutaten|Peperoni"
+],
+"note": "Schnelle Tomatenpasta in 25 Minuten. Fürs Kleinkind die Peperoni weglassen oder separat anbraten und nur bei den Erwachsenen unterheben.",
+"from": [
+"emmi"
+],
+"first": "2026-12-19",
+"last": "2026-12-19"
+},
+{
+"name": "Reis-Bowl mit Avocado und Tofu",
+"cat": "gesund",
+"source": "eatsmarter.de",
+"link": "https://eatsmarter.de/rezepte/reis-bowl-mit-avocado",
+"ing": [
+"150 g Vollkornreis",
+"100 ml Gemüsebrühe",
+"40 g Kokoscreme",
+"60 g Erdnussmus",
+"1 EL Sojasauce",
+"1 TL Kokosblütenzucker",
+"2 EL Limettensaft",
+"250 g Tofu",
+"2 EL Erdnussöl",
+"80 g Erdnusskerne",
+"300 g Möhren",
+"100 g Baby-Spinat",
+"200 g Blaubeeren (auch TK)",
+"1 Avocado"
+],
+"min": 45,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Ernährung|vegan",
+"Zeit|länger",
+"Grundlage|Reis",
+"Region|asiatisch",
+"Zutaten|Reis",
+"Zutaten|Tofu",
+"Zutaten|Avocado",
+"Zutaten|Möhre",
+"Zutaten|Spinat"
+],
+"note": "Bunte Schüssel mit Vollkornreis, Tofu und cremiger Erdnusssoße, alles selbst zusammenstellbar. Ganze Erdnüsse fürs Kleinkind weglassen oder sehr fein hacken.",
+"from": [
+"tag"
+],
+"first": "2026-12-19",
+"last": "2026-12-19"
+},
+{
+"name": "Schnelle Tomaten-Rucola-Nudeln",
+"cat": "schnell",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/schnelle-tomaten-rucola-nudeln-45438#zutaten",
+"ing": [
+"500 g schmale Bandnudeln (Kühlregal)",
+"6 Tomaten",
+"2 Knoblauchzehen",
+"2 Bund Rucola",
+"4 EL Olivenöl",
+"2 EL Aceto balsamico"
+],
+"min": 25,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Ernährung|vegan",
+"Zeit|30 Min",
+"Grundlage|Nudeln",
+"Art|Pfanne",
+"Region|italienisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Nudel",
+"Zutaten|Tomate",
+"Zutaten|Rucola"
+],
+"note": "In 25 Minuten fertig, mit wenigen Zutaten. Fürs Kleinkind den Rucola klein schneiden oder nur beim Erwachsenen-Teil untermischen.",
+"from": [
+"tag"
+],
+"first": "2026-12-19",
+"last": "2026-12-19"
+},
+{
+"name": "Semmelknödel mit Pilzrahmsoße",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/klassische-semmelknoedel/#wprm-recipe-container-135",
+"ing": [
+"4 Brötchen vom Vortag",
+"2 Eier",
+"150 ml Milch",
+"1 große Zwiebel",
+"30 g Petersilie",
+"2 EL Butter",
+"Semmelbrösel nach Bedarf",
+"200 g Sahne",
+"400 ml Wasser",
+"150 g braune Champignons",
+"50 g Zwiebeln",
+"45 g Butter für die Soße",
+"25 g Mehl",
+"20 g getrocknete Steinpilze",
+"1 Knoblauchzehe",
+"1 EL Tomatenmark"
+],
+"min": 40,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Brot/Teig",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Brötchen",
+"Zutaten|Champignon",
+"Zutaten|Sahne",
+"Zutaten|Ei"
+],
+"note": "Bayerischer Klassiker für einen kalten Abend, die Knödel ziehen gut durch, sodass das Ei ganz gar ist. Die Pilzrahmsoße ist ein eigenes Rezept bei Emmi: https://emmikochteinfach.de/pilzrahmsosse/",
+"from": [
+"emmi"
+],
+"first": "2026-12-19",
+"last": "2026-12-19"
+},
+{
+"name": "Vietnamesische Kartoffelsuppe mit Garnelen",
+"cat": "exotisch",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/vietnamesische-kartoffelsuppe-53556#zutaten",
+"ing": [
+"12 Tiefseegarnelen (mit Kopf und Schale)",
+"2 Stangen Zitronengras",
+"1 Stück Ingwer (walnussgroß)",
+"2 Chilischoten",
+"1 Zwiebel",
+"5 EL Fischsauce",
+"1 l Hühnerbrühe",
+"250 g Pak Choi",
+"500 g festkochende Kartoffeln",
+"1 EL Speisestärke",
+"2 EL Reisessig"
+],
+"min": 75,
+"veg": false,
+"tags": [
+"Ernährung|Fisch",
+"Zeit|länger",
+"Grundlage|Kartoffeln",
+"Art|Suppe",
+"Region|asiatisch",
+"Saison|Winter",
+"Zutaten|Kartoffel",
+"Zutaten|Garnele",
+"Zutaten|Pak Choi",
+"Zutaten|Zitronengras"
+],
+"note": "Klare, duftende Suppe aus Vietnam mit Zitronengras, Ingwer und Fischsauce, wärmt an kalten Tagen. Fürs Kleinkind Chili weglassen und die Garnelen kurz mitköcheln, bis sie ganz durch sind, statt sie nur ziehen zu lassen.",
+"from": [
+"tag"
+],
+"first": "2026-12-19",
+"last": "2026-12-19"
+},
+{
+"name": "Zucchini-Möhren-Puffer",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/zucchini-moehren-puffer/#wprm-recipe-container-7699",
+"ing": [
+"450 g Zucchini",
+"200 g Möhren",
+"1 große Kartoffel",
+"2 Eier",
+"1 Zwiebel",
+"1 Knoblauchzehe",
+"2 EL Petersilie",
+"4 EL Haferflocken",
+"6 EL Paniermehl",
+"1 Spritzer Zitrone",
+"1 TL gekörnte Gemüsebrühe",
+"5 EL Pflanzenöl zum Ausbacken"
+],
+"min": 45,
+"wx": "warm",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Gemüse pur",
+"Art|Pfanne",
+"Familie|kleinkindtauglich",
+"Zutaten|Zucchini",
+"Zutaten|Möhre",
+"Zutaten|Kartoffel",
+"Zutaten|Haferflocke"
+],
+"note": "Leichte Gemüsepuffer, die Kinder gut in der Hand halten können. Puffer gut durchbraten, damit das Ei ganz gar ist; dazu passt ein Joghurt-Dip.",
+"from": [
+"emmi"
+],
+"first": "2026-12-19",
+"last": "2026-12-19"
 }
 ]
 }
