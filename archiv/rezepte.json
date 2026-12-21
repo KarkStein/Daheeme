@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-20",
-"n": 408,
+"updated": "2026-12-21",
+"n": 428,
 "items": [
 {
 "name": "Buddha Bowl mit Erdnusssoße",
@@ -15961,6 +15961,783 @@
 ],
 "first": "2026-12-20",
 "last": "2026-12-20"
+},
+{
+"name": "Fischgulasch mit Zwiebeln und saurer Sahne",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/fischgulasch-mit-zwiebeln-68182#zutaten",
+"ing": [
+"700 g Fischfilet ohne Haut (z. B. Zander, Seelachs oder Lachsforelle)",
+"1 EL Zitronensaft",
+"2 EL edelsüßes Paprikapulver",
+"400 g Zwiebeln",
+"2 Knoblauchzehen",
+"1 EL Butter",
+"1 EL neutrales Öl",
+"2 TL Kümmel- oder Koriandersamen",
+"1 TL rosenscharfes Paprikapulver",
+"1 EL Tomatenmark",
+"250 ml Fischfond",
+"1/4 Bund Petersilie oder Schnittlauch",
+"100 g saure Sahne"
+],
+"min": 30,
+"wx": "kalt",
+"veg": false,
+"tags": [
+"Ernährung|Fisch",
+"Zeit|30 Min",
+"Art|Eintopf",
+"Saison|Winter",
+"Zutaten|Fisch",
+"Zutaten|Zwiebel",
+"Zutaten|Paprika",
+"Zutaten|Saure Sahne"
+],
+"note": "Wärmendes Gulasch in 30 Minuten, dazu Reis oder Brot; das rosenscharfe Paprikapulver fürs Kind weglassen, Fisch ganz durchgaren.",
+"from": [
+"woche"
+],
+"first": "2026-12-21",
+"last": "2026-12-21"
+},
+{
+"name": "Gemüsesuppe mit Lauch, Blumenkohl und Käsetoast",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/gemuesesuppe-mit-kaesetoast-95271#zutaten",
+"ing": [
+"2 Stangen Lauch",
+"4 Möhren",
+"6 festkochende Kartoffeln",
+"1 kleiner Blumenkohl",
+"1 Zucchini",
+"2 EL Olivenöl",
+"1,2 l Gemüsebrühe",
+"4 Scheiben Baguette",
+"100 g geriebener Gouda",
+"1 Bund glatte Petersilie"
+],
+"min": 30,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Gemüse pur",
+"Art|Suppe",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Lauch",
+"Zutaten|Blumenkohl",
+"Zutaten|Kartoffel",
+"Zutaten|Möhre",
+"Zutaten|Käse"
+],
+"note": "Wärmende Wintersuppe in 30 Minuten; der Käsetoast zum Eintunken schmeckt Kindern besonders.",
+"from": [
+"woche"
+],
+"first": "2026-12-21",
+"last": "2026-12-21"
+},
+{
+"name": "Griechische Kartoffelpfanne mit Paprika und Feta",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/griechische-kartoffelpfanne-2693#zutaten",
+"ing": [
+"800 g vorwiegend festkochende Kartoffeln",
+"2 rote Paprika",
+"1 TL getrockneter Rosmarin",
+"1 TL edelsüßes Paprikapulver",
+"75 g Feta",
+"3 EL Öl zum Braten"
+],
+"min": 30,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Kartoffeln",
+"Art|Pfanne",
+"Familie|kleinkindtauglich",
+"Zutaten|Kartoffel",
+"Zutaten|Paprika",
+"Zutaten|Feta"
+],
+"note": "Einfache Pfanne in 30 Minuten mit wenigen Zutaten; dazu passt ein Joghurt-Dip, Kinder lieben die knusprigen Kartoffeln.",
+"from": [
+"woche"
+],
+"first": "2026-12-21",
+"last": "2026-12-21"
+},
+{
+"name": "Griechisches Omelett mit Feta, Paprika und Oliven",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/griechisches-feierabend-omelett-96237#zutaten",
+"ing": [
+"1 rote Paprika",
+"2 kleine rote Zwiebeln",
+"80 g schwarze Oliven ohne Stein",
+"12 Eier",
+"2 EL getrockneter Oregano",
+"200 g Feta",
+"4 EL Olivenöl",
+"1 Bund glatte Petersilie"
+],
+"min": 25,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Gemüse pur",
+"Art|Pfanne",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Ei",
+"Zutaten|Feta",
+"Zutaten|Paprika",
+"Zutaten|Olive"
+],
+"note": "Schnelles Feierabendessen in 25 Minuten; das Omelett ganz durchstocken lassen, fürs Kind die Oliven klein schneiden.",
+"from": [
+"woche"
+],
+"first": "2026-12-21",
+"last": "2026-12-21"
+},
+{
+"name": "Griechisches Zitronenhähnchen mit Paprika und Champignons",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/griechisches-zitronenhaehnchen-75093#zutaten",
+"ing": [
+"2 Bio-Zitronen",
+"4 Knoblauchzehen",
+"4 EL Olivenöl",
+"4 TL getrockneter Oregano oder Thymian",
+"4 Hähnchenbrustfilets (je ca. 150 g)",
+"3 Paprika",
+"3 rote Zwiebeln",
+"300 g kleine Champignons",
+"4 EL Pinienkerne"
+],
+"min": 50,
+"wx": "egal",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Art|Auflauf/Ofen",
+"Familie|kleinkindtauglich",
+"Familie|Gäste",
+"Zutaten|Hähnchen",
+"Zutaten|Zitrone",
+"Zutaten|Paprika",
+"Zutaten|Champignon"
+],
+"note": "Hähnchen und Gemüse garen zusammen im Ofen; das Fleisch ganz durchgaren und fürs Kind klein schneiden, dazu Reis oder Brot.",
+"from": [
+"woche"
+],
+"first": "2026-12-21",
+"last": "2026-12-21"
+},
+{
+"name": "Herzhafter Ofenpfannkuchen mit Hackfleisch-Tomatensoße und Mozzarella",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/herzhafter-pfannkuchen-aus-dem-ofen/#wprm-recipe-container-16822",
+"ing": [
+"4 Eier",
+"100 g Mehl",
+"100 ml Milch",
+"50 ml Mineralwasser mit Kohlensäure",
+"500 g Rinderhackfleisch",
+"500 g Tomaten",
+"2 Zwiebeln",
+"1 Knoblauchzehe",
+"1 TL edelsüßes Paprikapulver",
+"1,5 TL getrockneter Oregano",
+"2 Kugeln Mozzarella",
+"1 EL Pflanzenöl",
+"1 EL Tomatenmark",
+"frischer Basilikum"
+],
+"min": 40,
+"wx": "kalt",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Grundlage|Brot/Teig",
+"Art|Auflauf/Ofen",
+"Familie|kleinkindtauglich",
+"Zutaten|Hackfleisch",
+"Zutaten|Ei",
+"Zutaten|Tomate",
+"Zutaten|Mozzarella"
+],
+"note": "Pfannkuchen aus dem Ofen mit Hack wie eine Pizza, ein Kinderliebling; das Hackfleisch ganz durchbraten.",
+"from": [
+"woche"
+],
+"first": "2026-12-21",
+"last": "2026-12-21"
+},
+{
+"name": "Kabeljaufilets in Tomaten-Lauch-Kapern-Soße",
+"source": "eatsmarter.de",
+"link": "https://eatsmarter.de/rezepte/kabeljaufilets-in-tomaten-lauch-kapern-sauce",
+"ing": [
+"1 Stange Lauch",
+"1/2 Handvoll Basilikum",
+"2 Knoblauchzehen",
+"2 EL Olivenöl",
+"2 EL Kapern",
+"150 ml Gemüsebrühe",
+"400 g stückige Tomaten",
+"4 Kabeljaufilets (je 150 g)"
+],
+"min": 35,
+"wx": "egal",
+"veg": false,
+"tags": [
+"Ernährung|Fisch",
+"Zeit|länger",
+"Art|Pfanne",
+"Region|italienisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Kabeljau",
+"Zutaten|Lauch",
+"Zutaten|Tomate",
+"Zutaten|Kaper"
+],
+"note": "Leichtes Fischgericht mit Wintergemüse, dazu Reis oder Kartoffeln; Fisch ganz durchgaren und für das Kind auf Gräten prüfen.",
+"from": [
+"woche"
+],
+"first": "2026-12-21",
+"last": "2026-12-21"
+},
+{
+"name": "Lauchfrittata mit Kräutern und Parmesan",
+"source": "eatsmarter.de",
+"link": "https://eatsmarter.de/rezepte/lauchfrittata",
+"ing": [
+"1/2 Bund Frühlingszwiebeln",
+"1 Handvoll frische Kräuter (z. B. Dill, Petersilie)",
+"2 EL Olivenöl",
+"8 Eier",
+"50 ml Schlagsahne",
+"20 g Parmesan",
+"50 g Rucola"
+],
+"min": 25,
+"wx": "warm",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Gemüse pur",
+"Art|Pfanne",
+"Region|italienisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Ei",
+"Zutaten|Frühlingszwiebel",
+"Zutaten|Parmesan",
+"Zutaten|Rucola"
+],
+"note": "Leichtes Eiergericht in 25 Minuten, gut nach dem Festessen; ganz durchstocken lassen, dazu Brot.",
+"from": [
+"woche"
+],
+"first": "2026-12-21",
+"last": "2026-12-21"
+},
+{
+"name": "Marseiller Bohnentopf in Tomatensoße",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/marseiller-bohnentopf-21654#zutaten",
+"ing": [
+"4 Frühlingszwiebeln",
+"2 Knoblauchzehen",
+"1 Zucchini",
+"4 EL Olivenöl",
+"2 Dosen Kidneybohnen (je 250 g Abtropfgewicht)",
+"2 Dosen weiße Riesenbohnen (je 240 g Abtropfgewicht)",
+"2 Dosen stückige Tomaten (je 400 g)",
+"500 ml Gemüsebrühe",
+"4 Handvoll Basilikum",
+"4 EL Aceto balsamico",
+"1-2 TL Harissa",
+"1 TL getrockneter Thymian"
+],
+"min": 20,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Ernährung|vegan",
+"Zeit|bis 20 Min",
+"Grundlage|Hülsenfrüchte",
+"Art|Eintopf",
+"Region|französisch",
+"Saison|Winter",
+"Familie|Vorkochen/Reste",
+"Zutaten|Kidneybohne",
+"Zutaten|Weiße Bohne",
+"Zutaten|Tomate",
+"Zutaten|Zucchini"
+],
+"note": "Schneller Bohneneintopf aus dem Vorrat in 20 Minuten; Harissa erst nach dem Abfüllen fürs Kind dazugeben, Baguette passt dazu.",
+"from": [
+"woche"
+],
+"first": "2026-12-21",
+"last": "2026-12-21"
+},
+{
+"name": "Nudeln mit Hackbällchen in Pilzrahmsoße",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/nudeln-mit-pilz-hackbaellchen-in-pilzrahmsosse/#wprm-recipe-container-4961",
+"ing": [
+"500 g Champignons",
+"400 g Tagliatelle",
+"400 g Rinderhackfleisch",
+"200 ml Sahne",
+"200 ml Milch",
+"20 g Petersilie",
+"2 Zwiebeln",
+"1 Ei",
+"2 EL Paniermehl",
+"3 EL Pflanzenöl",
+"1 EL Butter",
+"1 TL Senf",
+"1 TL gekörnte Brühe",
+"1/2 TL getrockneter Thymian"
+],
+"min": 45,
+"wx": "kalt",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Grundlage|Nudeln",
+"Art|Pfanne",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Hackfleisch",
+"Zutaten|Champignon",
+"Zutaten|Nudel",
+"Zutaten|Sahne"
+],
+"note": "Deftiges Familienessen für einen kalten Tag; kleine Hackbällchen ganz durchbraten, die Kinder essen sie gern.",
+"from": [
+"woche"
+],
+"first": "2026-12-21",
+"last": "2026-12-21"
+},
+{
+"name": "Pasta alla Norma mit Auberginen in Tomatensoße",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/pasta-alla-norma/#wprm-recipe-container-230037",
+"ing": [
+"400 g Tortiglioni oder Penne",
+"400 g stückige Tomaten (Dose)",
+"30 g Pecorino",
+"2 kleine Auberginen (je ca. 250 g)",
+"2 Knoblauchzehen",
+"1 Handvoll Basilikum",
+"1 TL getrockneter Oregano",
+"4,5 EL Olivenöl",
+"1-2 EL Kapern (nach Belieben)",
+"1 EL milder Balsamico",
+"1/2 TL Zucker",
+"Parmesan zum Servieren"
+],
+"min": 50,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Nudeln",
+"Art|Pfanne",
+"Region|italienisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Nudel",
+"Zutaten|Aubergine",
+"Zutaten|Tomate",
+"Zutaten|Pecorino"
+],
+"note": "Sizilianischer Klassiker mit Tomatensoße; Kapern fürs Kind weglassen, die weichen Auberginen gehen gut.",
+"from": [
+"woche"
+],
+"first": "2026-12-21",
+"last": "2026-12-21"
+},
+{
+"name": "Pilzlasagne mit Tomatensoße",
+"source": "eatsmarter.de",
+"link": "https://eatsmarter.de/rezepte/pilzlasagne-2",
+"ing": [
+"1 rote Zwiebel",
+"2 Knoblauchzehen",
+"600 g Pilze (z. B. Champignons, Austernpilze)",
+"1 Möhre (200 g)",
+"2 EL Olivenöl",
+"1 EL Tomatenmark",
+"2 EL Ahornsirup",
+"200 ml Traubensaft",
+"400 g stückige Tomaten",
+"1/2 TL Rauchpaprikapulver",
+"1 TL getrocknete italienische Kräuter",
+"200 g Vollkorn-Lasagneplatten",
+"200 g geriebener Käse (Mozzarella oder Gouda)",
+"1/2 Bund Petersilie"
+],
+"min": 50,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Nudeln",
+"Art|Auflauf/Ofen",
+"Region|italienisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Pilz",
+"Zutaten|Lasagneplatte",
+"Zutaten|Tomate",
+"Zutaten|Käse",
+"Zutaten|Möhre"
+],
+"note": "Wärmende Lasagne ohne Béchamel, die Pilze fein gehackt mögen auch Kinder; Reste lassen sich gut aufwärmen.",
+"from": [
+"woche"
+],
+"first": "2026-12-21",
+"last": "2026-12-21"
+},
+{
+"name": "Rosenkohl-Gnocchi in Gorgonzola-Sahnesoße",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/rosenkohl-gnocchi-mit-gorgonzola-58870#zutaten",
+"ing": [
+"700 g TK-Rosenkohl",
+"3 EL Butterschmalz",
+"800 g Gnocchi (Kühlregal)",
+"2 Schalotten",
+"200 g Sahne",
+"100 g Gorgonzola",
+"1 Prise Muskatnuss",
+"4 EL TK-Petersilie"
+],
+"min": 20,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|bis 20 Min",
+"Grundlage|Kartoffeln",
+"Art|Pfanne",
+"Region|italienisch",
+"Saison|Winter",
+"Zutaten|Gnocchi",
+"Zutaten|Rosenkohl",
+"Zutaten|Gorgonzola",
+"Zutaten|Sahne"
+],
+"note": "Wintergemüse in 20 Minuten; Gorgonzola aus pasteurisierter Milch nehmen, er schmilzt in der Soße mild, Rosenkohl fürs Kind halbieren.",
+"from": [
+"woche"
+],
+"first": "2026-12-21",
+"last": "2026-12-21"
+},
+{
+"name": "Rösti mit Möhren-Maronen-Gemüse",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/roesti-mit-moehren-maronen-gemuese-53706#zutaten",
+"ing": [
+"300 g kleine Möhren",
+"600 g Maronen (vorgegart)",
+"2 Zwiebeln",
+"1 Bund Petersilie",
+"2 EL Butter",
+"1 Prise Zucker",
+"250 ml Gemüsebrühe",
+"2 EL gehackter Kerbel",
+"800 g festkochende Kartoffeln",
+"1 Prise Muskatnuss",
+"Öl zum Braten"
+],
+"min": 60,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Kartoffeln",
+"Art|Pfanne",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Familie|Gäste",
+"Zutaten|Kartoffel",
+"Zutaten|Marone",
+"Zutaten|Möhre"
+],
+"note": "Festliches Wintergericht für die Weihnachtswoche; die Maronen fürs Kind klein schneiden.",
+"from": [
+"woche"
+],
+"first": "2026-12-21",
+"last": "2026-12-21"
+},
+{
+"name": "Spinat-Polenta-Auflauf mit Feta und Pinienkernen",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/spinat-polenta-auflauf-mit-feta-und-pinienkernen-88543#zutaten",
+"ing": [
+"270 g TK-Blattspinat",
+"170 g Polenta",
+"3 Knoblauchzehen",
+"100 g Feta",
+"35 g Pinienkerne",
+"1 Prise Muskatnuss",
+"35 ml Milch",
+"1 EL Olivenöl",
+"15 g Hefeflocken",
+"70 g Parmesan",
+"etwas Fett für die Form"
+],
+"min": 55,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Art|Auflauf/Ofen",
+"Region|italienisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Polenta",
+"Zutaten|Spinat",
+"Zutaten|Feta",
+"Zutaten|Parmesan"
+],
+"note": "Warmer Ofenauflauf mit weicher Polenta, die Kleinkinder gut essen; Pinienkerne fürs Kind weglassen oder hacken.",
+"from": [
+"woche"
+],
+"first": "2026-12-21",
+"last": "2026-12-21"
+},
+{
+"name": "Spiralnudeln mit Erbsen in Frischkäsesoße",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/spiralnudeln-mit-erbsen-6389#zutaten",
+"ing": [
+"300 g Spiralnudeln",
+"2 Zwiebeln",
+"2 Knoblauchzehen",
+"2 EL Olivenöl",
+"200 ml Gemüsebrühe",
+"200 g Frischkäse",
+"600 g TK-Erbsen",
+"4 EL gehackte Mandeln"
+],
+"min": 15,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|bis 20 Min",
+"Grundlage|Nudeln",
+"Art|Pfanne",
+"Familie|kleinkindtauglich",
+"Zutaten|Nudel",
+"Zutaten|Erbse",
+"Zutaten|Frischkäse",
+"Zutaten|Mandel"
+],
+"note": "Blitzgericht in 15 Minuten mit milder Soße; die Mandeln fürs Kleinkind weglassen. Für hungrige Esser 400 g Nudeln nehmen.",
+"from": [
+"woche"
+],
+"first": "2026-12-21",
+"last": "2026-12-21"
+},
+{
+"name": "Spitzkohlpfanne mit Schollenfilet in Zitronen-Sahne",
+"source": "eatsmarter.de",
+"link": "https://eatsmarter.de/rezepte/spitzkohlpfanne-mit-schollenfilet",
+"ing": [
+"1 kg Spitzkohl",
+"2 Möhren",
+"1 Zwiebel",
+"3 EL Rapsöl",
+"100 ml Gemüsebrühe",
+"100 ml Kochsahne",
+"4 Schollenfilets (je 200 g)",
+"2 EL Dinkel-Vollkornmehl",
+"1,5 Bio-Zitronen"
+],
+"min": 30,
+"wx": "egal",
+"veg": false,
+"tags": [
+"Ernährung|Fisch",
+"Zeit|30 Min",
+"Grundlage|Gemüse pur",
+"Art|Pfanne",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Scholle",
+"Zutaten|Spitzkohl",
+"Zutaten|Möhre",
+"Zutaten|Zitrone"
+],
+"note": "Schnell in 30 Minuten mit mildem Kohl; die zarte Scholle eignet sich gut fürs Kleinkind, vorher auf Gräten prüfen.",
+"from": [
+"woche"
+],
+"first": "2026-12-21",
+"last": "2026-12-21"
+},
+{
+"name": "Ungarische Reispfanne mit Schweinefilet, Erbsen und Ajvar",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/ungarische-reispfanne-21663#zutaten",
+"ing": [
+"300 g Schweinefilet",
+"2 Knoblauchzehen",
+"4 EL Olivenöl",
+"2 kleine Möhren",
+"1 Stange Lauch (ca. 240 g)",
+"600 ml Gemüsebrühe",
+"4 EL Ajvar",
+"200 g TK-Erbsen",
+"1 TL edelsüßes Paprikapulver",
+"1 Packung Express-Langkornreis (250 g)",
+"2 EL Zitronensaft"
+],
+"min": 20,
+"wx": "egal",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|bis 20 Min",
+"Grundlage|Reis",
+"Art|Pfanne",
+"Familie|kleinkindtauglich",
+"Zutaten|Reis",
+"Zutaten|Schweinefilet",
+"Zutaten|Erbse",
+"Zutaten|Ajvar",
+"Zutaten|Lauch"
+],
+"note": "Schnelle Pfanne in 20 Minuten; milden statt feurigen Ajvar nehmen und das Filet ganz durchbraten, dann isst das Kind mit.",
+"from": [
+"woche"
+],
+"first": "2026-12-21",
+"last": "2026-12-21"
+},
+{
+"name": "Ungarisches Kartoffelgulasch mit Schweinefleisch und Paprika",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/ungarisches-kartoffelgulasch-2917#zutaten",
+"ing": [
+"700 g vorwiegend festkochende Kartoffeln",
+"3 Zwiebeln",
+"2 Tomaten",
+"1 grüne Paprika",
+"3 EL Öl",
+"300 g Schweinegulasch",
+"2 EL edelsüßes Paprikapulver",
+"1/2 TL gemahlener Kümmel",
+"750 ml Gemüsebrühe",
+"3 EL Tomatenmark",
+"2 Lorbeerblätter",
+"100 g saure Sahne",
+"1/2 Bund Schnittlauch"
+],
+"min": 60,
+"wx": "kalt",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Grundlage|Kartoffeln",
+"Art|Eintopf",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Kartoffel",
+"Zutaten|Schweinefleisch",
+"Zutaten|Paprika",
+"Zutaten|Tomate"
+],
+"note": "Wärmender Eintopf, der aufgewärmt noch besser schmeckt; das Fleisch weich schmoren und fürs Kind klein schneiden.",
+"from": [
+"woche"
+],
+"first": "2026-12-21",
+"last": "2026-12-21"
+},
+{
+"name": "Warmer Linsensalat mit Schafskäse und Senf-Honig-Dressing",
+"source": "eatsmarter.de",
+"link": "https://eatsmarter.de/rezepte/warmer-linsensalat-mit-schafskaese",
+"ing": [
+"800 ml Gemüsebrühe",
+"250 g Puy-Linsen",
+"1 Avocado",
+"1 Salatgurke",
+"1 rote Zwiebel",
+"2 Stangen Staudensellerie",
+"1 Handvoll Basilikum",
+"3 EL Olivenöl",
+"1 EL Dijonsenf",
+"1 EL Honig",
+"2 EL Weißweinessig",
+"200 g Schafskäse",
+"2 EL Sonnenblumenkerne"
+],
+"min": 35,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Hülsenfrüchte",
+"Art|Salat",
+"Region|französisch",
+"Familie|Vorkochen/Reste",
+"Zutaten|Linse",
+"Zutaten|Schafskäse",
+"Zutaten|Avocado",
+"Zutaten|Gurke"
+],
+"note": "Leichtes, aber sättigendes Abendessen für einen ruhigen Tag zwischen den Feiertagen; Schafskäse aus pasteurisierter Milch nehmen.",
+"from": [
+"woche"
+],
+"first": "2026-12-21",
+"last": "2026-12-21"
 }
 ]
 }
