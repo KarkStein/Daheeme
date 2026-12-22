@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-21",
-"n": 438,
+"updated": "2026-12-22",
+"n": 448,
 "items": [
 {
 "name": "Buddha Bowl mit Erdnusssoße",
@@ -17115,6 +17115,387 @@
 ],
 "first": "2026-12-21",
 "last": "2026-12-21"
+},
+{
+"name": "Apfelpfannkuchen klassisch und fluffig",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/apfelpfannkuchen-klassisch-und-fluffig/#wprm-recipe-container-12107",
+"ing": [
+"270 g Mehl",
+"270 ml Vollmilch",
+"80 ml Mineralwasser mit Kohlensäure",
+"3 Eier",
+"65 g Zucker",
+"1 Päckchen Bourbon-Vanillezucker",
+"1 Prise Salz",
+"2 Äpfel",
+"3 EL Pflanzenöl zum Ausbacken"
+],
+"min": 30,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Art|Pfanne",
+"Art|Süßes",
+"Region|deutsch/bayerisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Apfel",
+"Zutaten|Ei",
+"Zutaten|Mehl"
+],
+"note": "Süßes Abendessen, das Kinder lieben, Äpfel gibt es jetzt aus dem Lager. Die Pfannkuchen ganz durchbacken.",
+"from": [
+"emmi"
+],
+"first": "2026-12-22",
+"last": "2026-12-22"
+},
+{
+"name": "Folienkartoffeln aus dem Ofen",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/folienkartoffeln/#wprm-recipe-container-255914",
+"ing": [
+"4 große Kartoffeln (je 350 bis 450 g)",
+"0,5 Knoblauchzehe",
+"4 TL Olivenöl",
+"Pflanzenöl für die Folie",
+"geriebener Käse (nach Belieben)",
+"Kräuterquark oder Sour Cream (nach Belieben)"
+],
+"min": 55,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Kartoffeln",
+"Art|Auflauf/Ofen",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Kartoffel",
+"Zutaten|Quark",
+"Zutaten|Käse"
+],
+"note": "Fast ohne Arbeit, der Ofen macht den Rest, warm und sättigend. Fürs Kind die Kartoffel aufschneiden und etwas abkühlen lassen.",
+"from": [
+"emmi"
+],
+"first": "2026-12-22",
+"last": "2026-12-22"
+},
+{
+"name": "Kartoffelauflauf mit Erbsen und Möhren",
+"cat": "kinder",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/kartoffelauflauf-mit-erbsen-und-moehren-45536#zutaten",
+"ing": [
+"1 kg mehligkochende Kartoffeln",
+"200 g Möhren",
+"2 EL Öl",
+"100 g TK-Erbsen",
+"4 Eier",
+"250 ml Milch",
+"1 Prise Muskatnuss",
+"100 g Butterkäse, gerieben",
+"Butter und Semmelbrösel für die Form"
+],
+"min": 60,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Kartoffeln",
+"Art|Auflauf/Ofen",
+"Region|deutsch/bayerisch",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Kartoffel",
+"Zutaten|Erbse",
+"Zutaten|Möhre",
+"Zutaten|Ei"
+],
+"note": "Mild, weich und bunt, gut mit der Gabel selbst zu essen. Der Eierguss stockt im Ofen ganz durch.",
+"from": [
+"tag"
+],
+"first": "2026-12-22",
+"last": "2026-12-22"
+},
+{
+"name": "One Pot Pasta nach Bolognese-Art",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/one-pot-pasta-nach-bolognese-art/#wprm-recipe-container-26738",
+"ing": [
+"500 g gemischtes Hackfleisch",
+"250 g Penne",
+"100 g Kräuterfrischkäse",
+"1 Bund Frühlingszwiebeln",
+"1 Knoblauchzehe",
+"500 ml Gemüsefond",
+"400 g stückige Tomaten (Dose)",
+"40 g Tomatenmark",
+"2 EL Olivenöl",
+"1,5 TL Paprikapulver, edelsüß",
+"1 Prise Zucker",
+"1 TL italienische Kräuter, getrocknet",
+"Parmesan zum Servieren (nach Belieben)"
+],
+"min": 35,
+"wx": "kalt",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Grundlage|Nudeln",
+"Art|Pfanne",
+"Region|italienisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Hackfleisch",
+"Zutaten|Nudel",
+"Zutaten|Tomate",
+"Zutaten|Frischkäse"
+],
+"note": "Alles in einem Topf, wenig Abwasch und bei Kindern beliebt. Das Hack ganz durchbraten.",
+"from": [
+"emmi"
+],
+"first": "2026-12-22",
+"last": "2026-12-22"
+},
+{
+"name": "Orientalischer Quinoa-Salat mit Kichererbsen",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/quinoa-salat-orientalisch/#wprm-recipe-container-2958",
+"ing": [
+"100 g Quinoa",
+"265 g Kichererbsen (Abtropfgewicht, 1 Dose)",
+"2 Möhren",
+"4 Frühlingszwiebeln",
+"50 g Pistazien",
+"60 g Datteln",
+"50 g Rosinen",
+"20 g frische Petersilie",
+"60 ml Olivenöl",
+"3 EL Zitronensaft",
+"1 EL Honig",
+"0,5 TL Kreuzkümmel",
+"1 Messerspitze Cayennepfeffer"
+],
+"min": 30,
+"wx": "warm",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Hülsenfrüchte",
+"Art|Salat",
+"Region|orientalisch",
+"Familie|Vorkochen/Reste",
+"Familie|gut haltbar",
+"Zutaten|Quinoa",
+"Zutaten|Kichererbse",
+"Zutaten|Möhre",
+"Zutaten|Dattel"
+],
+"note": "Leicht und süßlich, gut vorzubereiten. Mengen wie im Rezept (6 Beilagen) reichen für 4 als leichtes Abendessen; fürs Kleinkind Pistazien fein hacken.",
+"from": [
+"emmi"
+],
+"first": "2026-12-22",
+"last": "2026-12-22"
+},
+{
+"name": "Persischer Möhrenreis",
+"cat": "exotisch",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/persischer-moehrenreis-502#zutaten",
+"ing": [
+"500 g Möhren",
+"75 g Rosinen",
+"75 g getrocknete Berberitzen (ersatzweise Sauerkirschen)",
+"1 Zwiebel",
+"350 g Basmatireis",
+"5 EL Butterschmalz",
+"100 g Mandelstifte",
+"0,25 TL Safranfäden"
+],
+"min": 80,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Reis",
+"Region|orientalisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Familie|Gäste",
+"Zutaten|Reis",
+"Zutaten|Möhre",
+"Zutaten|Rosine",
+"Zutaten|Berberitze"
+],
+"note": "Havij Polo aus dem Iran: süßlicher Safranreis mit Möhren, mild und festlich. Fürs Kleinkind die Mandeln fein hacken oder weglassen.",
+"from": [
+"tag"
+],
+"first": "2026-12-22",
+"last": "2026-12-22"
+},
+{
+"name": "Reisnudeln mit Zucchini und Feta",
+"cat": "schnell",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/reisnudeln-mit-zucchini-und-feta-58861#zutaten",
+"ing": [
+"200 g Kritharaki (Reisnudeln)",
+"800 g junge Zucchini",
+"2 Knoblauchzehen",
+"4 EL Olivenöl",
+"180 ml Gemüsebrühe",
+"2 EL Zitronensaft",
+"200 g Feta",
+"100 g schwarze Oliven ohne Stein (Glas)",
+"1 Bund Petersilie",
+"Pul Biber zum Bestreuen (nach Belieben)"
+],
+"min": 20,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|bis 20 Min",
+"Grundlage|Nudeln",
+"Art|Pfanne",
+"Familie|kleinkindtauglich",
+"Zutaten|Kritharaki",
+"Zutaten|Zucchini",
+"Zutaten|Feta",
+"Zutaten|Olive"
+],
+"note": "In 20 Minuten fertig, Kritharaki mag fast jedes Kind. Fürs Kleinkind die Oliven klein schneiden und die scharfen Paprikaflocken erst am Tisch nehmen.",
+"from": [
+"tag"
+],
+"first": "2026-12-22",
+"last": "2026-12-22"
+},
+{
+"name": "Selleriesteak mit Bohnen",
+"cat": "gesund",
+"source": "eatsmarter.de",
+"link": "https://eatsmarter.de/rezepte/selleriesteak-mit-bohnen",
+"ing": [
+"500 g Knollensellerie",
+"2 Knoblauchzehen",
+"4 Zweige Thymian",
+"120 g Grünkohl",
+"800 g weiße Bohnen (Abtropfgewicht, Dose)",
+"3 EL Olivenöl",
+"325 ml Gemüsebrühe",
+"0,5 Bund Petersilie",
+"0,5 Bund Minze",
+"15 g Kapern",
+"1,5 EL Weißweinessig",
+"1 TL scharfer Senf",
+"1 Spritzer Zitronensaft",
+"4 Scheiben Vollkornbrot"
+],
+"min": 35,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Ernährung|vegan",
+"Zeit|länger",
+"Grundlage|Hülsenfrüchte",
+"Art|Pfanne",
+"Saison|Winter",
+"Zutaten|Sellerie",
+"Zutaten|Bohne",
+"Zutaten|Grünkohl",
+"Zutaten|Thymian"
+],
+"note": "Wintergemüse mit viel Eiweiß aus Bohnen, ganz ohne Fleisch. Fürs Kind den Sellerie in kleine Stücke schneiden und Kapern weglassen.",
+"from": [
+"tag"
+],
+"first": "2026-12-22",
+"last": "2026-12-22"
+},
+{
+"name": "Topinambur-Bauernfrühstück",
+"cat": "saisonal",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/topinambur-bauernfruehstueck-85057",
+"ing": [
+"600 g Topinambur",
+"200 g kleine Zwiebeln oder Schalotten",
+"4 EL Olivenöl",
+"6 Eier",
+"100 ml Milch",
+"0,5 Bund Schnittlauch",
+"1 Prise Pimentón de la Vera (Räucherpaprika)"
+],
+"min": 45,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Gemüse pur",
+"Art|Pfanne",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Topinambur",
+"Zutaten|Ei",
+"Zutaten|Zwiebel"
+],
+"note": "Topinambur hat von Oktober bis März Saison und schmeckt nussig wie Kartoffel. Die Eier für das Kind ganz durchstocken lassen.",
+"from": [
+"tag"
+],
+"first": "2026-12-22",
+"last": "2026-12-22"
+},
+{
+"name": "Zwiebel-Sahne-Hähnchen aus dem Ofen",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/zwiebel-sahne-haehnchen/#wprm-recipe-container-184096",
+"ing": [
+"750 g Hähnchenbrustfilet",
+"400 g große milde Zwiebeln",
+"250 ml Geflügelfond (oder Gemüsebrühe)",
+"200 ml Sahne",
+"15 g Butter",
+"1 Knoblauchzehe",
+"1 EL Mehl",
+"1 EL Pflanzenöl",
+"1 EL Zitronensaft",
+"1,5 TL mittelscharfer Senf",
+"0,5 TL Oregano, gerebelt",
+"1 Prise Thymian, gerebelt",
+"1 Prise Cayennepfeffer",
+"1 EL glatte Petersilie"
+],
+"min": 40,
+"wx": "kalt",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Art|Auflauf/Ofen",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Hähnchen",
+"Zutaten|Zwiebel",
+"Zutaten|Sahne"
+],
+"note": "Wärmend und cremig, dazu Reis oder Kartoffelpüree. Das Hähnchen ganz durchgaren, Cayenne fürs Kind weglassen.",
+"from": [
+"emmi"
+],
+"first": "2026-12-22",
+"last": "2026-12-22"
 }
 ]
 }
