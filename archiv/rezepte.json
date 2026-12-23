@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-22",
-"n": 448,
+"updated": "2026-12-23",
+"n": 458,
 "items": [
 {
 "name": "Buddha Bowl mit Erdnusssoße",
@@ -17496,6 +17496,384 @@
 ],
 "first": "2026-12-22",
 "last": "2026-12-22"
+},
+{
+"name": "Bayrisch Kraut wie von Oma",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/bayrisch-kraut/#wprm-recipe-container-264097",
+"ing": [
+"1 kg Weißkohl",
+"500 ml Rinderfond",
+"150 g geräucherte Speckwürfel",
+"1 Zwiebel",
+"1 EL Griebenschmalz",
+"1 Apfel",
+"1/4 TL gemahlener Kümmel",
+"5 Wacholderbeeren",
+"1 Lorbeerblatt",
+"1 EL Speisestärke (optional)"
+],
+"min": 35,
+"wx": "kalt",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Grundlage|Gemüse pur",
+"Art|Eintopf",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|Vorkochen/Reste",
+"Zutaten|Weißkohl",
+"Zutaten|Speck",
+"Zutaten|Apfel"
+],
+"note": "Deftiges Winter-Kraut mit Speck und Apfel, dazu Salzkartoffeln oder Knödel; schmeckt aufgewärmt noch besser. Wacholder und Lorbeer vor dem Servieren herausfischen.",
+"from": [
+"emmi"
+],
+"first": "2026-12-23",
+"last": "2026-12-23"
+},
+{
+"name": "Brokkoli-Makkaroni-Auflauf",
+"cat": "kinder",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/brokkoli-makkaroni-auflauf-72803#zutaten",
+"ing": [
+"300 g kurze Makkaroni",
+"400 g TK-Brokkoli",
+"1 große Zwiebel",
+"4 EL kalte Butter",
+"2 EL Mehl",
+"350 ml Gemüsebrühe",
+"100 g Frischkäse mit Joghurt",
+"1 Prise Muskatnuss",
+"3 EL Semmelbrösel"
+],
+"min": 50,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Nudeln",
+"Art|Auflauf/Ofen",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Nudel",
+"Zutaten|Brokkoli",
+"Zutaten|Frischkäse",
+"Zutaten|Zwiebel"
+],
+"note": "Kurze Nudeln mit milder, cremiger Soße und Brokkoli-Bäumchen lassen sich gut mit Löffel oder Fingern essen. Knusprige Brösel obendrauf mögen Kinder meist besonders.",
+"from": [
+"tag"
+],
+"first": "2026-12-23",
+"last": "2026-12-23"
+},
+{
+"name": "Grünkohl-Quark-Klößchen",
+"cat": "saisonal",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/gruenkohl-quark-kloesschen-95528#zutaten",
+"ing": [
+"500 g Grünkohl",
+"1/2 Bund Petersilie",
+"100 g würziger Bergkäse",
+"250 g Magerquark",
+"2 Eier",
+"100 g Mehl",
+"80 g Butter",
+"1 TL rosenscharfes Paprikapulver",
+"1 TL edelsüßes Paprikapulver"
+],
+"min": 45,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Gemüse pur",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Grünkohl",
+"Zutaten|Quark",
+"Zutaten|Käse",
+"Zutaten|Ei"
+],
+"note": "Grünkohl hat jetzt nach dem Frost Hochsaison, hier mal vegetarisch als zarte Klößchen in Paprikabutter. Bergkäse aus pasteurisierter Milch wählen (oder einen milden Schnittkäse) und fürs Kind nur edelsüßes Paprika nehmen.",
+"from": [
+"tag"
+],
+"first": "2026-12-23",
+"last": "2026-12-23"
+},
+{
+"name": "Milchreisauflauf mit Apfel ohne Vorkochen",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/milchreis-auflauf-mit-apfel-ohne-vorkochen/#wprm-recipe-container-19273",
+"ing": [
+"900 ml Vollmilch",
+"300 g Äpfel",
+"200 g Milchreis",
+"100 g Sahne",
+"30 g Zucker",
+"2 Päckchen Bourbon-Vanillezucker",
+"1 Prise Salz",
+"40 g Rosinen (nach Wahl)"
+],
+"min": 85,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Reis",
+"Art|Auflauf/Ofen",
+"Art|Süßes",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Milchreis",
+"Zutaten|Apfel",
+"Zutaten|Milch"
+],
+"note": "Warmes, süßes Abendessen für kalte Tage: alles roh in die Form, der Ofen macht den Rest. Rosinen fürs Kleinkind weglassen oder klein hacken.",
+"from": [
+"emmi"
+],
+"first": "2026-12-23",
+"last": "2026-12-23"
+},
+{
+"name": "Polenta – Grundrezept",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/polenta/#wprm-recipe-container-250911",
+"ing": [
+"800 ml Gemüsebrühe",
+"250 g Polenta (Maisgrieß)",
+"200 ml Vollmilch",
+"60 g Parmesan",
+"2 EL Butter",
+"1 Prise Muskatnuss",
+"Kräuter nach Belieben (z. B. Thymian)"
+],
+"min": 15,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|bis 20 Min",
+"Grundlage|Gemüse pur",
+"Region|italienisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Polenta",
+"Zutaten|Milch",
+"Zutaten|Käse"
+],
+"note": "Cremige Polenta in 15 Minuten, dazu passen Pilze, Ofengemüse oder Reste vom Feiertagsbraten. Statt Parmesan einen Hartkäse aus pasteurisierter Milch nehmen.",
+"from": [
+"emmi"
+],
+"first": "2026-12-23",
+"last": "2026-12-23"
+},
+{
+"name": "Schnelle Nudelsuppe mit Huhn",
+"cat": "schnell",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/schnelle-nudelsuppe-312#zutaten",
+"ing": [
+"1 Stange Lauch",
+"1 Stange Staudensellerie",
+"2 Möhren",
+"1,5 l Hühnerbrühe",
+"150 g feine Suppennudeln",
+"400 g gegartes Hähnchenfleisch (oder gekochter Schinken)",
+"1 Bund Schnittlauch",
+"1 Prise Muskatnuss"
+],
+"min": 15,
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|bis 20 Min",
+"Grundlage|Nudeln",
+"Art|Suppe",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Nudel",
+"Zutaten|Hähnchen",
+"Zutaten|Lauch",
+"Zutaten|Möhre"
+],
+"note": "In 15 Minuten fertig und gut für Reste vom Feiertagsbraten oder Hähnchen. Mild und weich, fürs Kind die Gemüsestreifen etwas kürzer schneiden.",
+"from": [
+"tag"
+],
+"first": "2026-12-23",
+"last": "2026-12-23"
+},
+{
+"name": "Schneller Hirse-Möhren-Auflauf",
+"cat": "gesund",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/schneller-hirse-moehren-auflauf-53779#zutaten",
+"ing": [
+"2 große Möhren",
+"2 TL Rapsöl",
+"200 g Hirse",
+"400 g TK-Erbsen",
+"200 ml Gemüsebrühe",
+"2 TL getrockneter Thymian",
+"2 TL getrockneter Rosmarin",
+"4 Eier",
+"60 g Parmesan",
+"Fett für die Form"
+],
+"min": 35,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Gemüse pur",
+"Art|Auflauf/Ofen",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Hirse",
+"Zutaten|Möhre",
+"Zutaten|Erbse",
+"Zutaten|Ei"
+],
+"note": "Vollkorn-Hirse, Erbsen und Möhren: sättigt leicht und ist mild. Eier stocken im Ofen ganz durch; statt Parmesan einen geriebenen Hartkäse aus pasteurisierter Milch nehmen.",
+"from": [
+"tag"
+],
+"first": "2026-12-23",
+"last": "2026-12-23"
+},
+{
+"name": "Schnelles Putengeschnetzeltes mit Ananas und Lauch",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/schnelles-putengeschnetzeltes-mit-ananas/#wprm-recipe-container-8604",
+"ing": [
+"500 g Putenbrustfilet",
+"250 g Sahne",
+"150 ml Geflügelbrühe",
+"1 kleine Zwiebel",
+"150 g Lauch",
+"140 g Ananasstücke aus der Dose (abgetropft)",
+"2 EL Pflanzenöl",
+"2 EL Crème fraîche",
+"1-2 EL Sojasoße",
+"1 TL brauner Zucker"
+],
+"min": 30,
+"wx": "egal",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|30 Min",
+"Art|Pfanne",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Pute",
+"Zutaten|Lauch",
+"Zutaten|Ananas",
+"Zutaten|Sahne"
+],
+"note": "In 30 Minuten fertig, mild und leicht süß, dazu Reis. Pute ganz durchgaren und fürs Kind klein schneiden.",
+"from": [
+"emmi"
+],
+"first": "2026-12-23",
+"last": "2026-12-23"
+},
+{
+"name": "Schwarze Bohnen in mexikanischer Mole-Sauce",
+"cat": "exotisch",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/schwarze-bohnen-in-mexikanischer-mole-sauce-46342#zutaten",
+"ing": [
+"200 g getrocknete schwarze Bohnen",
+"2 Lorbeerblätter",
+"150 g Zwiebeln",
+"2 Knoblauchzehen",
+"30 g getrocknete Tomaten",
+"20 g Kakaobohnensplitter (oder Bitterschokolade 85 %)",
+"2 EL Olivenöl",
+"2 TL Zucker",
+"2 TL gemahlener Kreuzkümmel",
+"800 g stückige Tomaten (2 Dosen)",
+"150 ml Gemüsebrühe",
+"1 TL Chili ancho",
+"1/2 TL Cayennepfeffer",
+"30 g Sultaninen",
+"1 Bund Koriandergrün"
+],
+"min": 120,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Ernährung|vegan",
+"Zeit|länger",
+"Grundlage|Hülsenfrüchte",
+"Art|Eintopf",
+"Region|mexikanisch",
+"Saison|Winter",
+"Familie|Vorkochen/Reste",
+"Zutaten|Bohne",
+"Zutaten|Tomate",
+"Zutaten|Kakao",
+"Zutaten|Zwiebel"
+],
+"note": "Mole ist die typische mexikanische Soße mit Kakao, Kreuzkümmel und getrockneten Chilis, dazu Reis oder Tortillas. Bohnen am Vorabend 12 Stunden einweichen; Chili ancho und Cayenne erst nach dem Abfüllen einer Kinderportion zugeben.",
+"from": [
+"tag"
+],
+"first": "2026-12-23",
+"last": "2026-12-23"
+},
+{
+"name": "Zucchini-Puffer einfach und schnell",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/zucchini-puffer/#wprm-recipe-container-34152",
+"ing": [
+"900 g Zucchini",
+"40 g Parmesan",
+"2 Eier",
+"2 kleine rote Zwiebeln",
+"1 Knoblauchzehe",
+"6 EL Paniermehl",
+"1 Spritzer Zitronensaft",
+"1/2 TL Paprikapulver",
+"1 Prise Muskatnuss",
+"4-6 EL Pflanzenöl"
+],
+"min": 30,
+"wx": "warm",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Gemüse pur",
+"Art|Pfanne",
+"Familie|kleinkindtauglich",
+"Zutaten|Zucchini",
+"Zutaten|Ei",
+"Zutaten|Zwiebel"
+],
+"note": "Leichtes Abendessen nach den schweren Feiertagsessen, dazu ein Joghurt-Dip. Puffer gut durchbraten; statt Parmesan einen pasteurisierten Hartkäse nehmen und fürs Kind edelsüßes Paprika.",
+"from": [
+"emmi"
+],
+"first": "2026-12-23",
+"last": "2026-12-23"
 }
 ]
 }
