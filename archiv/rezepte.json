@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-23",
-"n": 458,
+"updated": "2026-12-24",
+"n": 467,
 "items": [
 {
 "name": "Buddha Bowl mit Erdnusssoße",
@@ -17874,6 +17874,360 @@
 ],
 "first": "2026-12-23",
 "last": "2026-12-23"
+},
+{
+"name": "Japanisches Fondue mit Sesamdip",
+"cat": "exotisch",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/japanisches-fondue-mit-sesamdip-78901#zutaten",
+"ing": [
+"1,2 l Rinderbrühe oder -fond",
+"1 EL Zucker",
+"2 EL Sojasauce",
+"2 EL Mirin",
+"1 rote Chilischote",
+"1 Sternanis",
+"500 g Rinderfilet oder -lende",
+"250 g fester Seidentofu",
+"1 kleiner Chinakohl",
+"200 g Shiitake-Pilze",
+"250 g Sojasprossen",
+"4 EL Tahin",
+"2 TL Zucker (Dip)",
+"3 TL Sojasauce (Dip)",
+"2 EL milder Reisessig",
+"100 ml Hühnerbrühe (Dip)"
+],
+"min": 55,
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Grundlage|Gemüse pur",
+"Art|Suppe",
+"Region|asiatisch",
+"Saison|Winter",
+"Familie|Gäste",
+"Zutaten|Rind",
+"Zutaten|Tofu",
+"Zutaten|Chinakohl",
+"Zutaten|Shiitake",
+"Zutaten|Sesam"
+],
+"note": "Japanisches Brühe-Fondue im Stil von Shabu-Shabu, gemütlich am Tisch für Heiligabend. Fürs Kind Fleisch, Sprossen und Pilze ganz durchgaren und die Chili schon vorher aus der Brühe nehmen.",
+"from": [
+"tag"
+],
+"first": "2026-12-24",
+"last": "2026-12-24"
+},
+{
+"name": "Klassischer Kartoffelsalat mit Brühe",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/klassischer-kartoffelsalat-ganz-einfach/#wprm-recipe-container-391",
+"ing": [
+"500 g festkochende Kartoffeln",
+"100 ml Gemüsebrühe",
+"2 Zwiebeln",
+"4 EL Rapsöl",
+"2 EL Weißweinessig",
+"1 EL mittelscharfer Senf",
+"1 Msp. Muskat",
+"1 Prise Zucker",
+"1 EL gehackte Petersilie"
+],
+"min": 45,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Ernährung|vegan",
+"Zeit|länger",
+"Grundlage|Kartoffeln",
+"Art|Salat",
+"Region|deutsch/bayerisch",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Kartoffel",
+"Zutaten|Zwiebel",
+"Zutaten|Senf"
+],
+"note": "Der leichte Kartoffelsalat ohne Mayonnaise, mit Würstchen das klassische Essen an Heiligabend. Als ganzes Abendessen lieber 1 kg Kartoffeln nehmen.",
+"from": [
+"emmi"
+],
+"first": "2026-12-24",
+"last": "2026-12-24"
+},
+{
+"name": "Nudelauflauf mit Schinken und Käse",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/einfacher-nudelauflauf-mit-schinken-kaese/#wprm-recipe-container-31835",
+"ing": [
+"550 ml Gemüsebrühe",
+"350 g Nudeln (z. B. Fusilli oder Penne)",
+"250 g Sahne",
+"170 g Kochschinken",
+"130 g geriebener Käse (z. B. Gouda oder Emmentaler)",
+"35 g geriebener Hartkäse",
+"1 Zwiebel",
+"1 Knoblauchzehe",
+"1,5 EL Tomatenmark",
+"1,5 EL mittelscharfer Senf",
+"1,5 TL getrockneter Majoran"
+],
+"min": 40,
+"wx": "kalt",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Grundlage|Nudeln",
+"Art|Auflauf/Ofen",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Nudel",
+"Zutaten|Schinken",
+"Zutaten|Käse",
+"Zutaten|Sahne"
+],
+"note": "Wärmender Auflauf, bei dem die Nudeln roh in der Form garen, also kaum Abwasch. Statt Parmesan einen pasteurisierten Hartkäse nehmen; Mengen von 6 auf 4 Portionen umgerechnet.",
+"from": [
+"emmi"
+],
+"first": "2026-12-24",
+"last": "2026-12-24"
+},
+{
+"name": "Ofen-Rosenkohl-Salat mit Graupen",
+"cat": "gesund",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/ofen-rosenkohl-salat-mit-graupen-99652#zutaten",
+"ing": [
+"200 g Perlgraupen",
+"1 Bio-Zitrone",
+"2 EL Dijon-Senf",
+"2 EL Olivenöl (Dressing)",
+"2 EL Ahornsirup (Dressing)",
+"1 Prise Cayennepfeffer",
+"4 EL getrocknete entsteinte Sauerkirschen",
+"4 EL Pekannusskerne",
+"1 kg Rosenkohl",
+"4 rote Zwiebeln",
+"4 EL Olivenöl (Gemüse)",
+"2 EL Ahornsirup (Gemüse)",
+"10 Zweige Thymian"
+],
+"min": 50,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Ernährung|vegan",
+"Zeit|länger",
+"Art|Salat",
+"Art|Auflauf/Ofen",
+"Saison|Winter",
+"Zutaten|Rosenkohl",
+"Zutaten|Graupe",
+"Zutaten|Zwiebel",
+"Zutaten|Sauerkirsche",
+"Zutaten|Pekannuss"
+],
+"note": "Warmer Wintersalat mit Vollkorn-Graupen und Ofengemüse, ganz ohne Fleisch. Fürs Kleinkind die Pekannüsse fein hacken oder weglassen und den Rosenkohl klein schneiden.",
+"from": [
+"tag"
+],
+"first": "2026-12-24",
+"last": "2026-12-24"
+},
+{
+"name": "Ofenpfannkuchen vom Blech",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/knuspriger-ofenpfannkuchen/#wprm-recipe-container-439",
+"ing": [
+"250 g Weizenmehl",
+"600 ml Milch",
+"3 Eier",
+"2 Päckchen Bourbon-Vanillezucker",
+"1 Prise Salz",
+"80 g Butter",
+"Puderzucker zum Bestreuen"
+],
+"min": 30,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Brot/Teig",
+"Art|Auflauf/Ofen",
+"Art|Süßes",
+"Familie|kleinkindtauglich",
+"Zutaten|Ei",
+"Zutaten|Mehl",
+"Zutaten|Milch"
+],
+"note": "Pfannkuchen für alle auf einmal, ohne am Herd zu stehen, und Kinder lieben sie. Mit Apfelmus oder Obst servieren; der Teig ist im Ofen ganz durchgebacken.",
+"from": [
+"emmi"
+],
+"first": "2026-12-24",
+"last": "2026-12-24"
+},
+{
+"name": "Penne mit Fenchel",
+"cat": "schnell",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/penne-mit-fenchel-13385#zutaten",
+"ing": [
+"8 Fenchelknollen (1,6 kg)",
+"800 ml Gemüsebrühe",
+"400 g Penne",
+"400 g Crème légère",
+"2 EL getrockneter Estragon",
+"2 EL Saucenbinder"
+],
+"min": 25,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Nudeln",
+"Art|Pfanne",
+"Region|italienisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Fenchel",
+"Zutaten|Nudel",
+"Zutaten|Crème légère"
+],
+"note": "In 25 Minuten fertig, nur sechs Zutaten, der Fenchel wird ganz weich und mild. Ideal für den Heiligabend-Nachmittag, wenn wenig Zeit ist.",
+"from": [
+"tag"
+],
+"first": "2026-12-24",
+"last": "2026-12-24"
+},
+{
+"name": "Strammer Max – der deftige Klassiker",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/strammer-max/#wprm-recipe-container-42452",
+"ing": [
+"4 Scheiben Bauernbrot",
+"40 g Butter",
+"8 Scheiben gekochter Schinken",
+"4 Scheiben Emmentaler oder Gouda",
+"4 Eier",
+"2 TL Pflanzenöl",
+"4 kleine Essiggurken",
+"4 EL Schnittlauchröllchen"
+],
+"min": 20,
+"wx": "egal",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|bis 20 Min",
+"Grundlage|Brot/Teig",
+"Art|Pfanne",
+"Region|deutsch/bayerisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Ei",
+"Zutaten|Schinken",
+"Zutaten|Brot",
+"Zutaten|Käse"
+],
+"note": "In 20 Minuten auf dem Tisch, gut für einen vollen Tag. Fürs Kleinkind das Spiegelei von beiden Seiten durchbraten, das Eigelb darf nicht flüssig sein; Mengen von 2 auf 4 verdoppelt.",
+"from": [
+"emmi"
+],
+"first": "2026-12-24",
+"last": "2026-12-24"
+},
+{
+"name": "Süßkartoffel-Mais-Auflauf",
+"cat": "kinder",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/suesskartoffel-mais-auflauf-58780#zutaten",
+"ing": [
+"400 g Süßkartoffeln",
+"1 kleine Dose Mais (200 g Füllgewicht)",
+"3 Stangen Staudensellerie",
+"1 kleine Stange Lauch",
+"4 Frühlingszwiebeln",
+"1 Knoblauchzehe",
+"2 EL Olivenöl",
+"150 g Sahne",
+"200 ml Gemüsebrühe",
+"1 EL mildes Currypulver",
+"100 g Quinoa",
+"60 g würziger Hartkäse (z. B. Gouda)",
+"1/2 Bund Petersilie",
+"Butter für die Form"
+],
+"min": 90,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Gemüse pur",
+"Art|Auflauf/Ofen",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Süßkartoffel",
+"Zutaten|Mais",
+"Zutaten|Quinoa",
+"Zutaten|Lauch"
+],
+"note": "Süß, bunt und weich: Süßkartoffel und Mais mögen Kinder besonders. Mildes statt scharfes Currypulver nehmen und einen pasteurisierten Käse (z. B. Gouda) wählen; Mengen von 6 auf 4 Portionen umgerechnet.",
+"from": [
+"tag"
+],
+"first": "2026-12-24",
+"last": "2026-12-24"
+},
+{
+"name": "Wurzelsuppe mit Maronen",
+"cat": "saisonal",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/wurzelsuppe-mit-maronen-37261#zutaten",
+"ing": [
+"200 g Petersilienwurzel",
+"200 g Knollensellerie",
+"200 g Möhren",
+"1 große mehligkochende Kartoffel",
+"1 Zwiebel",
+"3 EL Butter",
+"900 ml Gemüsebrühe (statt Weißwein 100 ml mehr Brühe)",
+"1 Prise Chilipulver",
+"1 EL Zitronensaft",
+"100 g gegarte Maronen (vakuumverpackt)",
+"2 EL Zucker",
+"4 Stängel Petersilie",
+"100 g Sahne"
+],
+"min": 50,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Gemüse pur",
+"Art|Suppe",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Petersilienwurzel",
+"Zutaten|Sellerie",
+"Zutaten|Möhre",
+"Zutaten|Marone",
+"Zutaten|Kartoffel"
+],
+"note": "Petersilienwurzel, Sellerie und Maronen haben jetzt im Winter Saison, die karamellisierten Maronen machen die Suppe festlich. Den Wein durch Brühe ersetzen und das Chili fürs Kind weglassen.",
+"from": [
+"tag"
+],
+"first": "2026-12-24",
+"last": "2026-12-24"
 }
 ]
 }
