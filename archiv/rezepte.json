@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-24",
-"n": 467,
+"updated": "2026-12-25",
+"n": 476,
 "items": [
 {
 "name": "Buddha Bowl mit Erdnusssoße",
@@ -18228,6 +18228,349 @@
 ],
 "first": "2026-12-24",
 "last": "2026-12-24"
+},
+{
+"name": "Blumenkohl-Couscous mit Garnelen",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/blumenkohl-couscous-mit-garnelen/#wprm-recipe-container-21441",
+"ing": [
+"500 g Blumenkohl, gerieben",
+"250 g Garnelen (TK, aufgetaut)",
+"10 g Ingwer",
+"5 EL Butter",
+"2 Knoblauchzehen",
+"1 Peperoni",
+"1 Schalotte",
+"1 Msp. Chiliflocken",
+"1 EL Currypulver",
+"10 g Koriander oder Petersilie",
+"1 Spritzer Zitrone"
+],
+"min": 35,
+"wx": "warm",
+"veg": false,
+"tags": [
+"Ernährung|Fisch",
+"Zeit|länger",
+"Grundlage|Gemüse pur",
+"Art|Pfanne",
+"Region|asiatisch",
+"Zutaten|Blumenkohl",
+"Zutaten|Garnele",
+"Zutaten|Ingwer",
+"Zutaten|Curry"
+],
+"note": "Leichtes Gericht ohne Getreide, gut nach den Festtagen. Fürs Kind Peperoni und Chili weglassen und die Garnelen ganz durchgaren, klein schneiden.",
+"from": [
+"emmi"
+],
+"first": "2026-12-25",
+"last": "2026-12-25"
+},
+{
+"name": "Blätterteigschnecken mit Spinat und Feta",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/blaetterteigschnecken-mit-spinat-und-feta/#wprm-recipe-container-40712",
+"ing": [
+"1 Rolle Blätterteig (280 g)",
+"400 g TK-Blattspinat",
+"150 g Feta",
+"100 g Schmand",
+"1 Knoblauchzehe",
+"1 Msp. Muskatnuss",
+"1 Ei",
+"20 g milder Gouda"
+],
+"min": 25,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Brot/Teig",
+"Art|Auflauf/Ofen",
+"Familie|kleinkindtauglich",
+"Familie|Gäste",
+"Zutaten|Blätterteig",
+"Zutaten|Spinat",
+"Zutaten|Feta",
+"Zutaten|Schmand"
+],
+"note": "In 25 Minuten fertig und gut aus der Hand zu essen; dazu ein Feldsalat. Spinat vorher gut ausdrücken, Feta aus pasteurisierter Milch nehmen.",
+"from": [
+"emmi"
+],
+"first": "2026-12-25",
+"last": "2026-12-25"
+},
+{
+"name": "Gnocchi-Hähnchen-Pfanne",
+"cat": "schnell",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/gnocchi-haehnchen-pfanne-16134#zutaten",
+"ing": [
+"2 Zwiebeln",
+"300 g Kirschtomaten",
+"100 g Rucola",
+"10 Zweige Thymian",
+"300 g Hähnchenbrustfilet",
+"2 TL Paprikapulver edelsüß",
+"6 EL Olivenöl",
+"800 g Gnocchi (Kühlregal)",
+"40 g gehobelter Parmesan"
+],
+"min": 25,
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|30 Min",
+"Grundlage|Kartoffeln",
+"Art|Pfanne",
+"Region|italienisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Gnocchi",
+"Zutaten|Hähnchen",
+"Zutaten|Kirschtomate",
+"Zutaten|Rucola"
+],
+"note": "In 25 Minuten auf dem Tisch, alles in einer Pfanne. Hähnchen fürs Kind gut durchbraten, Parmesan (Rohmilch) beim Kinderteller weglassen oder durch Gouda ersetzen.",
+"from": [
+"tag"
+],
+"first": "2026-12-25",
+"last": "2026-12-25"
+},
+{
+"name": "Grünkohl-Buchweizen-Kascha",
+"cat": "gesund",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/gruenkohl-buchweizen-kascha-98810#zutaten",
+"ing": [
+"2 Zwiebeln",
+"800 g Grünkohl (oder 600 g TK-Grünkohl)",
+"4 EL Rapsöl",
+"2 TL Currypulver",
+"200 g Buchweizen",
+"1 l Gemüsebrühe",
+"80 g Feta",
+"500 ml Vollmilch"
+],
+"min": 30,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Gemüse pur",
+"Art|Pfanne",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Grünkohl",
+"Zutaten|Buchweizen",
+"Zutaten|Feta",
+"Zutaten|Zwiebel"
+],
+"note": "Grünkohl hat jetzt Saison, Buchweizen macht lange satt und ist glutenfrei. Fürs Kind den Grünkohl fein schneiden und weich garen.",
+"from": [
+"tag"
+],
+"first": "2026-12-25",
+"last": "2026-12-25"
+},
+{
+"name": "Hirsebratlinge mit Schnittlauchdip",
+"cat": "kinder",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/hirsebratlinge-mit-schnittlauchdip-58064#zutaten",
+"ing": [
+"2 Zwiebeln",
+"200 g Hirse",
+"500 ml Gemüsebrühe",
+"8 EL zarte Haferflocken",
+"6 EL Mehl",
+"200 g Knollensellerie",
+"2 Eier",
+"2 TL Currypulver",
+"2 Bund Schnittlauch",
+"300 g Crème fraîche",
+"2 EL Senf",
+"Öl zum Braten"
+],
+"min": 65,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Gemüse pur",
+"Art|Pfanne",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Hirse",
+"Zutaten|Sellerie",
+"Zutaten|Haferflocke",
+"Zutaten|Schnittlauch"
+],
+"note": "Kleine Bratlinge zum Dippen kann ein Kleinkind gut selbst mit der Hand essen. Fürs Kind milden Senf nehmen und das Curry sparsam dosieren; Reste schmecken auch kalt.",
+"from": [
+"tag"
+],
+"first": "2026-12-25",
+"last": "2026-12-25"
+},
+{
+"name": "Kartoffel-Nudel-Auflauf mit Erbsen und Schinken",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/kartoffel-nudel-auflauf-erbsen-und-schinken/#wprm-recipe-container-5637",
+"ing": [
+"550 g festkochende Kartoffeln",
+"230 g kurze Nudeln",
+"270 g TK-Erbsen",
+"200 g Kochschinken",
+"170 g Sahne",
+"70 g Crème fraîche",
+"3 Eier",
+"100 g Emmentaler, gerieben",
+"1 TL gekörnte Brühe",
+"1 Prise Muskat"
+],
+"min": 45,
+"wx": "kalt",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Grundlage|Kartoffeln",
+"Grundlage|Nudeln",
+"Art|Auflauf/Ofen",
+"Region|deutsch/bayerisch",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Kartoffel",
+"Zutaten|Nudel",
+"Zutaten|Erbse",
+"Zutaten|Schinken"
+],
+"note": "Wärmender Auflauf für kalte Tage, von 6 auf 4 Portionen umgerechnet. Der Eierguss stockt ganz durch, mild genug fürs Kleinkind.",
+"from": [
+"emmi"
+],
+"first": "2026-12-25",
+"last": "2026-12-25"
+},
+{
+"name": "Pfannkuchen – einfaches Grundrezept",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/pfannkuchen-rezept-einfaches-grundrezept/#wprm-recipe-container-13888",
+"ing": [
+"300 g Weizenmehl",
+"500 ml Vollmilch",
+"6 Eier",
+"2 EL Mineralwasser",
+"1 Prise Salz",
+"10 TL Pflanzenöl"
+],
+"min": 15,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|bis 20 Min",
+"Grundlage|Brot/Teig",
+"Art|Pfanne",
+"Art|Süßes",
+"Region|deutsch/bayerisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Mehl",
+"Zutaten|Ei",
+"Zutaten|Milch"
+],
+"note": "Als Abendessen die doppelte Menge (Original 5 kleine Portionen). Süß mit Apfelmus oder herzhaft mit Käse füllen, Kinder rollen gern selbst.",
+"from": [
+"emmi"
+],
+"first": "2026-12-25",
+"last": "2026-12-25"
+},
+{
+"name": "Schwarzwurzel-Quiche",
+"cat": "saisonal",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/schwarzwurzel-quiche-51509#zutaten",
+"ing": [
+"100 g Butter",
+"150 g Mehl",
+"1 TL getrockneter Rosmarin",
+"3 EL Weißweinessig",
+"500 g Schwarzwurzeln",
+"1 Stange Lauch",
+"150 g Schmand",
+"3 Eier",
+"1/2 TL gemahlener Kümmel",
+"6 Scheiben Frühstücksspeck (ca. 125 g)"
+],
+"min": 110,
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Grundlage|Brot/Teig",
+"Art|Auflauf/Ofen",
+"Region|französisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Familie|Gäste",
+"Zutaten|Schwarzwurzel",
+"Zutaten|Lauch",
+"Zutaten|Speck",
+"Zutaten|Schmand"
+],
+"note": "Schwarzwurzeln haben von November bis März Saison, gut für einen ruhigen Feiertag. Der Eierguss wird ganz durchgebacken; beim Schälen Handschuhe tragen.",
+"from": [
+"tag"
+],
+"first": "2026-12-25",
+"last": "2026-12-25"
+},
+{
+"name": "Türkischer Pilaw mit Champignons",
+"cat": "exotisch",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/tuerkischer-pilaw-mit-champignons-9109#zutaten",
+"ing": [
+"200 g Champignons",
+"2 Zwiebeln",
+"200 ml Gemüsebrühe",
+"300 ml Apfelsaft",
+"2 Lorbeerblätter",
+"2 EL Rapsöl",
+"200 g Langkornreis",
+"2 EL ungeschwefelte Rosinen",
+"1 Prise Zimt",
+"1 TL Paprikapulver edelsüß"
+],
+"min": 55,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Ernährung|vegan",
+"Zeit|länger",
+"Grundlage|Reis",
+"Art|Auflauf/Ofen",
+"Region|orientalisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Reis",
+"Zutaten|Champignon",
+"Zutaten|Rosine",
+"Zutaten|Apfelsaft"
+],
+"note": "Türkischer Reis aus dem Ofen, leicht süß mit Zimt und Rosinen, ganz ohne Schärfe. Dazu passt Joghurt; fürs Kind Rosinen halbieren.",
+"from": [
+"tag"
+],
+"first": "2026-12-25",
+"last": "2026-12-25"
 }
 ]
 }
