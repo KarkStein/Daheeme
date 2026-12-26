@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-25",
-"n": 476,
+"updated": "2026-12-26",
+"n": 486,
 "items": [
 {
 "name": "Buddha Bowl mit Erdnusssoße",
@@ -18571,6 +18571,375 @@
 ],
 "first": "2026-12-25",
 "last": "2026-12-25"
+},
+{
+"name": "Flammkuchen-Toast mit Speck und Käse",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/flammkuchen-toast/#wprm-recipe-container-41398",
+"ing": [
+"8 Scheiben Toastbrot",
+"200 g Schmand",
+"150 g gewürfelter Speck",
+"70 g Lauch",
+"50 g Gouda"
+],
+"min": 22,
+"wx": "egal",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|30 Min",
+"Grundlage|Brot/Teig",
+"Art|Auflauf/Ofen",
+"Region|französisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Toastbrot",
+"Zutaten|Schmand",
+"Zutaten|Speck",
+"Zutaten|Lauch"
+],
+"note": "Schnelles Abendbrot aus dem Ofen in gut 20 Minuten. Mit einem Salat dazu ein volles Abendessen; Toast fürs Kind in Streifen schneiden.",
+"from": [
+"emmi"
+],
+"first": "2026-12-26",
+"last": "2026-12-26"
+},
+{
+"name": "Lachs-Nudeln mit Zitrone und Minze",
+"cat": "gesund",
+"source": "eatsmarter.de",
+"link": "https://eatsmarter.de/rezepte/lachs-nudeln-0",
+"ing": [
+"400 g Bandnudeln",
+"400 g Lachsfilet",
+"4 Frühlingszwiebeln",
+"1 Bio-Zitrone",
+"240 ml Milch (3,5 % Fett)",
+"200 g saure Sahne",
+"4 EL Rapsöl",
+"2 Handvoll Minze (10 g)"
+],
+"min": 40,
+"veg": false,
+"tags": [
+"Ernährung|Fisch",
+"Zeit|länger",
+"Grundlage|Nudeln",
+"Art|Pfanne",
+"Familie|kleinkindtauglich",
+"Zutaten|Lachs",
+"Zutaten|Bandnudel",
+"Zutaten|Zitrone",
+"Zutaten|Saure Sahne"
+],
+"note": "Leichte Fisch-Pasta mit Omega-3 und milder Zitronensoße. Lachswürfel ganz durchgaren und fürs Kind klein schneiden, die Minze nur oben drauf.",
+"from": [
+"tag"
+],
+"first": "2026-12-26",
+"last": "2026-12-26"
+},
+{
+"name": "Libanesische Frikadellen mit Auberginenpüree und Joghurt",
+"cat": "exotisch",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/frikadellen-libanesische-art-82870#zutaten",
+"ing": [
+"500 g mageres Rinderhackfleisch",
+"2 Auberginen",
+"4 Knoblauchzehen",
+"2 Schalotten",
+"4 TL Sesamsamen",
+"2 TL Ras-el-Hanout",
+"2 EL Ajvar",
+"2 EL Olivenöl",
+"4 EL Zitronensaft",
+"4 EL gehacktes Koriandergrün",
+"400 g fettarmer Joghurt (1,5 % Fett)"
+],
+"min": 70,
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Grundlage|Gemüse pur",
+"Art|Pfanne",
+"Region|orientalisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Rinderhack",
+"Zutaten|Aubergine",
+"Zutaten|Joghurt",
+"Zutaten|Sesam"
+],
+"note": "Kafta-ähnliche Hackbällchen mit Sesam und Ras-el-Hanout, dazu ein Auberginenpüree wie Baba Ganoush. Frikadellen ganz durchbraten; für 4 verdoppelt, dazu Fladenbrot oder Reis.",
+"from": [
+"tag"
+],
+"first": "2026-12-26",
+"last": "2026-12-26"
+},
+{
+"name": "Milchreis wie von Oma",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/omas-milchreis-ganz-einfach-kochen/#wprm-recipe-container-444",
+"ing": [
+"250 g Milchreis (Rundkornreis)",
+"1 l Vollmilch",
+"40 g Zucker",
+"2 Päckchen Bourbon-Vanillezucker",
+"15 g Butter",
+"1 Prise Salz",
+"Zimt und Zucker zum Bestreuen",
+"Kirschen oder Kirschgrütze"
+],
+"min": 40,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Reis",
+"Art|Süßes",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Milchreis",
+"Zutaten|Milch",
+"Zutaten|Kirsche"
+],
+"note": "Warmes süßes Abendessen für einen kalten Tag, Kinder lieben es. Mit Kirschen oder Apfelmus servieren.",
+"from": [
+"emmi"
+],
+"first": "2026-12-26",
+"last": "2026-12-26"
+},
+{
+"name": "Nudelauflauf mit Käse und Gemüse",
+"cat": "kinder",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/nudelauflauf-mit-kaese-und-gemuese-80273#zutaten",
+"ing": [
+"300 g kurze Nudeln (z. B. Makkaroni, Spirelli oder Farfalle)",
+"2 Möhren",
+"160 g Brokkoli",
+"4 Frühlingszwiebeln",
+"8 getrocknete Tomaten (in Öl)",
+"4 Stängel Basilikum",
+"200 g geriebener Emmentaler",
+"2 Eier",
+"200 g Crème fraîche",
+"2 Knoblauchzehen",
+"Muskatnuss",
+"1 TL grüner Pfeffer (aus dem Glas)",
+"Butter für die Form"
+],
+"min": 65,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Nudeln",
+"Art|Auflauf/Ofen",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Nudel",
+"Zutaten|Emmentaler",
+"Zutaten|Brokkoli",
+"Zutaten|Möhre"
+],
+"note": "Käsiger Nudelauflauf mit Brokkoli und Möhren, den Kinder gut mit Gabel oder Fingern essen. Rezept ist für 2, hier verdoppelt; grünen Pfeffer fürs Kind weglassen, das Ei gart im Ofen ganz durch.",
+"from": [
+"tag"
+],
+"first": "2026-12-26",
+"last": "2026-12-26"
+},
+{
+"name": "Nudeln mit Gorgonzolasauce wie beim Italiener",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/gorgonzolasauce/#wprm-recipe-container-253263",
+"ing": [
+"400 g Nudeln (z. B. Penne oder Tagliatelle)",
+"200 g Gorgonzola",
+"250 g Sahne",
+"40 g Schalotten",
+"1 Knoblauchzehe",
+"30 g Butter",
+"1 TL Mehl",
+"1 Msp. Muskat"
+],
+"min": 20,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|bis 20 Min",
+"Grundlage|Nudeln",
+"Art|Pfanne",
+"Region|italienisch",
+"Zutaten|Gorgonzola",
+"Zutaten|Nudel",
+"Zutaten|Sahne"
+],
+"note": "Die Soße ist in 10 Minuten fertig, während die Nudeln kochen. Gorgonzola aus pasteurisierter Milch nehmen; für Kinder mit etwas mehr Sahne milder machen.",
+"from": [
+"emmi"
+],
+"first": "2026-12-26",
+"last": "2026-12-26"
+},
+{
+"name": "Nudeln mit Tomatensoße (Grundrezept)",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/tomatensosse-selber-machen/#wprm-recipe-container-37150",
+"ing": [
+"400 g Spaghetti oder andere Nudeln",
+"800 g geschälte Tomaten aus der Dose",
+"1 große Zwiebel",
+"2 Knoblauchzehen",
+"3 EL Olivenöl",
+"1 EL Tomatenmark",
+"1,5 TL getrockneter Oregano",
+"1 TL Zucker",
+"2 Stängel Basilikum"
+],
+"min": 40,
+"wx": "warm",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Ernährung|vegan",
+"Zeit|länger",
+"Grundlage|Nudeln",
+"Art|Pfanne",
+"Region|italienisch",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Tomate",
+"Zutaten|Nudel",
+"Zutaten|Zwiebel"
+],
+"note": "Leicht und mild, die Soße lässt sich gut doppelt kochen und einfrieren. Für das Kleinkind die Soße fein pürieren.",
+"from": [
+"emmi"
+],
+"first": "2026-12-26",
+"last": "2026-12-26"
+},
+{
+"name": "Paprika-Sahne-Hähnchen",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/paprika-sahne-haehnchen/#wprm-recipe-container-180444",
+"ing": [
+"750 g Hähnchenbrustfilet",
+"600 g rote Paprikaschoten",
+"100 g Zwiebel",
+"100 g geräucherter Bauchspeck",
+"2 Knoblauchzehen",
+"1 EL Pflanzenöl",
+"1 EL Mehl",
+"250 ml Sahne",
+"250 ml Brühe",
+"200 g Schmand",
+"2 EL Tomatenmark",
+"2 EL Paprikapulver edelsüß",
+"1 EL italienische Kräuter",
+"1 Msp. Cayennepfeffer"
+],
+"min": 45,
+"wx": "kalt",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Art|Pfanne",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Hähnchen",
+"Zutaten|Paprika",
+"Zutaten|Sahne",
+"Zutaten|Speck"
+],
+"note": "Cremig und wärmend, passt zu Reis, Nudeln oder Spätzle. Cayenne fürs Kind weglassen, Hähnchen ganz durchgaren.",
+"from": [
+"emmi"
+],
+"first": "2026-12-26",
+"last": "2026-12-26"
+},
+{
+"name": "Rosenkohl-Maronen-Pfännchen mit Raclettekäse",
+"cat": "saisonal",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/rosenkohl-maronen-pfaennchen-71637#zutaten",
+"ing": [
+"600 g Rosenkohl",
+"200 g gegarte Maronen (vakuumverpackt)",
+"4 Zweige Thymian",
+"1 EL Butter",
+"400 g Raclettekäse (in Scheiben)",
+"Muskatnuss"
+],
+"min": 25,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Gemüse pur",
+"Art|Pfanne",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Rosenkohl",
+"Zutaten|Marone",
+"Zutaten|Raclettekäse"
+],
+"note": "Rosenkohl hat jetzt Hochsaison, mit Maronen und geschmolzenem Käse wird er auch Kindern schmackhaft. Raclettekäse aus pasteurisierter Milch nehmen; dazu passen Pellkartoffeln oder Brot.",
+"from": [
+"tag"
+],
+"first": "2026-12-26",
+"last": "2026-12-26"
+},
+{
+"name": "Schnelle Wok-Nudeln mit Curry-Gemüse",
+"cat": "schnell",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/schnelle-wok-nudeln-mit-curry-gemuese-28333#zutaten",
+"ing": [
+"250 g Wok-Nudeln",
+"200 g Zuckerschoten",
+"200 g Champignons",
+"200 g Möhren",
+"200 g Frühlingszwiebeln",
+"4 EL Öl",
+"2 TL grüne Thai-Currypaste",
+"100 g Cashewkerne",
+"Sojasauce"
+],
+"min": 30,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Ernährung|vegan",
+"Zeit|30 Min",
+"Grundlage|Nudeln",
+"Art|Pfanne",
+"Region|asiatisch",
+"Zutaten|Wok-Nudel",
+"Zutaten|Zuckerschote",
+"Zutaten|Champignon",
+"Zutaten|Möhre",
+"Zutaten|Cashew"
+],
+"note": "In 30 Minuten aus dem Wok, viel Gemüse und vegan. Fürs Kleinkind weniger Currypaste nehmen und die Cashews gehackt statt ganz.",
+"from": [
+"tag"
+],
+"first": "2026-12-26",
+"last": "2026-12-26"
 }
 ]
 }
