@@ -1,6 +1,6 @@
 {
 "updated": "2026-12-27",
-"n": 238,
+"n": 276,
 "items": [
 {
 "name": "1-Euro-Sonntag im Museum Mensch und Natur",
@@ -4781,6 +4781,28 @@
 "last": "2026-12-20"
 },
 {
+"name": "Arcato und Lumo: Mitmach-Zaubershow",
+"run": "monat",
+"where": "stadt",
+"io": "drinnen",
+"cat": "kinder",
+"wx": [
+"regen",
+"schnee"
+],
+"date": "2027-01-24",
+"time": "11 Uhr",
+"place": "Hoftheater, Bogenhausen",
+"price": "15 €",
+"kid": "Mitmach-Zauberei für 4 bis 10 Jahre",
+"age": 4,
+"dur": "kurz",
+"link": "https://www.in-muenchen.de/events/arcato-und-lumo-hoftheater-2027.html",
+"note": "Der Zauberer ist verschwunden, die Kinder helfen suchen.",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
 "name": "Aschenputtel im Marionettentheater Bille",
 "where": "umland",
 "io": "drinnen",
@@ -4872,6 +4894,123 @@
 "last": "2026-12-27"
 },
 {
+"name": "Bilderbuchkino im Kino: „Prinzessin Riesenmut“",
+"run": "monat",
+"where": "stadt",
+"io": "drinnen",
+"cat": "kinder",
+"wx": [
+"regen",
+"schnee"
+],
+"date": "2027-01-15",
+"time": "16 Uhr",
+"place": "Neues Maxim Kino, Neuhausen",
+"travel": "🚇 U1 Rotkreuzplatz",
+"price": "frei",
+"free": true,
+"kid": "Bilderbücher groß auf der Kinoleinwand, passend zum Fasching",
+"dur": "kurz",
+"link": "https://www.muenchner-stadtbibliothek.de/veranstaltungen/details/prinzessin-riesenmut-47378",
+"note": "Echtes Kino-Gefühl ohne Film, Eintritt frei.",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "Bilderbuchkino „Komm Knuddeln!“",
+"run": "monat",
+"where": "stadt",
+"io": "drinnen",
+"cat": "kinder",
+"wx": [
+"regen",
+"schnee"
+],
+"date": "2027-01-27",
+"time": "15 Uhr",
+"place": "Stadtbibliothek Fürstenried",
+"travel": "🚇 U3 Forstenrieder Allee",
+"price": "frei",
+"free": true,
+"kid": "Bilderbuch auf der Leinwand",
+"dur": "kurz",
+"link": "https://www.muenchner-stadtbibliothek.de/veranstaltungen/details/bilderbuchkino-46671",
+"note": "Kuschelige Geschichte groß auf der Leinwand.",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "Bilderbuchkino „Mich kriegt nichts kaputt!“",
+"run": "monat",
+"where": "stadt",
+"io": "drinnen",
+"cat": "kinder",
+"wx": [
+"regen",
+"schnee"
+],
+"date": "2027-01-19",
+"time": "15:30 und 16:30 Uhr",
+"place": "Stadtbibliothek Bogenhausen",
+"travel": "🚇 U4 Arabellapark",
+"price": "frei",
+"free": true,
+"kid": "Bilderbuch auf der Leinwand, kurze Vorlesezeit",
+"dur": "kurz",
+"link": "https://www.muenchner-stadtbibliothek.de/veranstaltungen/details/bilderbuchkino-47302",
+"note": "Vasen, die nachts lebendig werden: eine Mutmach-Geschichte.",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "Bücherzwerge in Sendling",
+"run": "monat",
+"where": "stadt",
+"io": "drinnen",
+"cat": "kinder",
+"wx": [
+"regen",
+"schnee"
+],
+"date": "2027-01-14",
+"time": "10 Uhr",
+"place": "Stadtbibliothek Sendling",
+"travel": "🚇 U3/U6 Implerstraße",
+"price": "frei",
+"free": true,
+"kid": "Fingerspiele, Lieder und Geschichten bis 3 Jahre, ohne Anmeldung",
+"dur": "kurz",
+"pram": true,
+"link": "https://www.muenchner-stadtbibliothek.de/veranstaltungen/details/buecherzwerge-47417",
+"note": "Singen und Reimen für die Allerkleinsten am Vormittag.",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "Bücherzwerge in der Maxvorstadt",
+"run": "monat",
+"where": "stadt",
+"io": "drinnen",
+"cat": "kinder",
+"wx": [
+"regen",
+"schnee"
+],
+"date": "2027-01-19",
+"time": "9:30 Uhr",
+"place": "Stadtbibliothek Maxvorstadt",
+"travel": "🚇 U2 Theresienstraße",
+"price": "frei",
+"free": true,
+"kid": "für 18 Monate bis 3 Jahre, ohne Anmeldung",
+"dur": "kurz",
+"pram": true,
+"link": "https://www.muenchner-stadtbibliothek.de/veranstaltungen/details/buecherzwerge-46786",
+"note": "Kurzer Bücher-Vormittag genau im richtigen Alter.",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
 "name": "Chiemsee-Kasperl im Wirtshaus Leiberheim",
 "where": "stadt",
 "io": "drinnen",
@@ -4918,6 +5057,52 @@
 "last": "2026-12-27"
 },
 {
+"name": "Dennis & Jesko Band: Wumms-Songs",
+"run": "monat",
+"where": "stadt",
+"io": "drinnen",
+"cat": "musik",
+"wx": [
+"regen",
+"schnee"
+],
+"date": "2027-01-30",
+"time": "15 Uhr",
+"place": "Technikum, Werksviertel",
+"travel": "🚆 S-Bahn Ostbahnhof",
+"price": "28,50 €",
+"kid": "lautes Mitmach-Konzert, Gehörschutz für Kleine mitnehmen",
+"dur": "kurz",
+"like": [
+"hüpfen"
+],
+"link": "https://www.in-muenchen.de/events/dennis-jesko-band-spielt-ihre-wumms-songs.html",
+"note": "Fußball-Lieder zum Hüpfen und Mitsingen.",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "Die Schlümpfe: Das Musical",
+"run": "monat",
+"where": "umland",
+"io": "drinnen",
+"cat": "kinder",
+"wx": [
+"regen",
+"schnee"
+],
+"date": "2027-01-13",
+"time": "16:30–18:30 Uhr",
+"place": "Stadthalle Erding",
+"travel": "🚆 S2 Erding, 45 Min",
+"kid": "bunte Familienshow mit Liedern",
+"dur": "kurz",
+"link": "https://www.kindaling.de/kindertheater-shows/die-schluempfe-das-musical/erding",
+"note": "Die blauen Wichte auf der Bühne, ein Nachmittagsausflug.",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
 "name": "Die Sterntaler im Theater für Kinder",
 "where": "stadt",
 "io": "drinnen",
@@ -4935,6 +5120,28 @@
 "link": "https://www.kindaling.de/kindertheater-shows/die-sterntaler-nach-den-gebruedern-grimm/muenchen-maxvorstadt",
 "note": "Ruhiges Märchen für den Dreikönigstag.",
 "run": "woche",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "Die Zauberkiste: Kinderzaubershow",
+"run": "monat",
+"where": "stadt",
+"io": "drinnen",
+"cat": "kinder",
+"wx": [
+"regen",
+"schnee"
+],
+"date": "2027-01-10",
+"time": "15–15:45 Uhr",
+"place": "Zaubertheater Magic Closeup, Neuhausen",
+"price": "ab 19 €",
+"kid": "Kinder sitzen vorn und zaubern mit, 4 bis 8 Jahre",
+"age": 4,
+"dur": "kurz",
+"link": "https://www.kindaling.de/kindertheater-shows/die-zauberkiste-kinderzaubershow-im-zaubertheater-magic-closeup/muenchen-neuhausen-nymphenburg",
+"note": "Kleine Zaubershow ganz nah dran, nur 45 Minuten.",
 "first": "2026-12-27",
 "last": "2026-12-27"
 },
@@ -5028,6 +5235,97 @@
 "last": "2026-12-27"
 },
 {
+"name": "Fasching mit dem NEINhorn",
+"run": "monat",
+"where": "stadt",
+"io": "drinnen",
+"cat": "kinder",
+"wx": [
+"regen",
+"schnee"
+],
+"date": "2027-01-30",
+"time": "11–18 Uhr",
+"place": "Hugendubel am Stachus",
+"travel": "🚆 S-Bahn Karlsplatz (Stachus)",
+"price": "frei",
+"free": true,
+"kid": "Masken und Schweif basteln, verkleidet kommen",
+"dur": "kurz",
+"pram": true,
+"link": "https://www.in-muenchen.de/events/fasching-mit-dem-neinhorn-hugendubel-stachus-2027.html",
+"note": "Bastelaktion zum Lieblingsbuch, zwischendurch beim Einkaufen.",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "Faschings-Puppen-Zirkus im Fraunhofer",
+"run": "monat",
+"where": "stadt",
+"io": "drinnen",
+"cat": "kinder",
+"wx": [
+"regen",
+"schnee"
+],
+"date": "2027-01-31",
+"time": "15 Uhr",
+"place": "Fraunhofer Theater, Glockenbachviertel",
+"travel": "🚇 U1/U2 Fraunhoferstraße",
+"kid": "zwei Clowns mit Puppen, ab 4 Jahren, gern verkleidet",
+"age": 4,
+"dur": "kurz",
+"link": "https://www.in-muenchen.de/events/faschings-puppen-zirkus.html",
+"note": "Laut, wild und lustig: Clowntheater zum Faschingsende des Monats.",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "Faschingszug der Damischen Ritter",
+"run": "monat",
+"where": "stadt",
+"io": "draussen",
+"cat": "fest",
+"wx": [
+"sonne"
+],
+"date": "2027-01-31",
+"time": "ab 13:13 Uhr",
+"place": "Altstadt",
+"travel": "🚇 U3/U6 Marienplatz",
+"price": "frei",
+"free": true,
+"kid": "Wagen, Garden und Musik vom Straßenrand, früh einen Platz suchen",
+"dur": "kurz",
+"link": "https://www.muenchen.de/veranstaltungen/fasching-in-muenchen",
+"note": "Bunter Umzug durch die Innenstadt, Kostüm erwünscht.",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "Feuerwehr-Einsatz im Kasperltheater",
+"run": "monat",
+"where": "stadt",
+"io": "drinnen",
+"cat": "kinder",
+"wx": [
+"regen",
+"schnee"
+],
+"date": "2027-01-29",
+"time": "16 Uhr",
+"place": "Kulturzentrum Giesinger Bahnhof",
+"travel": "🚇 U2 Giesing",
+"price": "10 €",
+"kid": "bairisches Kasperlspiel ab 3 Jahren, mit Feuerwehrschlauch",
+"age": 3,
+"dur": "kurz",
+"link": "https://www.in-muenchen.de/events/feuerwehr-einsatz-im-kasperltheater-giesinger-bahnhof-2027.html",
+"note": "Kasperl und Feuerwehr in einem Stück, perfekt für kleine Fans.",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
 "name": "Frau Holle im Galli Theater (Mitspieltheater)",
 "where": "stadt",
 "io": "drinnen",
@@ -5071,6 +5369,48 @@
 "last": "2026-12-27"
 },
 {
+"name": "Fußgängerflohmarkt am Werkhaus",
+"run": "monat",
+"where": "stadt",
+"io": "beides",
+"cat": "floh",
+"wx": [],
+"date": "2027-01-09",
+"time": "9–15 Uhr",
+"place": "Werkhaus, nahe Rotkreuzplatz",
+"travel": "🚇 U1 Rotkreuzplatz",
+"kid": "kleiner Nachbarschafts-Flohmarkt ohne Händler, bei Regen im Café",
+"dur": "kurz",
+"pram": true,
+"cafe": true,
+"link": "https://www.in-muenchen.de/events/flohmarkt-werkhaus.html",
+"note": "Gemütliches Stöbern im Viertel, gut mit Kinderwagen.",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "Großes Kinderkino: „Der Grüffelo“ und „Das Grüffelokind“",
+"run": "monat",
+"where": "stadt",
+"io": "drinnen",
+"cat": "kinder",
+"wx": [
+"regen",
+"schnee"
+],
+"date": "2027-01-22",
+"time": "15 Uhr",
+"place": "Stadtbibliothek im HP8, Sendling",
+"travel": "🚇 U3 Brudermühlstraße",
+"price": "Kinder 3 €, Erw. 4 €",
+"kid": "zwei Kurzfilme von je rund 25 Minuten",
+"dur": "kurz",
+"link": "https://www.muenchner-stadtbibliothek.de/veranstaltungen/details/der-grueffelo-das-grueffelo-kind-47452",
+"note": "Die Lieblings-Bilderbücher als kurze Filme auf großer Leinwand.",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
 "name": "Heavysaurus: Rockkonzert für Kinder",
 "where": "stadt",
 "io": "drinnen",
@@ -5090,6 +5430,27 @@
 "hüpfen"
 ],
 "run": "woche",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "Hornschlittenrennen am Dreikönigstag",
+"run": "monat",
+"where": "umland",
+"io": "draussen",
+"cat": "fest",
+"wx": [
+"schnee",
+"sonne"
+],
+"date": "2027-01-06",
+"time": "ab 12:30 Uhr",
+"place": "Hoher Weg an der Partnachalm, Garmisch-Partenkirchen",
+"travel": "🚆 RB Garmisch-Partenkirchen, 1:20 Std.",
+"kid": "Zuschauen an der Strecke am Hang, Trage statt Kinderwagen, warm anziehen",
+"dur": "halb",
+"link": "https://www.in-muenchen.de/events/56-hornschlittenrennen-um-die-bayerische-meisterschaft.html",
+"note": "Teams in Tracht sausen auf alten Holzschlitten ins Tal.",
 "first": "2026-12-27",
 "last": "2026-12-27"
 },
@@ -5118,6 +5479,54 @@
 "last": "2026-12-27"
 },
 {
+"name": "Indoor-Spielplatz im Familienzentrum Trudering",
+"run": "monat",
+"where": "stadt",
+"io": "drinnen",
+"cat": "klettern",
+"wx": [
+"regen",
+"schnee"
+],
+"to": "2027-01-26",
+"time": "jeden Di 15–17 Uhr",
+"place": "Familienzentrum Trudering",
+"travel": "🚇 U2 Trudering",
+"kid": "Bewegungslandschaft für 0 bis 6 Jahre, vor allem bis 3, ohne Anmeldung",
+"dur": "kurz",
+"like": [
+"klettern",
+"hüpfen"
+],
+"link": "https://www.kindaling.de/sonstige-veranstaltungen/woechentlicher-indoor-spielplatz/muenchen-trudering-riem",
+"note": "270 Quadratmeter zum Klettern, Hüpfen und Balancieren, jeden Dienstag.",
+"from": "2027-01-05",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "Inthronisation des Faschingsprinzenpaars",
+"run": "monat",
+"where": "stadt",
+"io": "draussen",
+"cat": "fest",
+"wx": [
+"sonne"
+],
+"date": "2027-01-05",
+"place": "Marienplatz",
+"travel": "🚇 U3/U6 Marienplatz",
+"price": "frei",
+"free": true,
+"kid": "kurz zuschauen, Garden tanzen auf der Bühne",
+"dur": "kurz",
+"pram": true,
+"link": "https://www.muenchen.de/veranstaltungen/fasching-in-muenchen",
+"note": "Das neue Prinzenpaar übernimmt die Stadt, der Fasching beginnt offiziell.",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
 "name": "Jetzt geht’s rund: Mitmach-Ausstellung",
 "where": "stadt",
 "io": "drinnen",
@@ -5140,6 +5549,107 @@
 "last": "2026-12-27"
 },
 {
+"name": "Kerzenschein und Knospen: Winter in der Aubinger Lohe",
+"run": "monat",
+"where": "stadt",
+"io": "draussen",
+"cat": "natur",
+"wx": [
+"schnee",
+"sonne"
+],
+"date": "2027-01-31",
+"time": "10–16 Uhr",
+"place": "Aubinger Lohe, Treffpunkt S-Bahnhof Lochhausen",
+"travel": "🚆 S3 Lochhausen",
+"price": "Familien 22 €, Anmeldung nötig",
+"kid": "Naturspiele im Winterwald, laut Anbieter ab 5 Jahren",
+"age": 5,
+"dur": "halb",
+"link": "https://www.kindaling.de/tiere-natur/kerzenschein-und-knospen-winter-in-der-aubinger-lohe/muenchen-aubing-lochh-langw",
+"note": "Winterliche Natur mit Spielen entdecken, mit Trage gut machbar.",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "Kinderfasching des Laimer Faschingsclubs",
+"run": "monat",
+"where": "stadt",
+"io": "drinnen",
+"cat": "fest",
+"wx": [
+"regen",
+"schnee"
+],
+"date": "2027-01-09",
+"time": "14:30–17:30 Uhr",
+"place": "Gasthaus Erdinger Weißbräu, Großhadern",
+"travel": "🚇 U6 Großhadern",
+"kid": "Tanz und Spiele für 3 bis 6 Jahre, echtes Prinzenpaar",
+"age": 3,
+"dur": "halb",
+"cafe": true,
+"like": [
+"hüpfen"
+],
+"link": "https://www.in-muenchen.de/events/kinderfasching-laimer-faschingsclub-grosshadern-2027.html",
+"note": "Kleiner Faschingsball genau fürs Kita-Alter.",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "Kinderfasching im Deutschen Theater",
+"run": "monat",
+"where": "stadt",
+"io": "drinnen",
+"cat": "fest",
+"wx": [
+"regen",
+"schnee"
+],
+"date": "2027-01-31",
+"time": "14:30–17:30 Uhr (Einlass 14 Uhr)",
+"place": "Deutsches Theater, Ballsaal",
+"travel": "🚆 S-Bahn Karlsplatz (Stachus)",
+"price": "ab 15 €",
+"kid": "große Tanzfläche, Zauberer, Konfettiregen; Eltern an Tischen",
+"dur": "halb",
+"cafe": true,
+"like": [
+"hüpfen"
+],
+"link": "https://www.kindaling.de/feste/kinderfasching-im-deutschen-theater-muenchen-ludwigsvorstadt-isarvorstadt/muenchen-ludwigsvorstadt-isarvorstadt",
+"note": "Der große Faschingsnachmittag im Ballsaal, ganz für Kinder.",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "Kinderfasching im Hofbräukeller",
+"run": "monat",
+"where": "stadt",
+"io": "drinnen",
+"cat": "fest",
+"wx": [
+"regen",
+"schnee"
+],
+"date": "2027-01-31",
+"time": "14–17 Uhr",
+"place": "Hofbräukeller, Haidhausen",
+"travel": "🚇 U4/U5 Max-Weber-Platz",
+"price": "Kinder 9,50 €, Erw. 13,50 € (Vorverkauf)",
+"kid": "Animateure, Tanz und Spiel, Kindergarde mit Kinderprinzenpaar",
+"dur": "halb",
+"cafe": true,
+"like": [
+"hüpfen"
+],
+"link": "https://www.kindaling.de/fasching-mit-kind/kinderfasching-im-hofbraeukeller/muenchen-au-haidhausen",
+"note": "Traditioneller Kinderfasching im Wirtshaus am Wiener Platz.",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
 "name": "Magie der Pferde: Victorias Weihnachtswunder",
 "where": "umland",
 "io": "drinnen",
@@ -5158,6 +5668,28 @@
 "note": "Pferdeshow mit Weihnachtsgeschichte, Pferde aus der Nähe.",
 "run": "woche",
 "from": "2026-12-27",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "Midnightbazar Indoor-Kinderflohmarkt",
+"run": "monat",
+"where": "stadt",
+"io": "drinnen",
+"cat": "floh",
+"wx": [
+"regen",
+"schnee"
+],
+"date": "2027-01-09",
+"time": "ab 9 Uhr",
+"place": "Pineapple Park (Alte Paketposthalle), Neuhausen",
+"travel": "🚆 S-Bahn Friedenheimer Straße",
+"kid": "Kleidung, Spielsachen, Bücher, dazu Clown, Kasperl und Basteln",
+"dur": "kurz",
+"cafe": true,
+"link": "https://www.in-muenchen.de/events/midnightbazar-kinderflohmarkt.html",
+"note": "Flohmarkt rund ums Kind mit Kinderprogramm und Kuchen.",
 "first": "2026-12-27",
 "last": "2026-12-27"
 },
@@ -5208,6 +5740,32 @@
 "last": "2026-12-27"
 },
 {
+"name": "Neujahrs-Minikonzert zum Mittanzen",
+"run": "monat",
+"where": "stadt",
+"io": "drinnen",
+"cat": "musik",
+"wx": [
+"regen",
+"schnee"
+],
+"date": "2027-01-24",
+"time": "15–15:45 Uhr",
+"place": "Hansa Haus, Maxvorstadt",
+"travel": "🚇 U2 Königsplatz",
+"price": "26 € (1 Erw. und 1 Kind)",
+"kid": "für 2 bis 6 Jahre, Mittanzen ausdrücklich erwünscht",
+"age": 2,
+"dur": "kurz",
+"like": [
+"hüpfen"
+],
+"link": "https://www.kindaling.de/kinderkonzerte/neujahrs-minikonzert-zum-mittanzen/muenchen-maxvorstadt",
+"note": "Fröhliche Live-Klassik zum Tanzen ins neue Jahr.",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
 "name": "Oh, wie schön ist Panama",
 "where": "stadt",
 "io": "drinnen",
@@ -5225,6 +5783,53 @@
 "link": "https://www.kindaling.de/kindertheater-shows/oh-wie-schoen-ist-panama-4-7-j/muenchen-maxvorstadt",
 "note": "Tiger und Bär am Silvestervormittag, danach bleibt der Tag frei.",
 "run": "woche",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "Pianokids: Kinderkonzert im Schloss Nymphenburg",
+"run": "monat",
+"where": "stadt",
+"io": "drinnen",
+"cat": "musik",
+"wx": [
+"regen",
+"schnee"
+],
+"date": "2027-01-17",
+"time": "11:30–12:15 Uhr",
+"place": "Schloss Nymphenburg, Johannissaal",
+"travel": "🚋 Tram 17 Schloss Nymphenburg",
+"price": "29 €",
+"kid": "Klavierkonzert für 2 bis 6 Jahre, Spielen und Tanzen erlaubt",
+"age": 2,
+"dur": "kurz",
+"link": "https://www.kindaling.de/kinderkonzerte/pianokids-das-kinderkonzert-im-schloss-nymphenburg-schloss-nymphenburg-19-johannissaal/muenchen-neuhausen-nymphenburg",
+"note": "Live-Klavier in kleiner Runde im Schloss.",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "Pumuckl-Kinderball „Pumuckl und der Faschingsprinz“",
+"run": "monat",
+"where": "stadt",
+"io": "drinnen",
+"cat": "fest",
+"wx": [
+"regen",
+"schnee"
+],
+"date": "2027-01-17",
+"time": "14 Uhr (Einlass 13 Uhr)",
+"place": "Hotel Bayerischer Hof, Altstadt",
+"travel": "🚇 U3/U6 Odeonsplatz",
+"kid": "Fasching mit Tanz, Spiel und Mitmachaktionen, verkleidet kommen",
+"dur": "halb",
+"like": [
+"hüpfen"
+],
+"link": "https://www.kindaling.de/feste/pumuckl-und-der-faschingsprinz/muenchen-maxvorstadt",
+"note": "Der Kobold lädt zum Kinderball, der Fasching startet.",
 "first": "2026-12-27",
 "last": "2026-12-27"
 },
@@ -5269,6 +5874,27 @@
 "link": "https://www.kindaling.de/kindertheater-shows/schneewittchen-und-die-7-zwerge-nach-den-bruedern-grimm/muenchen-maxvorstadt",
 "note": "Bekanntes Märchen mit gut gelauntem Spiegel.",
 "run": "woche",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "Sonntagsöffnung im Paläontologischen Museum",
+"run": "monat",
+"where": "stadt",
+"io": "drinnen",
+"cat": "kultur",
+"wx": [
+"regen",
+"schnee"
+],
+"date": "2027-01-03",
+"time": "10–16 Uhr",
+"place": "Paläontologisches Museum, Maxvorstadt",
+"travel": "🚇 U2 Königsplatz",
+"kid": "Saurier-Skelette, am ersten Sonntag mit Führungen und Kinder-Quiz",
+"dur": "kurz",
+"link": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellungen/tintenfische-teufelsfinger-und-tentakel-kopffuesser",
+"note": "Nur am ersten Sonntag im Monat auch am Wochenende offen.",
 "first": "2026-12-27",
 "last": "2026-12-27"
 },
@@ -5359,6 +5985,262 @@
 "link": "https://www.in-muenchen.de/events/zu-hause-ist-es-am-schonsten.html",
 "note": "Bilderbuch von Navid Kermani als warmes Stück über Mut.",
 "run": "woche",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "„Der Karneval der Tiere“ mit Figuren und Orchester",
+"run": "monat",
+"where": "stadt",
+"io": "drinnen",
+"cat": "musik",
+"wx": [
+"regen",
+"schnee"
+],
+"to": "2027-01-31",
+"time": "jeweils 11, 12:30 und 14 Uhr",
+"place": "Gasteig HP8, Saal X, Sendling",
+"travel": "🚇 U3 Brudermühlstraße",
+"price": "19 €",
+"kid": "Live-Orchester mit über 20 beweglichen Tierfiguren, ab 4 Jahren",
+"age": 4,
+"dur": "kurz",
+"cafe": true,
+"link": "https://www.in-muenchen.de/events/der-karneval-der-tiere.html",
+"note": "Elefant, Löwe und Fische tanzen zur Musik von Saint-Saëns.",
+"from": "2027-01-30",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "„Der Wal im Garten“ im HochX",
+"run": "monat",
+"where": "stadt",
+"io": "drinnen",
+"cat": "kinder",
+"wx": [
+"regen",
+"schnee"
+],
+"date": "2027-01-29",
+"time": "17 Uhr",
+"place": "HochX, Au",
+"travel": "🚋 Tram 18 Schweigerstraße",
+"kid": "Theater ab 4 Jahren mit wenig Sprache",
+"age": 4,
+"dur": "kurz",
+"link": "https://www.in-muenchen.de/events/der-wal-im-garten-hochx-2027.html",
+"note": "Ein mürrischer Wal liegt im Garten, eine leise Freundschaftsgeschichte.",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "„Der gestiefelte Kater“ im KUBIZ Unterhaching",
+"run": "monat",
+"where": "umland",
+"io": "drinnen",
+"cat": "kinder",
+"wx": [
+"regen",
+"schnee"
+],
+"date": "2027-01-24",
+"time": "16 Uhr",
+"place": "KUBIZ, Unterhaching",
+"travel": "🚆 S3 Unterhaching, 20 Min",
+"price": "14 €",
+"kid": "Märchenmusical, laut Veranstalter ab 5 Jahren",
+"age": 5,
+"dur": "kurz",
+"link": "https://www.in-muenchen.de/events/der-gestiefelte-kater-kubiz-kultur-und-bildungszentrum-unterhaching.html",
+"note": "Märchen mit Musik, für Mutige schon etwas früher.",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "„Die Abenteuer der kleinen Maus“ im Marionettentheater",
+"run": "monat",
+"where": "stadt",
+"io": "drinnen",
+"cat": "kinder",
+"wx": [
+"regen",
+"schnee"
+],
+"to": "2027-01-31",
+"time": "So 24., Sa 30., So 31.1. jeweils 15 Uhr",
+"place": "Münchner Marionettentheater, Blumenstraße",
+"travel": "🚇 U1/U2/U3/U6 Sendlinger Tor",
+"price": "12 €",
+"kid": "Marionetten ab 4 Jahren, kleiner Saal",
+"age": 4,
+"dur": "kurz",
+"link": "https://www.in-muenchen.de/events/die-abenteuer-der-kleinen-maus-marionettentheater.html",
+"note": "Liebevolles Figurentheater mit Maus, Katern und Kanalratte.",
+"from": "2027-01-24",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "„Die Bremer Stadtmusikanten“ im Theater für Kinder",
+"run": "monat",
+"where": "stadt",
+"io": "drinnen",
+"cat": "kinder",
+"wx": [
+"regen",
+"schnee"
+],
+"to": "2027-01-30",
+"time": "Fr 15 Uhr, Sa 10 Uhr",
+"place": "Münchner Theater für Kinder, Dachauer Straße",
+"travel": "🚇 U1 Stiglmaierplatz",
+"price": "13 bis 18 €",
+"kid": "Märchen ab 4 Jahren mit Tieren und Musik",
+"age": 4,
+"dur": "kurz",
+"link": "https://www.kindaling.de/kindertheater-shows/die-bremer-stadtmusikanten-nach-den-gebruedern-grimm/muenchen-maxvorstadt",
+"note": "Esel, Hund, Katze und Hahn auf der Bühne.",
+"from": "2027-01-29",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "„Die Kuh, die wollt ins Kino gehen“ (Sternschnuppe-Musical)",
+"run": "monat",
+"where": "stadt",
+"io": "drinnen",
+"cat": "musik",
+"wx": [
+"regen",
+"schnee"
+],
+"date": "2027-01-31",
+"time": "13:30 Uhr",
+"place": "Lustspielhaus, Schwabing",
+"travel": "🚇 U3/U6 Münchner Freiheit",
+"kid": "Familienmusical mit Liedern von Sternschnuppe",
+"dur": "kurz",
+"link": "https://www.in-muenchen.de/events/die-kuh-die-wollt-ins-kino-gehen-lustspielhaus.html",
+"note": "Die bekannten Kinderlieder-Macher erzählen von einer mutigen Kuh.",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "„Gute Wut“: Tanztheater in der Schauburg",
+"run": "monat",
+"where": "stadt",
+"io": "drinnen",
+"cat": "kinder",
+"wx": [
+"regen",
+"schnee"
+],
+"to": "2027-01-31",
+"time": "Fr 17:30, So 15 und 16:30 Uhr",
+"place": "Schauburg Labor, Schwabing",
+"travel": "🚇 U2/U8 Hohenzollernplatz",
+"kid": "ca. 40 Minuten, empfohlen 4 bis 7 Jahre",
+"age": 4,
+"dur": "kurz",
+"link": "https://www.in-muenchen.de/events/gute-wut.html",
+"note": "Ausgezeichnetes kurzes Tanzstück über das große Gefühl Wut.",
+"from": "2027-01-29",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "„Oh, wie schön ist Panama!“ im Theater für Kinder",
+"run": "monat",
+"where": "stadt",
+"io": "drinnen",
+"cat": "kinder",
+"wx": [
+"regen",
+"schnee"
+],
+"to": "2027-01-24",
+"time": "Fr 8.1. 10 Uhr, So 24.1. 15 Uhr",
+"place": "Münchner Theater für Kinder, Dachauer Straße",
+"travel": "🚇 U1 Stiglmaierplatz",
+"price": "13 bis 18 €",
+"kid": "Janosch-Geschichte, laut Theater 4 bis 7 Jahre",
+"age": 4,
+"dur": "kurz",
+"link": "https://www.kindaling.de/kindertheater-shows/oh-wie-schoen-ist-panama-4-7-j/muenchen-maxvorstadt",
+"note": "Tiger und Bär auf großer Reise, bekannt aus dem Bilderbuch.",
+"from": "2027-01-08",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "„Post für den Tiger“ in Taufkirchen",
+"run": "monat",
+"where": "umland",
+"io": "drinnen",
+"cat": "kinder",
+"wx": [
+"regen",
+"schnee"
+],
+"date": "2027-01-24",
+"time": "15 Uhr",
+"place": "Kulturzentrum Ritter-Hilprand-Hof, Taufkirchen",
+"travel": "🚆 S3 Taufkirchen, 25 Min",
+"price": "16,90 €",
+"kid": "Janosch-Theater ab 4 Jahren",
+"age": 4,
+"dur": "kurz",
+"link": "https://www.in-muenchen.de/events/post-fur-den-tiger.html",
+"note": "Tiger und Bär erfinden die Post, nah an der S-Bahn.",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "„Schneewittchen und die 7 Zwerge“ im Theater für Kinder",
+"run": "monat",
+"where": "stadt",
+"io": "drinnen",
+"cat": "kinder",
+"wx": [
+"regen",
+"schnee"
+],
+"to": "2027-01-30",
+"time": "Sa 9.1. 10 Uhr, Sa 30.1. 15 Uhr",
+"place": "Münchner Theater für Kinder, Dachauer Straße",
+"travel": "🚇 U1 Stiglmaierplatz",
+"price": "13 bis 18 €",
+"kid": "Märchen ab 4 Jahren",
+"age": 4,
+"dur": "kurz",
+"link": "https://www.kindaling.de/kindertheater-shows/schneewittchen-und-die-7-zwerge-nach-den-bruedern-grimm/muenchen-maxvorstadt",
+"note": "Klassisches Märchen mit viel Witz für Kita-Kinder.",
+"from": "2027-01-09",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "„Schneewittchen“ im Marionettentheater Bille",
+"run": "monat",
+"where": "umland",
+"io": "drinnen",
+"cat": "kinder",
+"wx": [
+"regen",
+"schnee"
+],
+"to": "2027-01-31",
+"time": "Sa und So 15 Uhr",
+"place": "Marionettentheater Bille, Unterschleißheim",
+"travel": "🚆 S1 Unterschleißheim, 25 Min",
+"kid": "ab 3 Jahren, rund 60 Minuten",
+"age": 3,
+"dur": "kurz",
+"link": "https://www.in-muenchen.de/events/schneewittchen-und-die-7-zwerge-marionettentheater-bille-2027.html",
+"note": "Traditionsreiches Marionettentheater, ausdrücklich schon ab 3.",
+"from": "2027-01-30",
 "first": "2026-12-27",
 "last": "2026-12-27"
 }
