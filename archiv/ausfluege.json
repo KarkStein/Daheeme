@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-20",
-"n": 212,
+"updated": "2026-12-27",
+"n": 238,
 "items": [
 {
 "name": "1-Euro-Sonntag im Museum Mensch und Natur",
@@ -324,7 +324,7 @@
 "note": "Eislaufen mitten in der Stadt, gut mit dem Spielplatz im Alten Botanischen Garten.",
 "run": "woche",
 "first": "2026-11-15",
-"last": "2026-12-20"
+"last": "2026-12-27"
 },
 {
 "name": "Pettersson feiert Weihnachten",
@@ -1089,7 +1089,7 @@
 "link": "https://aktuell.ganz-muenchen.de/christkindlmaerkte-und-weihnachtsmaerkte-im-muenchner-umland-2026/15986/",
 "note": "Stockbrot selbst grillen am See, samstags Kinderprogramm ohne Anmeldung.",
 "first": "2026-11-19",
-"last": "2026-12-20"
+"last": "2026-12-27"
 },
 {
 "name": "Bilderbuchkino: Die kleine Qualle",
@@ -1646,7 +1646,7 @@
 "link": "https://www.kindaling.de/kindertheater-shows/cavalluna-kids-winterwuenscheland-muenchen-schwabing-freimann/muenchen-schwabing-freimann",
 "note": "Pferde-Wintermärchen in der Halle, ideal für die Ferien.",
 "first": "2026-11-27",
-"last": "2026-12-20"
+"last": "2026-12-27"
 },
 {
 "name": "Chiemsee-Kasperl in Waldperlach",
@@ -1844,7 +1844,7 @@
 "link": "https://www.kindaling.de/kindertheater-shows/frau-holle-nach-den-gebruedern-grimm/muenchen-maxvorstadt",
 "note": "Das Wintermärchen schlechthin, wenn draußen Schnee fehlt.",
 "first": "2026-11-27",
-"last": "2026-12-20"
+"last": "2026-12-27"
 },
 {
 "name": "Grafrather Christkindlmarkt",
@@ -2025,7 +2025,7 @@
 "link": "https://www.mvv-muenchen.de/freizeitideen/ausflugsziele-in-den-landkreisen-des-muenchner-verkehrsverbunds/mvv-christkindlmarkttour/",
 "note": "Spaziergang von Krippe zu Krippe, bis Dreikönig.",
 "first": "2026-11-27",
-"last": "2026-12-20"
+"last": "2026-12-27"
 },
 {
 "name": "Kunst und Spiele: Bei den Rittern mit Graf Schack",
@@ -2165,7 +2165,7 @@
 "link": "https://www.kindaling.de/kindertheater-shows/kindertheater-pettersson-und-findus-feiern-weihnachten/muenchen-maxvorstadt",
 "note": "Weihnachtsstück mit Pettersson und Findus.",
 "first": "2026-11-27",
-"last": "2026-12-20"
+"last": "2026-12-27"
 },
 {
 "name": "Pianokids im Schloss Nymphenburg",
@@ -3636,7 +3636,7 @@
 "note": "Leuchtende Figuren im Dunkeln, schon ab halb fünf.",
 "run": "woche",
 "first": "2026-12-06",
-"last": "2026-12-20"
+"last": "2026-12-27"
 },
 {
 "name": "Mitmachlesung: Der viel zu kleine Nussknacker am Mollsee",
@@ -4211,25 +4211,26 @@
 "last": "2026-12-20"
 },
 {
-"run": "woche",
 "name": "Montellis Weihnachtscircus",
 "where": "umland",
 "io": "drinnen",
 "cat": "tiere",
 "wx": [
-"regen"
+"regen",
+"schnee"
 ],
-"from": "2026-12-18",
 "to": "2027-01-10",
-"time": "täglich 16 Uhr, 24.12. 14 Uhr",
-"place": "Sauerlach",
-"travel": "🚆 S3, etwa 30 Min",
-"price": "Mo–Mi Familientag",
-"kid": "beheiztes Zelt, Pferde und Clowns",
+"time": "täglich 16 Uhr, Neujahr spielfrei",
+"place": "Wolfratshauser Straße, Sauerlach",
+"travel": "🚆 S3 Sauerlach, 30 Min",
+"price": "Mo bis Mi Familientag",
+"kid": "beheiztes Zelt, Clowns und Pferde",
 "link": "https://www.in-muenchen.de/events/montellis-weihnachtscircus.html",
-"note": "Kleiner Weihnachtszirkus mit Pferden und Clowns im warmen Zelt.",
+"note": "Kleiner Zirkus vor der Stadt, montags bis mittwochs günstiger.",
+"run": "woche",
+"from": "2026-12-18",
 "first": "2026-12-13",
-"last": "2026-12-20"
+"last": "2026-12-27"
 },
 {
 "run": "woche",
@@ -4254,26 +4255,27 @@
 "last": "2026-12-13"
 },
 {
-"run": "woche",
 "name": "Peppa feiert Weihnachten (Puppenspiel)",
 "where": "stadt",
 "io": "drinnen",
 "cat": "kinder",
 "wx": [
-"regen"
+"regen",
+"schnee"
 ],
-"from": "2026-12-21",
-"to": "2026-12-23",
-"time": "16:30 Uhr, etwa 45 Min",
+"to": "2027-01-03",
+"time": "Wochenende 11 Uhr, unter der Woche 16:30 Uhr",
 "place": "Theaterzelt Bodenseestraße, Pasing",
 "travel": "🚆 S-Bahn Pasing, dann Bus",
-"price": "Tageskasse",
-"kid": "beheiztes Zelt, zum Mitmachen",
+"price": "12 €",
+"kid": "Mitmach-Puppenspiel, 45 bis 50 Minuten, beheiztes Zelt",
 "dur": "kurz",
 "link": "https://www.in-muenchen.de/events/peppa-feiert-weihnachten-theaterzelt-pasing.html",
-"note": "Mitmach-Puppenspiel mit Peppa, kurz und laut, ideal für Kleine.",
+"note": "Kurz, zum Mitrufen und mit bekannten Figuren: ideal ab 2.",
+"run": "woche",
+"from": "2026-12-27",
 "first": "2026-12-13",
-"last": "2026-12-20"
+"last": "2026-12-27"
 },
 {
 "run": "woche",
@@ -4505,21 +4507,21 @@
 "io": "drinnen",
 "cat": "musik",
 "wx": [
-"regen"
+"regen",
+"schnee"
 ],
 "date": "2026-12-30",
 "time": "16 Uhr",
 "place": "Herz-Jesu-Kirche, Neuhausen",
 "travel": "🚇 U1 Rotkreuzplatz",
 "price": "27 €",
-"age": 5,
-"kid": "Erzähler und Orchester, eher für etwas Größere",
+"kid": "Kinderkonzert mit Erzählung",
 "dur": "kurz",
 "link": "https://www.kindaling.de/kinderkonzerte/concierto-muenchen-die-weihnachtsgans-auguste/muenchen-neuhausen-nymphenburg",
-"note": "Musikalisches Weihnachtsmärchen zwischen den Jahren, Altersangabe ab 5.",
+"note": "Musikalisches Bilderbuch in einer großen hellen Kirche.",
 "run": "woche",
 "first": "2026-12-20",
-"last": "2026-12-20"
+"last": "2026-12-27"
 },
 {
 "name": "Die Weihnachtsgeschichte im Galli Theater",
@@ -4564,7 +4566,7 @@
 "note": "Winterlicher Hüttenmarkt zwischen den Jahren, gut mit einem Schneetag verbinden.",
 "run": "woche",
 "first": "2026-12-20",
-"last": "2026-12-20"
+"last": "2026-12-27"
 },
 {
 "name": "Kasperl und das verirrte Christkind",
@@ -4703,7 +4705,7 @@
 "note": "Mitten im Winter tropisch warm, Zeitfenster-Ticket vorher buchen.",
 "run": "woche",
 "first": "2026-12-20",
-"last": "2026-12-20"
+"last": "2026-12-27"
 },
 {
 "name": "Weihnachtszauber im Sudetendeutschen Museum",
@@ -4727,7 +4729,7 @@
 "note": "Glitzernder Christbaumschmuck aus Böhmen, kostenlos und nah am Rosenheimer Platz.",
 "run": "woche",
 "first": "2026-12-20",
-"last": "2026-12-20"
+"last": "2026-12-27"
 },
 {
 "name": "Winterzauber auf dem Viktualienmarkt mit Marktkrippe",
@@ -4753,7 +4755,7 @@
 "note": "Einer der wenigen Märkte, die auch nach Weihnachten bis 5. Januar offen haben.",
 "run": "woche",
 "first": "2026-12-20",
-"last": "2026-12-20"
+"last": "2026-12-27"
 },
 {
 "name": "Zu Hause ist es am schönsten (Schauburg)",
@@ -4777,6 +4779,588 @@
 "run": "woche",
 "first": "2026-12-20",
 "last": "2026-12-20"
+},
+{
+"name": "Aschenputtel im Marionettentheater Bille",
+"where": "umland",
+"io": "drinnen",
+"cat": "kinder",
+"wx": [
+"regen",
+"schnee"
+],
+"to": "2027-01-03",
+"time": "Sa und So 15 Uhr",
+"place": "Unterschleißheim",
+"travel": "🚆 S1 Unterschleißheim, 25 Min",
+"price": "siehe München Ticket",
+"kid": "ab 3 Jahren, etwa 60 Minuten",
+"age": 3,
+"dur": "kurz",
+"link": "https://www.in-muenchen.de/events/aschenputtel-marionettentheater-bille-2027.html",
+"note": "Märchen mit Marionetten am Ferienwochenende.",
+"run": "woche",
+"from": "2027-01-02",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "Aschenputtel: Redmanns Märchenbühne",
+"where": "umland",
+"io": "drinnen",
+"cat": "kinder",
+"wx": [
+"regen"
+],
+"date": "2027-01-06",
+"time": "15 Uhr, auch 28.12.",
+"place": "Kleines Theater Haar",
+"travel": "🚆 S4 Haar, 15 Min",
+"price": "16,50 €",
+"kid": "Märchentheater mit Schauspielern",
+"link": "https://www.in-muenchen.de/events/redmanns-munchner-marchenbuhne-aschenputtel.html",
+"note": "Märchen gleich hinter der Stadtgrenze, schnell mit der S-Bahn.",
+"run": "woche",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "Baldoni's Weihnachtscircus",
+"where": "stadt",
+"io": "drinnen",
+"cat": "tiere",
+"wx": [
+"regen",
+"schnee"
+],
+"to": "2027-01-10",
+"time": "täglich 16 Uhr",
+"place": "Festplatz am Cosimabad, Bogenhausen",
+"travel": "🚋 Tram 16/18 Cosimabad",
+"price": "siehe Zirkuskasse",
+"kid": "beheiztes Zelt, Pferde, Kamele, Lamas und Esel",
+"link": "https://www.in-muenchen.de/events/baldonis-weihnachtscircus-bogenhausen.html",
+"note": "Kleiner Familienzirkus mit Tieren zwischen Weihnachten und Dreikönig.",
+"run": "woche",
+"from": "2026-12-23",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "BilderBuchZeit in der Stadtbibliothek Milbertshofen",
+"where": "stadt",
+"io": "drinnen",
+"cat": "kinder",
+"wx": [
+"regen",
+"schnee"
+],
+"date": "2027-01-05",
+"time": "15:30 Uhr",
+"place": "Stadtbibliothek Milbertshofen",
+"travel": "🚇 U2 Milbertshofen",
+"price": "frei",
+"free": true,
+"kid": "3 bis 6 Jahre, Vorlesen, danach Malen und Basteln",
+"age": 3,
+"dur": "kurz",
+"pram": true,
+"link": "https://www.muenchner-stadtbibliothek.de/veranstaltungen/details/bilderbuchzeit-46498",
+"note": "Kostenloses Vorlesen ohne Anmeldung an einem Ferientag.",
+"run": "woche",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "Chiemsee-Kasperl im Wirtshaus Leiberheim",
+"where": "stadt",
+"io": "drinnen",
+"cat": "kinder",
+"wx": [
+"regen"
+],
+"date": "2027-01-06",
+"time": "11–12 Uhr",
+"place": "Wirtshaus Leiberheim, Waldperlach",
+"travel": "🚇 U5 Neuperlach Süd, dann Bus",
+"price": "10 € Kinder, 12 € Erw. (Vvk)",
+"kid": "ab 3 Jahren, Kinder dürfen mitmischen",
+"age": 3,
+"dur": "kurz",
+"cafe": true,
+"link": "https://www.kindaling.de/kindertheater-shows/der-chiemsee-kasperl-kommt-wieder-nach-muenchen-waldperlach/muenchen-ramersdorf-perlach",
+"note": "Bayerischer Kasperl mit Seifenblasen, danach Mittagessen im Wirtshaus.",
+"run": "woche",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "Circus Krone: Winterprogramm",
+"where": "stadt",
+"io": "drinnen",
+"cat": "kinder",
+"wx": [
+"regen",
+"schnee"
+],
+"to": "2027-04-04",
+"time": "Vorstellungen laut München Ticket, etwa 2,5 Std.",
+"place": "Kronebau, Marsfeld",
+"travel": "🚆 S-Bahn Hackerbrücke",
+"price": "Kinder unter 3 frei (ohne Sitzplatz), Kinder 3–11 ermäßigt",
+"kid": "ab 3 Jahren empfohlen, lang mit Pause",
+"age": 3,
+"link": "https://www.muenchen.de/veranstaltungen/musical/zirkus/circus-krone-winterprogramm-2026-27",
+"note": "Der große Zirkus der Stadt, für ein besonderes Ferien-Highlight.",
+"run": "woche",
+"from": "2026-12-25",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "Die Sterntaler im Theater für Kinder",
+"where": "stadt",
+"io": "drinnen",
+"cat": "kinder",
+"wx": [
+"regen",
+"schnee"
+],
+"date": "2027-01-06",
+"time": "10 Uhr, auch 30.12. 10 Uhr und 3.1. 15 Uhr",
+"place": "Münchner Theater für Kinder, Maxvorstadt",
+"travel": "🚇 U1/U7 Stiglmaierplatz",
+"price": "13–18 €",
+"kid": "kurzes Märchen, etwa 1:45 mit Pause",
+"link": "https://www.kindaling.de/kindertheater-shows/die-sterntaler-nach-den-gebruedern-grimm/muenchen-maxvorstadt",
+"note": "Ruhiges Märchen für den Dreikönigstag.",
+"run": "woche",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "Dreikönigsspiel im Nymphenburger Schlosspark",
+"where": "stadt",
+"io": "draussen",
+"cat": "fest",
+"wx": [
+"schnee",
+"sonne"
+],
+"date": "2027-01-06",
+"time": "15 und 16:30 Uhr",
+"place": "Schlosspark Nymphenburg",
+"travel": "🚋 Tram 17 Schloss Nymphenburg",
+"price": "frei",
+"free": true,
+"kid": "Laterne mitbringen, ohne Anmeldung",
+"dur": "kurz",
+"pram": true,
+"link": "https://www.muenchen.de/veranstaltungen/heilige-drei-koenige-traditionen-muenchen",
+"note": "Die Könige folgen dem Stern, mit Laternen im Park.",
+"run": "woche",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "Eine kleine Weihnachtsgeschichte",
+"where": "stadt",
+"io": "drinnen",
+"cat": "kinder",
+"wx": [
+"regen",
+"schnee"
+],
+"date": "2027-01-02",
+"time": "10 Uhr, auch 28.12. 10 Uhr und 6.1. 15 Uhr",
+"place": "Münchner Theater für Kinder, Maxvorstadt",
+"travel": "🚇 U1/U7 Stiglmaierplatz",
+"price": "16–18 €",
+"kid": "Kindertheater nach Dickens",
+"link": "https://www.kindaling.de/kindertheater-shows/eine-kleine-weihnachtsgeschichte-nach-charles-dickens/muenchen-maxvorstadt",
+"note": "Noch ein letztes Weihnachtsstück am Ferienwochenende.",
+"run": "woche",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "Entdeckungsreise ins alte Ägypten",
+"where": "stadt",
+"io": "drinnen",
+"cat": "kultur",
+"wx": [
+"regen"
+],
+"date": "2026-12-27",
+"time": "11 und 12:30 Uhr",
+"place": "Ägyptisches Museum, Kunstareal",
+"travel": "🚇 U2 Königsplatz",
+"price": "4 € Erw., Kinder frei",
+"kid": "empfohlen ab etwa 5, Anmeldung nötig",
+"age": 5,
+"dur": "kurz",
+"link": "https://www.in-muenchen.de/events/entdeckungsreise-ins-alte-agypten.html",
+"note": "Familienführung zu Mumien und Tieren, für Neugierige schon früher.",
+"run": "woche",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "Familien-Escape-Game in der Altstadt",
+"where": "stadt",
+"io": "draussen",
+"cat": "kultur",
+"wx": [
+"sonne"
+],
+"to": "2026-12-31",
+"time": "10:30–13 Uhr (27.12. auch 14:30)",
+"place": "Treffpunkt Viktualienmarkt",
+"travel": "🚇 Marienplatz",
+"price": "ab 19 €",
+"kid": "eher für Größere, 2,5 Std. zu Fuß",
+"dur": "halb",
+"link": "https://www.kindaling.de/fuehrungen-touren/outdoor-escape-game-fuer-familien-in-der-muenchner-altstadt/muenchen-altstadt-lehel",
+"note": "Rätseltour durch die Altstadt, mit Kraxe oder Kinderwagen machbar.",
+"run": "woche",
+"from": "2026-12-27",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "Frau Holle im Galli Theater (Mitspieltheater)",
+"where": "stadt",
+"io": "drinnen",
+"cat": "kinder",
+"wx": [
+"regen",
+"schnee"
+],
+"date": "2027-01-03",
+"time": "16 Uhr",
+"place": "Galli Theater, Maxvorstadt",
+"travel": "🚇 U2 Königsplatz",
+"price": "10 €",
+"kid": "Kinder dürfen mitspielen und reinrufen",
+"dur": "kurz",
+"link": "https://www.in-muenchen.de/events/frau-holle-galli-theater-2027.html",
+"note": "Mitspieltheater: eine Person spielt alle Rollen, die Kinder helfen.",
+"run": "woche",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "Frau Holle im Theater für Kinder",
+"where": "stadt",
+"io": "drinnen",
+"cat": "kinder",
+"wx": [
+"schnee",
+"regen"
+],
+"date": "2027-01-03",
+"time": "10 Uhr, auch 29.12. 15 Uhr",
+"place": "Münchner Theater für Kinder, Maxvorstadt",
+"travel": "🚇 U1/U7 Stiglmaierplatz",
+"price": "13–18 €",
+"kid": "Märchen, gut für Einsteiger",
+"link": "https://www.kindaling.de/kindertheater-shows/frau-holle-nach-den-gebruedern-grimm/muenchen-maxvorstadt",
+"note": "Wenn Frau Holle die Betten schüttelt: passt zum Winter.",
+"run": "woche",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "Heavysaurus: Rockkonzert für Kinder",
+"where": "stadt",
+"io": "drinnen",
+"cat": "musik",
+"wx": [
+"regen"
+],
+"date": "2026-12-28",
+"time": "15 und 17 Uhr",
+"place": "Backstage Werk, Neuhausen",
+"travel": "🚆 S-Bahn Hirschgarten",
+"price": "ab 33,95 €",
+"kid": "laut: Gehörschutz für Kleine mitnehmen",
+"link": "https://www.in-muenchen.de/events/heavysaurus-pommesgabel-reload-tour.html",
+"note": "Dinos rocken, Mitspringen ausdrücklich erwünscht.",
+"like": [
+"hüpfen"
+],
+"run": "woche",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "ISS WAS?! im Kindermuseum",
+"where": "stadt",
+"io": "drinnen",
+"cat": "kultur",
+"wx": [
+"regen",
+"schnee"
+],
+"to": "2027-01-10",
+"time": "10–17 Uhr; zu am 28. und 31.12., 1. und 4.1.",
+"place": "Kindermuseum, Hauptbahnhof",
+"travel": "🚆 Hauptbahnhof",
+"price": "5,50 € ab 4 Jahren, Familie 16 €",
+"kid": "Kuh melken, einkaufen, Riesenzunge: zum Anfassen",
+"age": 4,
+"pram": true,
+"link": "https://www.muenchen.de/sehenswuerdigkeiten/museen/aktuell/oeffnungszeiten-der-muenchner-museen-silvester-neujahr",
+"note": "Mitmachausstellung über Essen, an Dreikönig geöffnet.",
+"run": "woche",
+"from": "2026-12-27",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "Jetzt geht’s rund: Mitmach-Ausstellung",
+"where": "stadt",
+"io": "drinnen",
+"cat": "kultur",
+"wx": [
+"regen"
+],
+"to": "2027-01-10",
+"time": "10–18 Uhr",
+"place": "Museum Mensch und Natur, Schloss Nymphenburg",
+"travel": "🚋 Tram 17 Schloss Nymphenburg",
+"price": "siehe Museum",
+"kid": "Stationen zum Ausprobieren, Mülltrennen spielen",
+"dur": "kurz",
+"link": "https://www.muenchen.de/veranstaltungen/ausstellung-museen/familie-kinder/jetzt-gehts-rund-kreislaeufe-statt-abfaelle",
+"note": "Sonderausstellung nur noch bis 10.1., gut mit den Schmetterlingen nebenan.",
+"run": "woche",
+"from": "2026-11-01",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "Magie der Pferde: Victorias Weihnachtswunder",
+"where": "umland",
+"io": "drinnen",
+"cat": "tiere",
+"wx": [
+"regen",
+"schnee"
+],
+"to": "2027-01-04",
+"time": "meist 16 Uhr, Silvester 13 Uhr",
+"place": "Veranstaltungsforum Fürstenfeld, Fürstenfeldbruck",
+"travel": "🚆 S4 Fürstenfeldbruck, 30 Min",
+"price": "ab 40 €",
+"kid": "beheizter Zeltpalast, auch Ponys",
+"link": "https://www.in-muenchen.de/events/magie-der-pferde-victorias-weihnachtswunder-fuerstenfeld-2026.html",
+"note": "Pferdeshow mit Weihnachtsgeschichte, Pferde aus der Nähe.",
+"run": "woche",
+"from": "2026-12-27",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "Märchen in der Jurte auf der Alten Utting",
+"where": "stadt",
+"io": "drinnen",
+"cat": "kinder",
+"wx": [
+"regen",
+"schnee"
+],
+"date": "2026-12-27",
+"time": "15 und 16 Uhr, je 30 Min.",
+"place": "Alte Utting, Sendling",
+"travel": "🚇 U3/U6 Poccistraße",
+"price": "frei, Spende erbeten",
+"free": true,
+"kid": "ab 4 Jahren, am Feuer in der Jurte",
+"age": 4,
+"dur": "kurz",
+"cafe": true,
+"link": "https://www.in-muenchen.de/events/marchen-in-der-jurte.html",
+"note": "Kurz, warm und kostenlos: Märchen bei knisterndem Feuer.",
+"run": "woche",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "Neues vom Räuber Hotzenplotz",
+"where": "stadt",
+"io": "drinnen",
+"cat": "kinder",
+"wx": [
+"regen"
+],
+"date": "2026-12-28",
+"time": "15 Uhr",
+"place": "Münchner Theater für Kinder, Maxvorstadt",
+"travel": "🚇 U1/U7 Stiglmaierplatz",
+"price": "13–18 €",
+"kid": "eher für größere Kindergartenkinder",
+"age": 4,
+"link": "https://www.kindaling.de/kindertheater-shows/neues-von-raeuber-hotzenplotz-nach-ottfried-preussler/muenchen-maxvorstadt",
+"note": "Kasperl und Seppel gegen den Räuber, ein Klassiker.",
+"run": "woche",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "Oh, wie schön ist Panama",
+"where": "stadt",
+"io": "drinnen",
+"cat": "kinder",
+"wx": [
+"regen"
+],
+"date": "2026-12-31",
+"time": "10 Uhr",
+"place": "Münchner Theater für Kinder, Maxvorstadt",
+"travel": "🚇 U1/U7 Stiglmaierplatz",
+"price": "13–18 €",
+"kid": "für 4 bis 7 Jahre, Janosch kennen viele schon",
+"age": 4,
+"link": "https://www.kindaling.de/kindertheater-shows/oh-wie-schoen-ist-panama-4-7-j/muenchen-maxvorstadt",
+"note": "Tiger und Bär am Silvestervormittag, danach bleibt der Tag frei.",
+"run": "woche",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "Rumpelstilzchen im Marionettentheater Bille",
+"where": "umland",
+"io": "drinnen",
+"cat": "kinder",
+"wx": [
+"regen",
+"schnee"
+],
+"date": "2026-12-27",
+"time": "15 Uhr",
+"place": "Unterschleißheim",
+"travel": "🚆 S1 Unterschleißheim, 25 Min",
+"price": "siehe München Ticket",
+"kid": "ab 3 Jahren, etwa 60 Minuten",
+"age": 3,
+"dur": "kurz",
+"link": "https://www.in-muenchen.de/events/rumpelstilzchen-marionettentheater-bille-2026.html",
+"note": "Kleines Marionettentheater mit langer Tradition, gut kurz.",
+"run": "woche",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "Schneewittchen und die 7 Zwerge",
+"where": "stadt",
+"io": "drinnen",
+"cat": "kinder",
+"wx": [
+"regen"
+],
+"date": "2026-12-30",
+"time": "15 Uhr",
+"place": "Münchner Theater für Kinder, Maxvorstadt",
+"travel": "🚇 U1/U7 Stiglmaierplatz",
+"price": "13–18 €",
+"kid": "ab 4 Jahren",
+"age": 4,
+"link": "https://www.kindaling.de/kindertheater-shows/schneewittchen-und-die-7-zwerge-nach-den-bruedern-grimm/muenchen-maxvorstadt",
+"note": "Bekanntes Märchen mit gut gelauntem Spiegel.",
+"run": "woche",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "Teddys großes Weihnachtsabenteuer",
+"where": "stadt",
+"io": "drinnen",
+"cat": "kinder",
+"wx": [
+"regen",
+"schnee"
+],
+"date": "2027-01-02",
+"time": "15 Uhr, auch 27., 30., 31.12. (14 Uhr), 3. und 6.1.",
+"place": "Münchner Marionettentheater, Isarvorstadt",
+"travel": "🚇 U3/U6 Sendlinger Tor",
+"price": "ab 12 €",
+"kid": "Marionetten, ruhig und warm",
+"dur": "kurz",
+"link": "https://www.in-muenchen.de/events/teddys-grosses-weihnachtsabenteuer.html",
+"note": "Marionettentheater mit Teddy, schön für kleine Theatergänger.",
+"run": "woche",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "Waldweihnacht mit Esel im Englischen Garten",
+"where": "stadt",
+"io": "draussen",
+"cat": "natur",
+"wx": [
+"schnee",
+"sonne"
+],
+"date": "2027-01-06",
+"time": "15:30–17 Uhr",
+"place": "Gunezrainer Brücke, Englischer Garten",
+"travel": "🚇 U3/U6 Münchner Freiheit",
+"price": "frei",
+"free": true,
+"kid": "Esel, Engel und Posaunen; Anmeldung laut Kalender",
+"dur": "kurz",
+"pram": true,
+"link": "https://www.muenchen.de/veranstaltungen/heilige-drei-koenige-traditionen-muenchen",
+"note": "Weg zur Krippe mit echtem Esel, für Kleine ein Erlebnis.",
+"run": "woche",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "Wintermärchenmarkt Erding",
+"where": "umland",
+"io": "draussen",
+"cat": "fest",
+"wx": [
+"schnee",
+"sonne"
+],
+"to": "2027-01-10",
+"time": "6.1. 10–22 Uhr, dann täglich ab 10 oder 11 Uhr",
+"place": "Schrannenplatz, Erding",
+"travel": "🚆 S2 Erding, 45 Min",
+"price": "frei, Shows kostenlos",
+"free": true,
+"kid": "Zauberer, Ritter, Fabelwesen, Märchenparade",
+"pram": true,
+"link": "https://www.kindaling.de/feste/wintermaerchenmarkt-erding/erding",
+"note": "Märchenwelt nach Weihnachten, Eintritt und Vorführungen frei.",
+"run": "woche",
+"from": "2027-01-06",
+"first": "2026-12-27",
+"last": "2026-12-27"
+},
+{
+"name": "Zu Hause ist es am schönsten (Schauburg)",
+"where": "stadt",
+"io": "drinnen",
+"cat": "kinder",
+"wx": [
+"regen"
+],
+"date": "2027-01-03",
+"time": "11:30 Uhr, auch 30.12. 15 Uhr",
+"place": "Schauburg, Schwabing",
+"travel": "🚇 U3/U6 Giselastraße",
+"price": "ab 5 €",
+"kid": "Bilderbuch-Theater für die Kleinen",
+"link": "https://www.in-muenchen.de/events/zu-hause-ist-es-am-schonsten.html",
+"note": "Bilderbuch von Navid Kermani als warmes Stück über Mut.",
+"run": "woche",
+"first": "2026-12-27",
+"last": "2026-12-27"
 }
 ]
 }
