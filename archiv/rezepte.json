@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-27",
-"n": 496,
+"updated": "2026-12-28",
+"n": 516,
 "items": [
 {
 "name": "Buddha Bowl mit Erdnusssoße",
@@ -19337,6 +19337,793 @@
 ],
 "first": "2026-12-27",
 "last": "2026-12-27"
+},
+{
+"name": "Burrito mit Hackfleisch, Bohnen und Mais",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/burrito-mexikanisch/#wprm-recipe-container-37914",
+"ing": [
+"500 g gemischtes Hackfleisch",
+"4 Eisbergsalatblätter",
+"2 Tomaten",
+"2 Knoblauchzehen",
+"1 große Zwiebel",
+"1 rote Paprika",
+"1 kleine Dose Mais (140 g)",
+"1 kleine Dose Kidneybohnen (125 g)",
+"2 EL Olivenöl",
+"1 EL Paprikapulver edelsüß",
+"1/4 TL Cayennepfeffer",
+"1/2 TL Kreuzkümmel",
+"8 Weizen-Tortillas (20 cm)",
+"8 TL Crème fraîche"
+],
+"min": 25,
+"wx": "egal",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|30 Min",
+"Grundlage|Brot/Teig",
+"Region|mexikanisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Hackfleisch",
+"Zutaten|Tortilla",
+"Zutaten|Kidneybohne",
+"Zutaten|Mais",
+"Zutaten|Paprika"
+],
+"note": "Wraps zum Selberfüllen, die Kindern Spaß machen; Cayenne fürs Kleinkind weglassen, Hack gut durchbraten.",
+"from": [
+"woche"
+],
+"first": "2026-12-28",
+"last": "2026-12-28"
+},
+{
+"name": "Butter Chicken in Tomaten-Sahnesoße",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/butter-chicken/#wprm-recipe-container-246552",
+"ing": [
+"600 g Hähnchenbrustfilet",
+"100 g Joghurt (3,5 %)",
+"2 EL Zitronensaft",
+"4 TL Garam Masala",
+"2 TL Paprikapulver edelsüß",
+"1/2 TL Cayennepfeffer",
+"400 g geschälte Tomaten (Dose)",
+"200 g Sahne",
+"90 g Zwiebeln",
+"80 g Butterschmalz",
+"20 g Ingwer",
+"4 Knoblauchzehen",
+"1 Prise Zucker"
+],
+"min": 25,
+"wx": "kalt",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|30 Min",
+"Region|asiatisch",
+"Art|Pfanne",
+"Familie|kleinkindtauglich",
+"Zutaten|Hähnchen",
+"Zutaten|Tomate",
+"Zutaten|Sahne",
+"Zutaten|Joghurt"
+],
+"note": "Mildes indisches Hähnchen in 25 Minuten, dazu Reis oder Naan; für das Kleinkind den Cayennepfeffer weglassen.",
+"from": [
+"woche"
+],
+"first": "2026-12-28",
+"last": "2026-12-28"
+},
+{
+"name": "Cremiger Ofen-Blumenkohl in Käse-Sahnesoße",
+"source": "lecker.de",
+"link": "https://www.lecker.de/so-einfach-dieser-cremige-ofen-blumenkohl-schmeckt-der-ganzen-familie-84053.html",
+"ing": [
+"1 Blumenkohl (ca. 1 kg)",
+"1 EL Butter",
+"1 EL Mehl",
+"400 ml Milch",
+"1 TL Dijon-Senf",
+"100 g Schlagsahne",
+"100 g Cheddar",
+"80 g Parmesan oder vegetarischer Hartkäse",
+"4 EL Pankobrösel",
+"2 EL Olivenöl"
+],
+"min": 50,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Gemüse pur",
+"Art|Auflauf/Ofen",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Blumenkohl",
+"Zutaten|Cheddar",
+"Zutaten|Parmesan",
+"Zutaten|Milch"
+],
+"note": "Überbackener Blumenkohl im Ganzen, dazu Kartoffeln oder Brot; mild und weich, gut fürs Kleinkind.",
+"from": [
+"woche"
+],
+"first": "2026-12-28",
+"last": "2026-12-28"
+},
+{
+"name": "Fenchel-Nudelauflauf mit weißen Bohnen in cremiger Soße",
+"source": "eat-this.org",
+"link": "https://www.eat-this.org/fenchel-nudelauflauf-mit-weissen-bohnen/#wprm-recipe-container-60877",
+"ing": [
+"500 g Fenchel",
+"2 EL vegane Butter",
+"1 Zweig Thymian",
+"250 g Fusilli oder Emmer-Spiralen",
+"1 Schalotte",
+"1 Knoblauchzehe",
+"2 TL Fenchelsamen",
+"1 Dose weiße Bohnen (240 g Abtropfgewicht, mit Flüssigkeit)",
+"400 ml Sojamilch (ungesüßt)",
+"1/2 Zitrone (Saft und Abrieb)",
+"2 EL veganer Parmesan"
+],
+"min": 40,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Ernährung|vegan",
+"Grundlage|Nudeln",
+"Art|Auflauf/Ofen",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Fenchel",
+"Zutaten|Nudel",
+"Zutaten|Weiße Bohne",
+"Zutaten|Zitrone"
+],
+"note": "Veganer Ofen-Auflauf mit butterzartem Fenchel; die Bohnen machen die Soße cremig, ganz ohne Sahne.",
+"from": [
+"woche"
+],
+"first": "2026-12-28",
+"last": "2026-12-28"
+},
+{
+"name": "Fischfrikadellen aus Seelachs mit Zitrone",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/fischfrikadellen/#wprm-recipe-container-252553",
+"ing": [
+"500 g Seelachsfilet",
+"90 g Zwiebeln",
+"80 g Paniermehl",
+"15 g glatte Petersilie",
+"2 Eier",
+"1 Knoblauchzehe",
+"1 Stängel Dill",
+"2 EL Sahne",
+"1 EL Senf",
+"1 Prise Muskatnuss",
+"1/2 Zitrone (1 EL Saft, 1 TL Abrieb)",
+"30 g Butterschmalz"
+],
+"min": 15,
+"wx": "egal",
+"veg": false,
+"tags": [
+"Ernährung|Fisch",
+"Zeit|bis 20 Min",
+"Art|Pfanne",
+"Region|deutsch/bayerisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Seelachs",
+"Zutaten|Zwiebel",
+"Zutaten|Petersilie",
+"Zutaten|Zitrone"
+],
+"note": "Leichtes Fischgericht in 15 Minuten, dazu Kartoffelsalat oder Gemüse; Frikadellen ganz durchbraten.",
+"from": [
+"woche"
+],
+"first": "2026-12-28",
+"last": "2026-12-28"
+},
+{
+"name": "Gebratener Fisch mit Zucchini und Kapern-Zitronen-Öl",
+"source": "eatsmarter.de",
+"link": "https://eatsmarter.de/rezepte/gebratener-fisch-mit-zucchini",
+"ing": [
+"1 Bio-Zitrone",
+"1 Knoblauchzehe",
+"30 g getrocknete Cranberrys",
+"30 g Kapern",
+"3 Sardellenfilets",
+"6 EL Olivenöl",
+"1 Prise Chiliflocken",
+"800 g kleine Zucchini",
+"10 g Minze",
+"600 g Fischfilet mit Haut (z. B. Seelachs oder Rotbarsch)",
+"45 g Pistazienkerne"
+],
+"min": 25,
+"wx": "warm",
+"veg": false,
+"tags": [
+"Ernährung|Fisch",
+"Zeit|30 Min",
+"Grundlage|Gemüse pur",
+"Art|Pfanne",
+"Region|italienisch",
+"Zutaten|Fischfilet",
+"Zutaten|Zucchini",
+"Zutaten|Kaper",
+"Zutaten|Zitrone",
+"Zutaten|Pistazie"
+],
+"note": "Leichtes Fischgericht in 25 Minuten; Fisch ganz durchbraten, Pistazien fürs Kleinkind fein hacken.",
+"from": [
+"woche"
+],
+"first": "2026-12-28",
+"last": "2026-12-28"
+},
+{
+"name": "Hähnchen süß-sauer mit Ananas und Paprika",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/haehnchen-suess-sauer-rezept/#wprm-recipe-container-10207",
+"ing": [
+"500 g Hähnchenbrustfilet",
+"1 kleine Dose Ananasstücke (140 g Abtropfgewicht, Saft auffangen)",
+"2 Frühlingszwiebeln",
+"1 rote Paprika",
+"4 EL Pflanzenöl",
+"1 EL frischer Koriander",
+"3 EL Sojasoße",
+"1 Ei",
+"6 EL Speisestärke",
+"1 Limette (Saft)",
+"3 EL brauner Zucker",
+"1 EL Tomatenmark",
+"1 EL Tomatenketchup",
+"125 ml Ananassaft"
+],
+"min": 35,
+"wx": "egal",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Region|asiatisch",
+"Art|Pfanne",
+"Familie|kleinkindtauglich",
+"Zutaten|Hähnchen",
+"Zutaten|Ananas",
+"Zutaten|Paprika",
+"Zutaten|Frühlingszwiebel"
+],
+"note": "Fruchtig-mildes Hähnchen mit Reis, das Kindern meist schmeckt; Hähnchen ganz durchbraten.",
+"from": [
+"woche"
+],
+"first": "2026-12-28",
+"last": "2026-12-28"
+},
+{
+"name": "Knusprige Rosenkohl-Bowl mit Ei und Fladenbrot-Croûtons",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/knusprige-rosenkohl-eier-bowl-94865#zutaten",
+"ing": [
+"800 g Rosenkohl",
+"2 rote Zwiebeln",
+"2 Zweige Rosmarin",
+"4 EL Rapsöl",
+"180 ml Gemüsebrühe",
+"2 TL Honig",
+"4 Eier",
+"4 EL Erdnüsse",
+"80 g getrocknete Tomaten",
+"4 EL Kapern",
+"2 EL Mandelmus",
+"1 Prise Cayennepfeffer",
+"1 Fladenbrot vom Vortag"
+],
+"min": 25,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Gemüse pur",
+"Art|Pfanne",
+"Saison|Winter",
+"Zutaten|Rosenkohl",
+"Zutaten|Ei",
+"Zutaten|Fladenbrot",
+"Zutaten|Erdnuss"
+],
+"note": "Leichte Winter-Bowl in 25 Minuten mit hart gekochten Eiern; Erdnüsse fürs Kleinkind weglassen oder fein mahlen.",
+"from": [
+"woche"
+],
+"first": "2026-12-28",
+"last": "2026-12-28"
+},
+{
+"name": "Kohlrabi-Nudeln mit Garnelen und Zitronen-Mandel-Öl",
+"source": "eatsmarter.de",
+"link": "https://eatsmarter.de/rezepte/kohlrabi-nudeln",
+"ing": [
+"3 Kohlrabi (à 300 g)",
+"1 Knoblauchzehe",
+"1 Handvoll Petersilie",
+"1 Bio-Zitrone",
+"40 g Mandelblättchen",
+"3 EL Olivenöl",
+"400 g Garnelen (geschält)"
+],
+"min": 25,
+"wx": "warm",
+"veg": false,
+"tags": [
+"Ernährung|Fisch",
+"Zeit|30 Min",
+"Grundlage|Gemüse pur",
+"Art|Pfanne",
+"Saison|Winter",
+"Zutaten|Kohlrabi",
+"Zutaten|Garnele",
+"Zutaten|Mandel",
+"Zutaten|Zitrone"
+],
+"note": "Leichte Gemüse-Nudeln aus Kohlrabi; Garnelen ganz durchgaren und fürs Kleinkind klein schneiden.",
+"from": [
+"woche"
+],
+"first": "2026-12-28",
+"last": "2026-12-28"
+},
+{
+"name": "Kritharaki-Auflauf mit Hackfleisch und Feta in Tomatensoße",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/kritharaki-auflauf/#wprm-recipe-container-241189",
+"ing": [
+"550 g geschälte Tomaten (Dose)",
+"350 g gemischtes Hackfleisch",
+"170 g Kritharaki",
+"170 g gelbe Paprika",
+"170 g Zucchini",
+"130 g Feta",
+"100 g rote Zwiebeln",
+"1 Knoblauchzehe",
+"170 ml Gemüsebrühe",
+"1 EL Tomatenmark",
+"1 EL Olivenöl",
+"2 TL Oregano",
+"2/3 TL Paprikapulver edelsüß",
+"1/4 TL Kreuzkümmel",
+"1 Prise Cayennepfeffer"
+],
+"min": 50,
+"wx": "kalt",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Grundlage|Nudeln",
+"Art|Auflauf/Ofen",
+"Region|orientalisch",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Kritharaki",
+"Zutaten|Hackfleisch",
+"Zutaten|Feta",
+"Zutaten|Tomate",
+"Zutaten|Paprika"
+],
+"note": "Griechisch angehauchter Ofen-Auflauf, der warm hält; Hackfleisch gut durchgaren, Reste schmecken am nächsten Tag.",
+"from": [
+"woche"
+],
+"first": "2026-12-28",
+"last": "2026-12-28"
+},
+{
+"name": "Linseneintopf mit Wintergemüse und Räuchertofu",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/linseneintopf-mit-wintergemuese-85494#zutaten",
+"ing": [
+"100 g Knollensellerie",
+"200 g Petersilienwurzeln",
+"300 g Möhren",
+"1 Zwiebel",
+"500 g Hokkaido- oder Butternutkürbis",
+"6 EL Pflanzenöl",
+"50 g getrocknete Steinpilze",
+"5 getrocknete Tomaten (in Öl)",
+"1 TL Kümmelsamen",
+"1 TL Bohnenkraut",
+"2 Lorbeerblätter",
+"1 Stange Lauch",
+"1 Dose Linsen (850 ml)",
+"250 g Räuchertofu",
+"1 Bund Petersilie"
+],
+"min": 50,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Ernährung|vegan",
+"Grundlage|Hülsenfrüchte",
+"Art|Eintopf",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Linse",
+"Zutaten|Kürbis",
+"Zutaten|Möhre",
+"Zutaten|Räuchertofu",
+"Zutaten|Steinpilz"
+],
+"note": "Wärmender veganer Eintopf mit Wurzelgemüse und Kürbis; lässt sich gut für zwei Tage vorkochen.",
+"from": [
+"woche"
+],
+"first": "2026-12-28",
+"last": "2026-12-28"
+},
+{
+"name": "Nudelpfanne in cremiger Champignon-Sahnesoße mit Erbsen",
+"source": "lecker.de",
+"link": "https://www.lecker.de/nudelpfanne-mit-cremiger-champignonsosse-71965.html",
+"ing": [
+"175 g TK-Erbsen",
+"500 g braune Champignons",
+"1 Knoblauchzehe",
+"3 Lauchzwiebeln",
+"400 g Conchiglie (Muschelnudeln)",
+"2 EL Öl",
+"1 EL Mehl",
+"250 ml Gemüsebrühe",
+"100 g Schlagsahne",
+"100 g Doppelrahm-Frischkäse",
+"1 EL Zitronensaft",
+"Petersilie zum Garnieren"
+],
+"min": 35,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Nudeln",
+"Art|Pfanne",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Champignon",
+"Zutaten|Nudel",
+"Zutaten|Erbse",
+"Zutaten|Frischkäse"
+],
+"note": "Cremige Muschelnudeln, die die Soße gut halten; Pilze klein schneiden, dann isst das Kleinkind gut mit.",
+"from": [
+"woche"
+],
+"first": "2026-12-28",
+"last": "2026-12-28"
+},
+{
+"name": "Perlgraupen-Risotto mit Kürbis und Blauschimmelkäse",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/perlgraupenrisotto-mit-kuerbis-76458#zutaten",
+"ing": [
+"800 g Kürbis (z. B. Muskatkürbis)",
+"1 Bund Frühlingszwiebeln",
+"1 Zwiebel",
+"4 EL Butter",
+"200 g Perlgraupen",
+"1 l heiße Gemüsebrühe",
+"einige Zweige Thymian",
+"150 g Bavaria blu"
+],
+"min": 45,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Gemüse pur",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Perlgraupe",
+"Zutaten|Kürbis",
+"Zutaten|Blauschimmelkäse",
+"Zutaten|Frühlingszwiebel"
+],
+"note": "Wärmendes Graupen-Risotto mit Kürbis; statt Weißwein nur Brühe nehmen, der Käse ist pasteurisiert.",
+"from": [
+"woche"
+],
+"first": "2026-12-28",
+"last": "2026-12-28"
+},
+{
+"name": "Quark-Plinsen mit Paprikagemüse",
+"source": "lecker.de",
+"link": "https://www.lecker.de/quark-plinsen-mit-paprikagemuese-133578.html",
+"ing": [
+"4 Eier",
+"250 g Magerquark",
+"50 ml Milch",
+"125 g Weichweizengrieß",
+"3 Paprikaschoten (rot, gelb, grün)",
+"1 Zwiebel",
+"3 EL Öl",
+"1/2 EL Paprikapulver edelsüß",
+"100 ml Gemüsebrühe",
+"7 Stiele Oregano"
+],
+"min": 30,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Art|Pfanne",
+"Region|deutsch/bayerisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Quark",
+"Zutaten|Ei",
+"Zutaten|Grieß",
+"Zutaten|Paprika"
+],
+"note": "Leichte, fluffige Quark-Pfannkuchen mit Gemüse; Plinsen ganz durchbacken, Kinder essen sie gern mit der Hand.",
+"from": [
+"woche"
+],
+"first": "2026-12-28",
+"last": "2026-12-28"
+},
+{
+"name": "Quinoa-Bratlinge mit Kräuterquark",
+"source": "lecker.de",
+"link": "https://www.lecker.de/quinoa-puffer-62655.html",
+"ing": [
+"200 g Quinoa",
+"1 Bund glatte Petersilie",
+"4 Schalotten",
+"1 Knoblauchzehe",
+"2 Eier",
+"2 EL Speisestärke",
+"3 EL Sonnenblumenöl",
+"2 EL Olivenöl",
+"2 EL heller Balsamico-Essig",
+"1 TL flüssiger Honig",
+"200 g Magerquark",
+"1 Zitrone (Saft)"
+],
+"min": 55,
+"wx": "warm",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Art|Pfanne",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Quinoa",
+"Zutaten|Quark",
+"Zutaten|Ei",
+"Zutaten|Petersilie"
+],
+"note": "Leichte Bratlinge mit Quark-Dip, gut zum Mitnehmen am nächsten Tag; ganz durchbraten.",
+"from": [
+"woche"
+],
+"first": "2026-12-28",
+"last": "2026-12-28"
+},
+{
+"name": "Rahmwirsing mit Räuchertofu (vegan)",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/veganer-rahmwirsing-mit-raeuchertofu-68413#zutaten",
+"ing": [
+"800 g Wirsing",
+"2 kleine Zwiebeln",
+"300 g Räuchertofu",
+"5 EL Olivenöl",
+"200 ml Gemüsebrühe",
+"200 ml Pflanzensahne",
+"2 TL Agavendicksaft",
+"1 Prise Muskatnuss",
+"1 Bio-Zitrone"
+],
+"min": 30,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Ernährung|vegan",
+"Grundlage|Gemüse pur",
+"Art|Pfanne",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Wirsing",
+"Zutaten|Räuchertofu",
+"Zutaten|Zwiebel"
+],
+"note": "Wintergemüse in cremiger Soße, dazu Salzkartoffeln; statt Weißwein Brühe nehmen.",
+"from": [
+"woche"
+],
+"first": "2026-12-28",
+"last": "2026-12-28"
+},
+{
+"name": "Ruckzuck-Reis mit Möhre und Räuchertofu",
+"source": "lecker.de",
+"link": "https://www.lecker.de/ruckzuck-reis-mit-moehre-und-tofu-132031.html",
+"ing": [
+"250 g Basmatireis",
+"1 Zwiebel",
+"3 Möhren",
+"2 EL Rapsöl",
+"350 g Räuchertofu",
+"3 EL Ajvar",
+"1 TL geräuchertes Paprikapulver",
+"1 TL getrockneter Thymian",
+"200 g Joghurt oder vegane Joghurtalternative",
+"Petersilie zum Garnieren"
+],
+"min": 20,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|bis 20 Min",
+"Ernährung|vegan",
+"Grundlage|Reis",
+"Art|Pfanne",
+"Familie|kleinkindtauglich",
+"Zutaten|Reis",
+"Zutaten|Möhre",
+"Zutaten|Räuchertofu",
+"Zutaten|Ajvar"
+],
+"note": "Leichte Reispfanne in 20 Minuten für volle Tage; Ajvar mild wählen.",
+"from": [
+"woche"
+],
+"first": "2026-12-28",
+"last": "2026-12-28"
+},
+{
+"name": "Schnelle Tomatensuppe mit Kokosmilch",
+"source": "lecker.de",
+"link": "https://www.lecker.de/schnelle-tomatensuppe-mit-kokosmilch-132000.html",
+"ing": [
+"1 Zwiebel",
+"1 Knoblauchzehe",
+"3 EL Olivenöl",
+"1 1/2 EL Zucker",
+"2 EL Tomatenmark",
+"1 1/2 TL Currypulver",
+"1 1/2 TL Paprikapulver edelsüß",
+"1 Dose stückige Tomaten (425 ml)",
+"500 ml passierte Tomaten",
+"300 ml Gemüsebrühe",
+"400 ml Kokosmilch",
+"1 Prise Chiliflocken",
+"Koriander zum Garnieren"
+],
+"min": 25,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Ernährung|vegan",
+"Grundlage|Gemüse pur",
+"Art|Suppe",
+"Familie|kleinkindtauglich",
+"Zutaten|Tomate",
+"Zutaten|Kokosmilch",
+"Zutaten|Zwiebel"
+],
+"note": "Wärmende Suppe aus dem Vorrat in 25 Minuten, dazu Brot; Chili fürs Kleinkind weglassen.",
+"from": [
+"woche"
+],
+"first": "2026-12-28",
+"last": "2026-12-28"
+},
+{
+"name": "Spinat-Ricotta-Gnocchi in Parmesanbutter",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/spinat-ricotta-gnocchi-851#zutaten",
+"ing": [
+"250 g Ricotta",
+"500 g Blattspinat",
+"100 g Parmesan",
+"2 Eier",
+"2 Eigelb",
+"100 g Mehl",
+"1 Prise Muskatnuss",
+"1 EL Butter"
+],
+"min": 45,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Brot/Teig",
+"Region|italienisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Spinat",
+"Zutaten|Ricotta",
+"Zutaten|Parmesan",
+"Zutaten|Ei"
+],
+"note": "Weiche Gnocchi aus Spinat und Ricotta, die Kinder gut essen können; die Eier garen im Kochwasser ganz durch.",
+"from": [
+"woche"
+],
+"first": "2026-12-28",
+"last": "2026-12-28"
+},
+{
+"name": "Süßkartoffel-Curry mit Lauch in Kokossoße",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/vegetarisches-suesskartoffel-curry-6074#zutaten",
+"ing": [
+"600 g Süßkartoffeln",
+"1 Stange Lauch",
+"1 EL Öl",
+"1 EL grüne Currypaste",
+"400 ml Kokosmilch",
+"250 g Cocktailtomaten",
+"1 EL Limettensaft",
+"Koriander zum Bestreuen"
+],
+"min": 25,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Ernährung|vegan",
+"Grundlage|Gemüse pur",
+"Art|Pfanne",
+"Region|asiatisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Süßkartoffel",
+"Zutaten|Lauch",
+"Zutaten|Kokosmilch",
+"Zutaten|Tomate"
+],
+"note": "Schnelles cremiges Curry mit Reis; für das Kleinkind Currypaste sparsam nehmen, die Süßkartoffel macht es mild.",
+"from": [
+"woche"
+],
+"first": "2026-12-28",
+"last": "2026-12-28"
 }
 ]
 }
