@@ -1,6 +1,6 @@
 {
 "updated": "2026-12-28",
-"n": 516,
+"n": 525,
 "items": [
 {
 "name": "Buddha Bowl mit Erdnusssoße",
@@ -19421,6 +19421,49 @@
 "last": "2026-12-28"
 },
 {
+"name": "Chicken Tikka Masala",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/chicken-tikka-masala/#wprm-recipe-container-251043",
+"ing": [
+"600 g Hähnchenbrustfilet",
+"3 EL Naturjoghurt",
+"400 g geschälte Tomaten (Dose)",
+"200 g Sahne",
+"100 g Zwiebeln",
+"5 Knoblauchzehen",
+"25 g Ingwer",
+"2 EL Zitronensaft",
+"30 g Butterschmalz",
+"2 TL Garam Masala",
+"2 TL Paprikapulver edelsüß",
+"1 TL Kreuzkümmel",
+"1/4 TL Cayennepfeffer",
+"1/4 TL Zucker",
+"1 rote Peperoni (nach Belieben)"
+],
+"min": 35,
+"wx": "kalt",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Art|Pfanne",
+"Region|asiatisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Hähnchen",
+"Zutaten|Tomate",
+"Zutaten|Sahne",
+"Zutaten|Joghurt"
+],
+"note": "Wärmendes Curry mit zartem Huhn in Tomaten-Sahne-Soße, dazu Reis oder Naan. Fürs Kind Peperoni und Cayennepfeffer weglassen und das Huhn ganz durchgaren.",
+"from": [
+"emmi"
+],
+"first": "2026-12-28",
+"last": "2026-12-28"
+},
+{
 "name": "Cremiger Ofen-Blumenkohl in Käse-Sahnesoße",
 "source": "lecker.de",
 "link": "https://www.lecker.de/so-einfach-dieser-cremige-ofen-blumenkohl-schmeckt-der-ganzen-familie-84053.html",
@@ -19572,6 +19615,117 @@
 "note": "Leichtes Fischgericht in 25 Minuten; Fisch ganz durchbraten, Pistazien fürs Kleinkind fein hacken.",
 "from": [
 "woche"
+],
+"first": "2026-12-28",
+"last": "2026-12-28"
+},
+{
+"name": "Gemüsenudeln mit Pilzen und Tofu",
+"cat": "schnell",
+"source": "eatsmarter.de",
+"link": "https://eatsmarter.de/rezepte/gemuesenudeln-mit-pilzen-und-tofu-0",
+"ing": [
+"800 g bunte Möhren",
+"200 g Champignons",
+"300 g Tofu",
+"2 Schalotten",
+"2 Knoblauchzehen",
+"200 ml Sojacreme",
+"100 ml Gemüsebrühe",
+"50 g Hartkäse (mit mikrobiellem Lab)",
+"5 g Petersilie",
+"4 EL Olivenöl",
+"1 Prise Cayennepfeffer"
+],
+"min": 30,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Gemüse pur",
+"Art|Pfanne",
+"Familie|kleinkindtauglich",
+"Zutaten|Möhre",
+"Zutaten|Champignon",
+"Zutaten|Tofu",
+"Zutaten|Schalotte"
+],
+"note": "Möhren-Spiralnudeln mit cremiger Pilzsoße in einer halben Stunde, leicht und bunt. Fürs Kind den Cayennepfeffer weglassen und die Möhrennudeln etwas länger garen, damit sie weich sind.",
+"from": [
+"tag"
+],
+"first": "2026-12-28",
+"last": "2026-12-28"
+},
+{
+"name": "Grießbrei mit Zimt und Obst",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/griessbrei-selber-machen/#wprm-recipe-container-42498",
+"ing": [
+"1 l Milch (3,5 %)",
+"100 g Weichweizengrieß",
+"2 EL Zucker",
+"1 Päckchen Bourbon-Vanillezucker",
+"1 TL Butter",
+"Zimtzucker zum Bestreuen",
+"Obst nach Wahl (z. B. Apfelmus, Birne, Mandarine)"
+],
+"min": 12,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|bis 20 Min",
+"Art|Süßes",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Grieß",
+"Zutaten|Milch",
+"Zutaten|Zimt"
+],
+"note": "Warmes, süßes Abendessen in 12 Minuten für müde Wintertage. Fürs Kind mit wenig Zucker und viel Obst, gut zum selbst Löffeln.",
+"from": [
+"emmi"
+],
+"first": "2026-12-28",
+"last": "2026-12-28"
+},
+{
+"name": "Grünkohl-Kasseler-Eintopf mit Süßkartoffel und Apfel",
+"cat": "saisonal",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/gruenkohl-kasseler-eintopf-21899#zutaten",
+"ing": [
+"800 g Grünkohl (etwa 400 g geputzt)",
+"400 g Kasseler (roh geräuchert, ohne Knochen)",
+"400 g Süßkartoffeln",
+"2 kleine Zwiebeln",
+"1 Stück Ingwer (walnussgroß)",
+"1 säuerlicher Apfel (z. B. Boskop)",
+"1,25 l Gemüsebrühe",
+"1/2 Bio-Zitrone (2 EL Saft und Schale)",
+"4 EL Öl"
+],
+"min": 80,
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Grundlage|Kartoffeln",
+"Art|Eintopf",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|Vorkochen/Reste",
+"Familie|kleinkindtauglich",
+"Zutaten|Grünkohl",
+"Zutaten|Kasseler",
+"Zutaten|Süßkartoffel",
+"Zutaten|Apfel"
+],
+"note": "Grünkohl hat nach dem Frost jetzt seine beste Zeit; Süßkartoffel und Apfel machen den Eintopf mild und leicht süß. Das roh geräucherte Kasseler im Eintopf ganz durchgaren und fürs Kind klein schneiden.",
+"from": [
+"tag"
 ],
 "first": "2026-12-28",
 "last": "2026-12-28"
@@ -19784,6 +19938,45 @@
 "last": "2026-12-28"
 },
 {
+"name": "Nudeln mit Erbsen und Spinat",
+"cat": "kinder",
+"source": "eatsmarter.de",
+"link": "https://eatsmarter.de/rezepte/nudeln-mit-erbsen",
+"ing": [
+"400 g Vollkorn-Spaghetti",
+"200 g Erbsen (TK)",
+"300 g Spinat",
+"100 g Schlagsahne",
+"200 ml Gemüsebrühe",
+"50 g Pinienkerne",
+"2 getrocknete rote Chilischoten",
+"2 Stiele Basilikum",
+"1 TL Hefeflocken",
+"2 EL Erdnussöl",
+"1 EL Butter"
+],
+"min": 30,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Nudeln",
+"Art|Pfanne",
+"Region|italienisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Spaghetti",
+"Zutaten|Erbse",
+"Zutaten|Spinat",
+"Zutaten|Sahne"
+],
+"note": "Grüne, milde Sahnenudeln mit süßen Erbsen, die Kinder gern mit der Gabel aufspießen. Fürs Kind die Chilis weglassen, die Pinienkerne nicht drüberstreuen (Verschlucken) und die Spaghetti kürzer brechen.",
+"from": [
+"tag"
+],
+"first": "2026-12-28",
+"last": "2026-12-28"
+},
+{
 "name": "Nudelpfanne in cremiger Champignon-Sahnesoße mit Erbsen",
 "source": "lecker.de",
 "link": "https://www.lecker.de/nudelpfanne-mit-cremiger-champignonsosse-71965.html",
@@ -19855,6 +20048,45 @@
 "note": "Wärmendes Graupen-Risotto mit Kürbis; statt Weißwein nur Brühe nehmen, der Käse ist pasteurisiert.",
 "from": [
 "woche"
+],
+"first": "2026-12-28",
+"last": "2026-12-28"
+},
+{
+"name": "Pizza Margherita",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/pizza-margherita/#wprm-recipe-container-255389",
+"ing": [
+"500 g Mehl Type 550",
+"20 g frische Hefe",
+"300 ml kaltes Wasser",
+"1 EL Olivenöl",
+"1 TL Salz",
+"Hartweizengrieß für die Arbeitsfläche",
+"400 g passierte Tomaten",
+"1 TL italienische Kräuter",
+"1/4 TL Zucker",
+"200 g Mozzarella",
+"Basilikumblätter"
+],
+"min": 90,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Brot/Teig",
+"Art|Auflauf/Ofen",
+"Region|italienisch",
+"Familie|kleinkindtauglich",
+"Familie|Gäste",
+"Zutaten|Mozzarella",
+"Zutaten|Tomate",
+"Zutaten|Hefe"
+],
+"note": "Vier runde Pizzen mit selbst gemachtem Teig, gut zum Mitbelegen für Kinder. Der Teig ruht insgesamt 45 Minuten, daher eher etwas fürs Wochenende.",
+"from": [
+"emmi"
 ],
 "first": "2026-12-28",
 "last": "2026-12-28"
@@ -20121,6 +20353,128 @@
 "note": "Schnelles cremiges Curry mit Reis; für das Kleinkind Currypaste sparsam nehmen, die Süßkartoffel macht es mild.",
 "from": [
 "woche"
+],
+"first": "2026-12-28",
+"last": "2026-12-28"
+},
+{
+"name": "Vietnamesische Nudelsuppe mit Pilzen und Spinat",
+"cat": "exotisch",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/vietnamesische-nudelsuppe-67943#zutaten",
+"ing": [
+"150 g Asia-Reisnudeln",
+"1,2 l Gemüsefond",
+"200 g braune Champignons",
+"150 g Mungbohnensprossen",
+"150 g Spinat",
+"1 Zwiebel",
+"30 g Ingwer",
+"3 Knoblauchzehen",
+"3 Frühlingszwiebeln",
+"2 rote Chilischoten",
+"1 Handvoll Minzeblätter",
+"1/2 TL Zimtpulver",
+"2 Sternanis",
+"6 Gewürznelken",
+"3 EL helle Sojasauce",
+"3 TL brauner Zucker",
+"1 Bio-Limette"
+],
+"min": 30,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Nudeln",
+"Art|Suppe",
+"Region|asiatisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Reisnudel",
+"Zutaten|Champignon",
+"Zutaten|Spinat",
+"Zutaten|Mungbohnensprosse",
+"Zutaten|Ingwer"
+],
+"note": "Eine Pho-artige Brühe mit Zimt, Sternanis und Nelken, vegetarisch und in 30 Minuten fertig. Fürs Kind die Chilis erst am Tisch für die Großen dazugeben, Sternanis und Nelken herausfischen und die Sprossen kurz mitkochen.",
+"from": [
+"tag"
+],
+"first": "2026-12-28",
+"last": "2026-12-28"
+},
+{
+"name": "Zander mit Linsengemüse und Topinambur",
+"cat": "gesund",
+"source": "eatsmarter.de",
+"link": "https://eatsmarter.de/rezepte/zander-mit-linsengemuese-0",
+"ing": [
+"500 g Zanderfilet (mit Haut)",
+"180 g Linsen",
+"1 Möhre",
+"1 Stange Staudensellerie",
+"1 Knoblauchzehe",
+"600 ml Gemüsebrühe",
+"200 g Topinambur",
+"3 EL Sojaöl",
+"1 EL dunkle Sojasauce",
+"1 EL Essig",
+"2 EL Limettensaft"
+],
+"min": 75,
+"veg": false,
+"tags": [
+"Ernährung|Fisch",
+"Zeit|länger",
+"Grundlage|Hülsenfrüchte",
+"Art|Pfanne",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Zander",
+"Zutaten|Linse",
+"Zutaten|Topinambur",
+"Zutaten|Möhre",
+"Zutaten|Sellerie"
+],
+"note": "Magerer Fisch mit Linsen und Wintergemüse, viel Eiweiß und Ballaststoffe. Fürs Kind den Zander gut durchbraten, auf Gräten prüfen und klein zupfen.",
+"from": [
+"tag"
+],
+"first": "2026-12-28",
+"last": "2026-12-28"
+},
+{
+"name": "Zucchinisuppe mit Mascarpone",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/zucchinisuppe/#wprm-recipe-container-12904",
+"ing": [
+"650 g Zucchini",
+"500 ml Gemüsebrühe",
+"70 g Mascarpone",
+"70 g Parmesan (gerieben)",
+"1 Zwiebel (70 g)",
+"1 Knoblauchzehe",
+"1 EL Rapsöl",
+"1 Msp. Muskatnuss",
+"1 Msp. Cayennepfeffer"
+],
+"min": 25,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Gemüse pur",
+"Art|Suppe",
+"Region|italienisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Zucchini",
+"Zutaten|Mascarpone",
+"Zutaten|Parmesan"
+],
+"note": "Leichte, cremige Suppe in 25 Minuten (Zucchini gibt es jetzt nur aus dem Gewächshaus). Den Parmesan mitköcheln lassen und fürs Kind den Cayennepfeffer weglassen; Mengen von 6 auf 4 Portionen umgerechnet.",
+"from": [
+"emmi"
 ],
 "first": "2026-12-28",
 "last": "2026-12-28"
