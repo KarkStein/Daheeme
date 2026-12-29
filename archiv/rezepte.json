@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-28",
-"n": 525,
+"updated": "2026-12-29",
+"n": 530,
 "items": [
 {
 "name": "Buddha Bowl mit Erdnusssoße",
@@ -628,7 +628,7 @@
 "woche"
 ],
 "first": "2026-11-14",
-"last": "2026-11-19"
+"last": "2026-12-29"
 },
 {
 "name": "Wirsingeintopf mit Hackfleisch und Kartoffeln",
@@ -722,7 +722,7 @@
 "emmi"
 ],
 "first": "2026-11-15",
-"last": "2026-11-15"
+"last": "2026-12-29"
 },
 {
 "name": "Cremige Kürbissuppe mit Kokosmilch",
@@ -996,7 +996,7 @@
 "emmi"
 ],
 "first": "2026-11-15",
-"last": "2026-11-19"
+"last": "2026-12-29"
 },
 {
 "name": "Rotes Linsen-Dal mit Tofu-Croûtons",
@@ -3578,7 +3578,7 @@
 "tag"
 ],
 "first": "2026-11-23",
-"last": "2026-11-23"
+"last": "2026-12-29"
 },
 {
 "name": "Kürbis-Kartoffel-Hähnchen aus dem Ofen",
@@ -20478,6 +20478,216 @@
 ],
 "first": "2026-12-28",
 "last": "2026-12-28"
+},
+{
+"name": "Chop Suey: Gemüsepfanne mit Hähnchen",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/chop-suey/#wprm-recipe-container-244533",
+"ing": [
+"500 g Hähnchenbrust",
+"260 g rote Paprika",
+"260 g gelbe Paprika",
+"250 g Brokkoliröschen",
+"200 g Sojasprossen",
+"150 g braune Champignons",
+"1 große Zwiebel",
+"1 Möhre",
+"20 g Ingwer",
+"2 Frühlingszwiebeln",
+"2 Knoblauchzehen",
+"3 EL Speisestärke",
+"5 EL Sojasoße",
+"2 TL geröstetes Sesamöl",
+"250 ml Gemüsebrühe",
+"2 EL neutrales Pflanzenöl",
+"1 EL weißer Balsamico-Essig",
+"1 TL Zucker"
+],
+"min": 25,
+"wx": "warm",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|30 Min",
+"Grundlage|Gemüse pur",
+"Art|Pfanne",
+"Region|asiatisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Hähnchen",
+"Zutaten|Paprika",
+"Zutaten|Brokkoli",
+"Zutaten|Champignon",
+"Zutaten|Sprosse"
+],
+"note": "Leichte, bunte Gemüsepfanne in 25 Minuten, dazu Reis. Hähnchen ganz durchgaren und die Sprossen mitbraten, nicht roh drüberstreuen.",
+"from": [
+"emmi"
+],
+"first": "2026-12-29",
+"last": "2026-12-29"
+},
+{
+"name": "Glasierter Lachs auf Ruck-Zuck-Bratreis",
+"cat": "schnell",
+"source": "lecker.de",
+"link": "https://www.lecker.de/glasierter-lachs-auf-ruck-zuck-bratreis-79565.html",
+"ing": [
+"600 g Lachsfilet",
+"2 Packungen Express-Basmatireis (à 250 g)",
+"4 Eier (Gr. M)",
+"2-3 EL Sojasoße",
+"1 Bund Lauchzwiebeln",
+"4 EL Öl",
+"2 EL süßscharfe Chilisoße",
+"4 EL geröstete gesalzene Erdnüsse"
+],
+"min": 25,
+"veg": false,
+"tags": [
+"Ernährung|Fisch",
+"Zeit|30 Min",
+"Grundlage|Reis",
+"Art|Pfanne",
+"Region|asiatisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Lachs",
+"Zutaten|Reis",
+"Zutaten|Ei",
+"Zutaten|Lauchzwiebel"
+],
+"note": "In 25 Minuten aus zwei Pfannen fertig. Lachs ganz durchbraten, die Eier im Reis gut stocken lassen; fürs Kleinkind ohne Chilisoße und ohne ganze Erdnüsse (Verschluckgefahr).",
+"from": [
+"tag"
+],
+"first": "2026-12-29",
+"last": "2026-12-29"
+},
+{
+"name": "Japanischer Kohl-Pfannkuchen (Okonomiyaki)",
+"cat": "exotisch",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/japanischer-kohl-pfannkuchen-99643#zutaten",
+"ing": [
+"2 EL geschälter Sesam",
+"6 Frühlingszwiebeln",
+"100 g Mungobohnensprossen",
+"1 kleiner Chinakohl (ca. 600 g)",
+"8 Eier (M)",
+"2 EL Mineralwasser (mit Kohlensäure)",
+"200 g Mehl",
+"4 EL Öl",
+"4 EL Mayonnaise (gekauft)",
+"2 EL Milch",
+"1 TL helle Misopaste (Shiro Miso)"
+],
+"min": 40,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Gemüse pur",
+"Art|Pfanne",
+"Region|asiatisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Chinakohl",
+"Zutaten|Ei",
+"Zutaten|Sprosse",
+"Zutaten|Mehl"
+],
+"note": "Okonomiyaki ist japanisches Alltagsessen aus Kohl, Ei und Mehl, Chinakohl hat jetzt Saison. Pfannkuchen ganz durchbraten, Sprossen mitbraten und gekaufte Mayo nehmen; in Streifen geschnitten kann das Kind gut selbst essen.",
+"from": [
+"tag"
+],
+"first": "2026-12-29",
+"last": "2026-12-29"
+},
+{
+"name": "Linsen-Grünkohl-Moussaka",
+"cat": "gesund",
+"source": "eatsmarter.de",
+"link": "https://eatsmarter.de/rezepte/linsen-gruenkohl-moussaka",
+"ing": [
+"300 g Berglinsen",
+"2 Schalotten",
+"3 Knoblauchzehen",
+"1 Möhre",
+"500 g Grünkohl",
+"2,5 EL Olivenöl",
+"400 g stückige Tomaten (Dose)",
+"1 EL Tomatenmark",
+"2 Gewürznelken",
+"150 ml Gemüsebrühe",
+"1 Handvoll Petersilie",
+"2 EL Butter",
+"2 EL Dinkel-Vollkornmehl",
+"500 ml Milch (1,5 % Fett)",
+"30 g Montello-Käse (oder anderer Hartkäse)"
+],
+"min": 75,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Hülsenfrüchte",
+"Art|Auflauf/Ofen",
+"Region|orientalisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Linse",
+"Zutaten|Grünkohl",
+"Zutaten|Tomate",
+"Zutaten|Möhre"
+],
+"note": "Vollkorn, Linsen und Grünkohl machen lange satt, die Béchamel macht es mild. Die Nelken vor dem Schichten herausnehmen, dann passt es gut fürs Kleinkind.",
+"from": [
+"tag"
+],
+"first": "2026-12-29",
+"last": "2026-12-29"
+},
+{
+"name": "Panierter Rosenkohl mit Rote-Bete-Hummus",
+"cat": "saisonal",
+"source": "eatsmarter.de",
+"link": "https://eatsmarter.de/rezepte/panierter-rosenkohl-mit-rote-bete-hummus",
+"ing": [
+"500 g Rosenkohl",
+"6 EL Kichererbsenmehl",
+"2 Eier",
+"2 EL Milch",
+"50 g Parmesan",
+"50 g gemahlene Haselnüsse",
+"1 Prise Muskat",
+"265 g Kichererbsen (Dose, Abtropfgewicht)",
+"2 EL griechischer Joghurt",
+"150 g Rote Bete (vorgegart)",
+"3 EL Zitronensaft",
+"1 Knoblauchzehe",
+"2 Zweige Rosmarin"
+],
+"min": 30,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Gemüse pur",
+"Grundlage|Hülsenfrüchte",
+"Art|Auflauf/Ofen",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Rosenkohl",
+"Zutaten|Rote Bete",
+"Zutaten|Kichererbse",
+"Zutaten|Haselnuss"
+],
+"note": "Rosenkohl und Rote Bete haben jetzt im Winter Saison. Die knusprige Panade macht Rosenkohl auch für Kinder spannend, pinker Hummus zum Dippen; die Panade gut durchbacken (Ei).",
+"from": [
+"tag"
+],
+"first": "2026-12-29",
+"last": "2026-12-29"
 }
 ]
 }
