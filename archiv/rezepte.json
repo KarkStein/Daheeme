@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-29",
-"n": 530,
+"updated": "2026-12-30",
+"n": 540,
 "items": [
 {
 "name": "Buddha Bowl mit Erdnusssoße",
@@ -20688,6 +20688,386 @@
 ],
 "first": "2026-12-29",
 "last": "2026-12-29"
+},
+{
+"name": "Erbsen-Bratlinge mit Räucherlachs",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/erbsen-bratlinge-mit-raeucherlachs/#wprm-recipe-container-17141",
+"ing": [
+"600 g TK-Erbsen",
+"80 g Semmelbrösel",
+"2 Eier",
+"4 TL mittelscharfer Senf",
+"1 Prise Muskat",
+"4 EL Rapsöl",
+"200 g Räucherlachs",
+"200 g Kräuter-Crème-fraîche"
+],
+"min": 30,
+"wx": "egal",
+"veg": false,
+"tags": [
+"Ernährung|Fisch",
+"Zeit|30 Min",
+"Grundlage|Hülsenfrüchte",
+"Art|Pfanne",
+"Familie|kleinkindtauglich",
+"Zutaten|Erbse",
+"Zutaten|Räucherlachs",
+"Zutaten|Ei",
+"Zutaten|Semmelbrösel"
+],
+"note": "Grüne Bratlinge in 30 Minuten, auch mit TK-Erbsen. Räucherlachs ist roh geräuchert: fürs Kind weglassen und die Bratlinge nur mit Dip geben, Bratlinge gut durchbraten.",
+"from": [
+"emmi"
+],
+"first": "2026-12-30",
+"last": "2026-12-30"
+},
+{
+"name": "Gnocchi-Salat mit Tomaten und Rucola",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/gnocchi-salat/#wprm-recipe-container-230284",
+"ing": [
+"600 g Gnocchi aus dem Kühlregal",
+"2 mittelgroße Tomaten",
+"35 g Rucola",
+"35 g Parmesan",
+"35 g Pinienkerne",
+"3 EL Olivenöl",
+"70 g halbgetrocknete Tomaten in Öl",
+"10 Basilikumblätter",
+"1 Knoblauchzehe",
+"1 kleine Peperoni",
+"1 Spritzer Zitrone"
+],
+"min": 25,
+"wx": "warm",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Kartoffeln",
+"Art|Salat",
+"Region|italienisch",
+"Familie|Gäste",
+"Zutaten|Gnocchi",
+"Zutaten|Tomate",
+"Zutaten|Rucola",
+"Zutaten|Pinienkern"
+],
+"note": "Lauwarmer Salat mit gebratenen Gnocchi, schnell und leicht. Fürs Kind die Peperoni weglassen und die Gnocchi halbieren; vegetarisch mit Hartkäse ohne tierisches Lab.",
+"from": [
+"emmi"
+],
+"first": "2026-12-30",
+"last": "2026-12-30"
+},
+{
+"name": "Graupen-Pilz-Risotto",
+"cat": "gesund",
+"source": "eatsmarter.de",
+"link": "https://eatsmarter.de/rezepte/graupen-pilz-risotto",
+"ing": [
+"300 g gemischte Pilze (z. B. Champignons, Austernpilze, Shiitake)",
+"1 Zwiebel",
+"2 EL Olivenöl",
+"200 g Graupen",
+"800 ml Gemüsebrühe",
+"2 Stiele Basilikum",
+"40 g Parmesan",
+"15 g Butter"
+],
+"min": 45,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Gemüse pur",
+"Art|Pfanne",
+"Region|italienisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Graupe",
+"Zutaten|Pilz",
+"Zutaten|Champignon",
+"Zutaten|Parmesan"
+],
+"note": "Risotto mit Graupen statt Reis: viele Ballaststoffe, sättigt lange und ist mild. Fürs Kind die Pilze klein schneiden.",
+"from": [
+"tag"
+],
+"first": "2026-12-30",
+"last": "2026-12-30"
+},
+{
+"name": "Pastinakenpuffer mit Orangen-Joghurt-Dip",
+"cat": "kinder",
+"source": "eatsmarter.de",
+"link": "https://eatsmarter.de/rezepte/pastinakenpuffer-dip",
+"ing": [
+"1 kg Pastinaken",
+"2 Zwiebeln",
+"160 g Magerquark",
+"4 Eier",
+"60 g feine Haferflocken",
+"1 Bio-Orange",
+"300 g Joghurt (1,5 % Fett)",
+"8 EL Rapsöl",
+"1 Prise Muskatnuss"
+],
+"min": 30,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Gemüse pur",
+"Art|Pfanne",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Pastinake",
+"Zutaten|Quark",
+"Zutaten|Haferflocke",
+"Zutaten|Joghurt"
+],
+"note": "Süßliche Gemüsepuffer zum Dippen, die Kinder gut mit der Hand essen. Puffer gut durchbraten, damit das Ei gar ist.",
+"from": [
+"tag"
+],
+"first": "2026-12-30",
+"last": "2026-12-30"
+},
+{
+"name": "Patatas Bravas mit würziger Sauce",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/patatas-bravas/#wprm-recipe-container-235105",
+"ing": [
+"1 kg festkochende Kartoffeln",
+"4 EL Olivenöl",
+"2 EL Paprikapulver edelsüß",
+"1 TL Natron oder Backpulver",
+"1 Msp. Cayennepfeffer",
+"400 g geschälte Tomaten (Dose)",
+"200 g rote Paprika",
+"50 g Schalotten",
+"1 Knoblauchzehe",
+"2 EL Tomatenmark",
+"1/2 TL Oregano",
+"1 Spritzer Zitronensaft"
+],
+"min": 45,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Ernährung|vegan",
+"Zeit|länger",
+"Grundlage|Kartoffeln",
+"Art|Auflauf/Ofen",
+"Familie|kleinkindtauglich",
+"Zutaten|Kartoffel",
+"Zutaten|Paprika",
+"Zutaten|Tomate",
+"Zutaten|Schalotte"
+],
+"note": "Knusprige Ofenkartoffeln mit Tomaten-Paprika-Sauce, dazu passt ein Spiegelei oder Salat. Für das Kind den Cayennepfeffer weglassen, dann ist die Sauce ganz mild.",
+"from": [
+"emmi"
+],
+"first": "2026-12-30",
+"last": "2026-12-30"
+},
+{
+"name": "Rosenkohl mit Kürbis",
+"cat": "saisonal",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/rosenkohl-mit-kuerbis-63438#zutaten",
+"ing": [
+"500 g Rosenkohl",
+"700 g Hokkaido-Kürbis",
+"1 Zwiebel",
+"2 EL Rapsöl",
+"2 TL Currypulver",
+"150 g Joghurt"
+],
+"min": 40,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Gemüse pur",
+"Art|Pfanne",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Rosenkohl",
+"Zutaten|Kürbis",
+"Zutaten|Joghurt"
+],
+"note": "Rosenkohl hat jetzt Hochsaison, der Kürbis macht ihn mild und süßlich. Mit Reis oder Kartoffeln satt; fürs Kind mildes Currypulver nehmen und die Röschen halbieren.",
+"from": [
+"tag"
+],
+"first": "2026-12-30",
+"last": "2026-12-30"
+},
+{
+"name": "Schnelle Bratkartoffelpfanne mit Weißkohl",
+"cat": "schnell",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/schnelle-bratkartoffelpfanne-86380#zutaten",
+"ing": [
+"800 g festkochende Kartoffeln",
+"4 EL Olivenöl",
+"2 Zwiebeln",
+"500 g Weißkohl (oder Spitzkohl)",
+"100 g Speckwürfel",
+"2 TL Kümmelsamen (nach Belieben)",
+"100 g saure Sahne",
+"2 TL scharfer Senf"
+],
+"min": 30,
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|30 Min",
+"Grundlage|Kartoffeln",
+"Art|Pfanne",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Kartoffel",
+"Zutaten|Weißkohl",
+"Zutaten|Speck",
+"Zutaten|Zwiebel"
+],
+"note": "Deftige Pfanne in 30 Minuten mit Kohl der Saison. Fürs Kind den Senf erst bei Tisch in den Sahne-Dip der Großen rühren.",
+"from": [
+"tag"
+],
+"first": "2026-12-30",
+"last": "2026-12-30"
+},
+{
+"name": "Schneller und einfacher Bulgursalat",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/schneller-und-einfacher-bulgursalat/#wprm-recipe-container-12296",
+"ing": [
+"250 g feiner Bulgur",
+"450 ml kochendes Wasser",
+"3 Frühlingszwiebeln",
+"2 Tomaten",
+"2 kleine rote Paprika",
+"1 rote Zwiebel",
+"10 g Petersilie (oder Minze)",
+"6 EL Olivenöl",
+"50 g Tomatenmark",
+"2 TL Honig (oder Agavendicksaft)",
+"2 EL Zitronensaft"
+],
+"min": 20,
+"wx": "warm",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Ernährung|vegan",
+"Zeit|bis 20 Min",
+"Art|Salat",
+"Region|orientalisch",
+"Familie|Vorkochen/Reste",
+"Familie|kleinkindtauglich",
+"Zutaten|Bulgur",
+"Zutaten|Paprika",
+"Zutaten|Tomate",
+"Zutaten|Frühlingszwiebel"
+],
+"note": "Leichter Salat in 20 Minuten, hält sich gut bis zum nächsten Tag. Fürs Kind den Cayennepfeffer weglassen.",
+"from": [
+"emmi"
+],
+"first": "2026-12-30",
+"last": "2026-12-30"
+},
+{
+"name": "Soljanka mit Letscho",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/soljanka/#wprm-recipe-container-267716",
+"ing": [
+"800 ml Rinderfond (oder Gemüsebrühe)",
+"400 g Schweineschnitzel",
+"200 g Kasseler",
+"200 g Jagdwurst am Stück",
+"200 g Zwiebeln",
+"60 g Tomatenmark",
+"30 g Butterschmalz",
+"4 Knoblauchzehen",
+"1 Glas Letscho (ca. 680 g)",
+"1 Glas Gewürzgurken (ca. 670 g)",
+"1 große rote Paprika",
+"1 EL Zucker",
+"1 TL Paprikapulver edelsüß",
+"1 Lorbeerblatt",
+"4 EL Schmand",
+"1/2 Bund glatte Petersilie"
+],
+"min": 45,
+"wx": "kalt",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Art|Suppe",
+"Saison|Winter",
+"Familie|Vorkochen/Reste",
+"Zutaten|Kasseler",
+"Zutaten|Jagdwurst",
+"Zutaten|Gewürzgurke",
+"Zutaten|Paprika",
+"Zutaten|Letscho"
+],
+"note": "Kräftige, säuerliche Suppe, die an kalten Tagen wärmt und aufgewärmt noch besser schmeckt. Fürs Kind die Fleischstücke klein schneiden.",
+"from": [
+"emmi"
+],
+"first": "2026-12-30",
+"last": "2026-12-30"
+},
+{
+"name": "Vietnamesische Eierflockensuppe",
+"cat": "exotisch",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/vietnamesische-eierflockensuppe-75164#zutaten",
+"ing": [
+"4 EL Cashewkerne",
+"2 Bund Frühlingszwiebeln",
+"60 g frischer Galgant (oder Ingwer)",
+"800 g feste Tomaten",
+"4 EL Öl",
+"1,4 l Gemüsebrühe",
+"6 Eier",
+"6 EL helle Sojasauce (oder Fischsauce)",
+"1 Bund Koriandergrün"
+],
+"min": 30,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Gemüse pur",
+"Art|Suppe",
+"Region|asiatisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Ei",
+"Zutaten|Tomate",
+"Zutaten|Frühlingszwiebel",
+"Zutaten|Galgant"
+],
+"note": "Leichte, säuerlich-würzige Suppe aus Vietnam, die Eier stocken als Flocken in der heißen Brühe. Mit Reis dazu wird es ein Abendessen; fürs Kind die Cashews weglassen oder hacken.",
+"from": [
+"tag"
+],
+"first": "2026-12-30",
+"last": "2026-12-30"
 }
 ]
 }
