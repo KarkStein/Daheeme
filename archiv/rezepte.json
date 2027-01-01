@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-31",
-"n": 549,
+"updated": "2027-01-01",
+"n": 559,
 "items": [
 {
 "name": "Buddha Bowl mit Erdnusssoße",
@@ -21415,6 +21415,431 @@
 ],
 "first": "2026-12-31",
 "last": "2026-12-31"
+},
+{
+"name": "Blumenkohlsuppe mit roten Linsen",
+"cat": "gesund",
+"source": "eatsmarter.de",
+"link": "https://eatsmarter.de/rezepte/blumenkohlsuppe-mit-linsen",
+"ing": [
+"1 kleiner Blumenkohl",
+"2 mittelgroße Kartoffeln",
+"1 Zwiebel",
+"1 Knoblauchzehe",
+"5 EL Olivenöl",
+"1 TL gemahlener Kreuzkümmel",
+"1 TL gemahlener Koriander",
+"100 g rote Linsen",
+"800 ml Gemüsebrühe",
+"1 Handvoll Basilikumblätter",
+"1 TL Chiliflocken",
+"100 ml Sojacreme",
+"2 EL gemischte Nüsse"
+],
+"min": 20,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Ernährung|vegan",
+"Zeit|bis 20 Min",
+"Grundlage|Hülsenfrüchte",
+"Art|Suppe",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Blumenkohl",
+"Zutaten|Linse",
+"Zutaten|Kartoffel",
+"Zutaten|Nuss"
+],
+"note": "Sämige, wärmende Suppe mit viel Eiweiß aus Linsen, schnell fertig. Chiliflocken erst am Tisch für die Großen, die Nüsse fürs Kleinkind weglassen oder fein mahlen.",
+"from": [
+"tag"
+],
+"first": "2027-01-01",
+"last": "2027-01-01"
+},
+{
+"name": "Französische Crêpes",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/crepes-rezept/#wprm-recipe-container-247957",
+"ing": [
+"5 Eier (Größe M)",
+"375 ml Vollmilch",
+"200 g Mehl (Type 405)",
+"125 ml Mineralwasser mit Kohlensäure",
+"50 g Butter",
+"2 EL Puderzucker",
+"1 Prise Salz",
+"½ TL Pflanzenöl zum Braten",
+"Zimtzucker, Marmelade oder Apfelmus zum Füllen"
+],
+"min": 35,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Brot/Teig",
+"Art|Pfanne",
+"Art|Süßes",
+"Region|französisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Ei",
+"Zutaten|Mehl",
+"Zutaten|Milch"
+],
+"note": "Dünne Crêpes als süßes Abendessen, das Kinder lieben und gut selbst rollen können. Herzhaft geht auch, z. B. mit Käse und Schinken gefüllt.",
+"from": [
+"emmi"
+],
+"first": "2027-01-01",
+"last": "2027-01-01"
+},
+{
+"name": "Gemüsequiche vegetarisch und bunt",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/gemuesequiche-a-la-ratatouille/#wprm-recipe-container-17512",
+"ing": [
+"1 fertiger Quiche-Teig aus dem Kühlregal (ca. 300 g)",
+"1 rote Paprika (150-200 g)",
+"1 Zucchini (250-300 g)",
+"1 Aubergine (ca. 250 g)",
+"250 g Kirschtomaten",
+"2 Knoblauchzehen",
+"1 Zwiebel",
+"4 EL Olivenöl",
+"2 Zweige Rosmarin",
+"2 Zweige Thymian",
+"3 Eier (Größe L)",
+"150 g Kräuter-Crème-fraîche",
+"100 g Sahne",
+"100 g Emmentaler, gerieben",
+"Muskatnuss"
+],
+"min": 60,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Brot/Teig",
+"Art|Auflauf/Ofen",
+"Region|französisch",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Zucchini",
+"Zutaten|Aubergine",
+"Zutaten|Paprika",
+"Zutaten|Ei",
+"Zutaten|Emmentaler"
+],
+"note": "Bunte Quiche mit Ratatouille-Gemüse, nicht zu schwer und auch kalt gut. Die Eiermasse ganz stocken lassen.",
+"from": [
+"emmi"
+],
+"first": "2027-01-01",
+"last": "2027-01-01"
+},
+{
+"name": "Huhn mit Kürbis und Lauch aus dem Ofen",
+"cat": "kinder",
+"source": "eatsmarter.de",
+"link": "https://eatsmarter.de/rezepte/huhn-mit-kuerbis-und-lauch",
+"ing": [
+"1 Hokkaido-Kürbis",
+"2 kleine Bio-Orangen (300 g)",
+"2 Stangen Lauch",
+"5 g Thymian",
+"1 TL milde Chiliflocken",
+"2 TL grober Senf",
+"5 EL Olivenöl",
+"4 Hähnchenkeulen (800 g bis 1 kg)",
+"2 EL Butter (30 g)",
+"½ TL Paprikapulver"
+],
+"min": 75,
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Grundlage|Gemüse pur",
+"Art|Auflauf/Ofen",
+"Saison|Herbst",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Hähnchen",
+"Zutaten|Kürbis",
+"Zutaten|Lauch",
+"Zutaten|Orange"
+],
+"note": "Ein Blech für alle: süßer Kürbis, weicher Lauch und saftiges Hähnchen, das Kinder gern mit den Fingern essen. Keulen ganz durchgaren, Chiliflocken fürs Kleinkind weglassen und das Fleisch vom Knochen zupfen.",
+"from": [
+"tag"
+],
+"first": "2027-01-01",
+"last": "2027-01-01"
+},
+{
+"name": "Kritharaki-Salat schnell und einfach",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/kritharaki-salat/#wprm-recipe-container-224728",
+"ing": [
+"250 g Kritharaki-Nudeln",
+"180 g rote Paprika",
+"150 g Fetakäse",
+"120 g Kirschtomaten",
+"3 Frühlingszwiebeln",
+"1 Knoblauchzehe",
+"½ Salatgurke (ca. 150 g)",
+"30 g schwarze Oliven, entsteint",
+"10 g Petersilie",
+"1 TL Gemüsebrühe (Pulver)",
+"6 EL Olivenöl",
+"½ Zitrone (Saft und Schale)",
+"4 TL Honig",
+"2 TL Senf"
+],
+"min": 25,
+"wx": "warm",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|30 Min",
+"Grundlage|Nudeln",
+"Art|Salat",
+"Region|orientalisch",
+"Familie|Vorkochen/Reste",
+"Familie|Gäste",
+"Zutaten|Kritharaki",
+"Zutaten|Feta",
+"Zutaten|Paprika",
+"Zutaten|Gurke"
+],
+"note": "Leichter griechischer Nudelsalat in 25 Minuten, hält sich gut bis zum nächsten Tag. Oliven fürs Kleinkind klein schneiden.",
+"from": [
+"emmi"
+],
+"first": "2027-01-01",
+"last": "2027-01-01"
+},
+{
+"name": "Mini-Pizzen selbst gemacht",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/mini-pizzen-kleine-pizzas-einfach-selbst-gemacht/#wprm-recipe-container-16489",
+"ing": [
+"450 g Mehl",
+"1 Würfel Hefe (42 g)",
+"200 ml lauwarmes Wasser",
+"50 ml Olivenöl",
+"1 Prise Zucker",
+"1 TL Salz",
+"250 g passierte Tomaten",
+"2-3 TL Oregano",
+"100 g junger Gouda, gerieben",
+"1 rote Spitzpaprika",
+"50 g Champignons",
+"50 g Salami",
+"50 g Kochschinken",
+"1 kleine Dose Ananas",
+"6-8 schwarze Oliven"
+],
+"min": 30,
+"wx": "egal",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|30 Min",
+"Grundlage|Brot/Teig",
+"Art|Auflauf/Ofen",
+"Region|italienisch",
+"Familie|kleinkindtauglich",
+"Familie|Gäste",
+"Zutaten|Mehl",
+"Zutaten|Tomate",
+"Zutaten|Gouda",
+"Zutaten|Paprika",
+"Zutaten|Schinken"
+],
+"note": "Kleine Pizzen, die jeder selbst belegt, in 30 Minuten fertig. Das Kleinkind kann mitbelegen, die Salami dort durch Schinken oder Gemüse ersetzen.",
+"from": [
+"emmi"
+],
+"first": "2027-01-01",
+"last": "2027-01-01"
+},
+{
+"name": "Ramen mit Gemüse und Tofu",
+"cat": "exotisch",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/ramen-mit-gemuese-und-tofu-98557#zutaten",
+"ing": [
+"2 große Zwiebeln",
+"2 Knoblauchzehen",
+"1 Stück Ingwer (2-3 cm)",
+"250 g Shiitake",
+"3 EL Sesamöl",
+"2 l Gemüsebrühe",
+"6 EL Sojasauce",
+"2 EL Mirin",
+"1 EL Misopaste",
+"200 g Tofu (z. B. Räuchertofu)",
+"3 kleine Möhren",
+"100 g Zuckerschoten",
+"400 g Instant-Ramen-Nudeln",
+"2 Frühlingszwiebeln",
+"1 Handvoll Sprossen",
+"1 Glas Mais (280 g Abtropfgewicht)",
+"1 EL Sesam"
+],
+"min": 150,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Ernährung|vegan",
+"Zeit|länger",
+"Grundlage|Nudeln",
+"Art|Suppe",
+"Region|asiatisch",
+"Saison|Winter",
+"Familie|Vorkochen/Reste",
+"Zutaten|Tofu",
+"Zutaten|Shiitake",
+"Zutaten|Nudel",
+"Zutaten|Möhre",
+"Zutaten|Mais"
+],
+"note": "Japanische Nudelsuppe mit lange gezogener Miso-Pilz-Brühe, jeder legt sich die Einlagen selbst in die Schale. Fürs Kleinkind Nudeln kurz schneiden, wenig Sojasauce und die rohen Sprossen weglassen.",
+"from": [
+"tag"
+],
+"first": "2027-01-01",
+"last": "2027-01-01"
+},
+{
+"name": "Rigatoni al forno wie beim Italiener",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/rigatoni-al-forno/#wprm-recipe-container-41445",
+"ing": [
+"530 g passierte Tomaten",
+"400 g gemischtes Hackfleisch",
+"350 g Rigatoni",
+"130 g Sahne",
+"130 g Emmentaler",
+"70 g gekochter Schinken",
+"70 g TK-Erbsen",
+"1 große Zwiebel",
+"1 Knoblauchzehe",
+"1 EL Olivenöl",
+"1,5 TL italienische Kräuter",
+"1 Prise Zucker",
+"330 ml Milch",
+"20 g Mehl",
+"20 g Butter",
+"1 Prise Muskatnuss"
+],
+"min": 55,
+"wx": "kalt",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Grundlage|Nudeln",
+"Art|Auflauf/Ofen",
+"Region|italienisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Familie|Vorkochen/Reste",
+"Zutaten|Rigatoni",
+"Zutaten|Hackfleisch",
+"Zutaten|Tomate",
+"Zutaten|Erbse",
+"Zutaten|Emmentaler"
+],
+"note": "Deftiger, wärmender Nudelauflauf mit Hack-Tomatensoße und Béchamel für kalte Januartage, Mengen von 6 auf 4 Personen umgerechnet. Das Hack gut durchbraten.",
+"from": [
+"emmi"
+],
+"first": "2027-01-01",
+"last": "2027-01-01"
+},
+{
+"name": "Schneller Fisch mit Kräuterkruste",
+"cat": "schnell",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/schneller-fisch-mit-kraeuterkruste-46616#zutaten",
+"ing": [
+"4 Fischfilets à ca. 200 g (z. B. Kabeljau oder Seelachs)",
+"50 g Toast- oder Weißbrot vom Vortag",
+"2 Zweige Rosmarin",
+"5 Zweige Thymian",
+"4 EL gehackte Petersilie",
+"1 EL Kapern",
+"abgeriebene Schale von ½ Bio-Zitrone",
+"5-6 EL Olivenöl",
+"1 TL Dijon-Senf",
+"2 EL Butter"
+],
+"min": 30,
+"veg": false,
+"tags": [
+"Ernährung|Fisch",
+"Zeit|30 Min",
+"Art|Auflauf/Ofen",
+"Region|italienisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Kabeljau",
+"Zutaten|Brot",
+"Zutaten|Kräuter",
+"Zutaten|Zitrone"
+],
+"note": "In 30 Minuten aus dem Ofen, dazu passen Kartoffeln oder Reis. Fisch ganz durchgaren und fürs Kleinkind auf Gräten prüfen, die Kapern dort weglassen.",
+"from": [
+"tag"
+],
+"first": "2027-01-01",
+"last": "2027-01-01"
+},
+{
+"name": "Veganes Schwarzwurzel-Risotto",
+"cat": "saisonal",
+"source": "eatsmarter.de",
+"link": "https://eatsmarter.de/rezepte/veganes-schwarzwurzel-risotto",
+"ing": [
+"400 g Schwarzwurzeln",
+"3 EL Zitronensaft",
+"1 Zwiebel",
+"2 Knoblauchzehen",
+"150 g Knollensellerie",
+"4 EL Olivenöl",
+"350 g Risottoreis",
+"200 ml veganer Weißwein",
+"800 ml Gemüsebrühe",
+"2 EL Hefeflocken",
+"1 Granatapfel",
+"2 Zweige Rosmarin",
+"1 EL Vollrohrzucker"
+],
+"min": 60,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Ernährung|vegan",
+"Zeit|länger",
+"Grundlage|Reis",
+"Region|italienisch",
+"Saison|Winter",
+"Zutaten|Schwarzwurzel",
+"Zutaten|Reis",
+"Zutaten|Sellerie",
+"Zutaten|Granatapfel"
+],
+"note": "Schwarzwurzeln haben jetzt im Winter Saison und schmecken nussig-mild. Den Wein kann man durch Brühe ersetzen, die Granatapfelkerne fürs Kleinkind weglassen oder zerdrücken.",
+"from": [
+"tag"
+],
+"first": "2027-01-01",
+"last": "2027-01-01"
 }
 ]
 }
