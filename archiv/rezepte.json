@@ -1,6 +1,6 @@
 {
-"updated": "2027-01-01",
-"n": 559,
+"updated": "2027-01-02",
+"n": 569,
 "items": [
 {
 "name": "Buddha Bowl mit Erdnusssoße",
@@ -21840,6 +21840,397 @@
 ],
 "first": "2027-01-01",
 "last": "2027-01-01"
+},
+{
+"name": "Bandnudeln mit Butternusskürbis",
+"cat": "kinder",
+"source": "eatsmarter.de",
+"link": "https://eatsmarter.de/rezepte/bandnudeln-mit-butternusskuerbis",
+"ing": [
+"700 g Butternuss-Kürbis",
+"1 Schalotte",
+"100 g Pinienkerne",
+"2 Stiele Petersilie",
+"2 Zweige Thymian",
+"125 g Mozzarella",
+"20 g Parmesan",
+"1 Bio-Zitrone",
+"2 EL Olivenöl",
+"250 ml Gemüsebrühe",
+"400 g Vollkorn-Bandnudeln"
+],
+"min": 40,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Nudeln",
+"Art|Pfanne",
+"Region|italienisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Nudel",
+"Zutaten|Kürbis",
+"Zutaten|Mozzarella",
+"Zutaten|Pinienkern"
+],
+"note": "Milde, süßliche Kürbissoße mit schmelzendem Mozzarella, Bandnudeln lassen sich gut selbst essen. Pinienkerne fürs Kleinkind fein hacken oder weglassen.",
+"from": [
+"tag"
+],
+"first": "2027-01-02",
+"last": "2027-01-02"
+},
+{
+"name": "Chicken Alfredo",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/chicken-alfredo/#wprm-recipe-container-225424",
+"ing": [
+"500 g Hähnchenbrustfilet",
+"400 g Fettuccine oder Bandnudeln",
+"200 g Parmesan",
+"200 g Sahne",
+"100 g Butter",
+"100 g Zwiebeln",
+"15 g Petersilie",
+"2 Knoblauchzehen",
+"2 TL Hühnerbrühe (Pulver)",
+"1 EL Olivenöl",
+"1/4 TL Paprikapulver edelsüß"
+],
+"min": 25,
+"wx": "kalt",
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|30 Min",
+"Grundlage|Nudeln",
+"Art|Pfanne",
+"Region|italienisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Hähnchen",
+"Zutaten|Nudel",
+"Zutaten|Parmesan",
+"Zutaten|Sahne"
+],
+"note": "Cremiges Wohlfühlessen in 25 Minuten, gut für kalte Abende. Hähnchen ganz durchbraten und fürs Kleinkind klein schneiden.",
+"from": [
+"emmi"
+],
+"first": "2027-01-02",
+"last": "2027-01-02"
+},
+{
+"name": "Chinesische Chow Mein",
+"cat": "exotisch",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/chinesische-chow-mein-80203#zutaten",
+"ing": [
+"350 g chinesische Eiernudeln",
+"4 Frühlingszwiebeln",
+"1/2 rote Chilischote",
+"2 Knoblauchzehen",
+"1 Stück Ingwer (ca. 30 g)",
+"150 g Baby-Blattspinat",
+"1 vollreife Mango",
+"100 g Champignons",
+"500 g Schweinefilet",
+"4 EL Erdnussöl",
+"6 EL Sojasauce",
+"1 TL Speisestärke",
+"1 TL geröstetes Sesamöl"
+],
+"min": 60,
+"veg": false,
+"tags": [
+"Ernährung|Fleisch",
+"Zeit|länger",
+"Grundlage|Nudeln",
+"Art|Pfanne",
+"Region|asiatisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Eiernudel",
+"Zutaten|Schweinefilet",
+"Zutaten|Mango",
+"Zutaten|Spinat",
+"Zutaten|Champignon"
+],
+"note": "Gebratene Nudeln aus dem Wok, wie in Südchina, hier mit Mango und Spinat. Schweinefilet ganz durchbraten, Chili erst nach der Kinderportion zugeben.",
+"from": [
+"tag"
+],
+"first": "2027-01-02",
+"last": "2027-01-02"
+},
+{
+"name": "Knusprige Ofenkartoffeln mit Kräuterquark",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/knusprige-ofenkartoffeln/#wprm-recipe-container-604",
+"ing": [
+"800 g festkochende Kartoffeln",
+"4 EL Olivenöl",
+"2 TL mildes Paprikapulver",
+"500 g Speisequark (20 %)",
+"30 g Schnittlauch",
+"30 g Dill",
+"1 Beet Kresse",
+"2 EL Zitronensaft",
+"Kräutersalz"
+],
+"min": 40,
+"wx": "egal",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Kartoffeln",
+"Art|Auflauf/Ofen",
+"Region|deutsch/bayerisch",
+"Familie|kleinkindtauglich",
+"Zutaten|Kartoffel",
+"Zutaten|Quark",
+"Zutaten|Schnittlauch",
+"Zutaten|Dill"
+],
+"note": "Leichtes Abendessen aus zwei Emmi-Rezepten: Ofenkartoffeln plus ihr Kräuterquark (emmikochteinfach.de/kraeuterquark). Kinder dippen gern selbst.",
+"from": [
+"emmi"
+],
+"first": "2027-01-02",
+"last": "2027-01-02"
+},
+{
+"name": "Mexikanische Kichererbsensuppe",
+"cat": "schnell",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/mexikanische-kichererbsensuppe-59085#zutaten",
+"ing": [
+"2 rote Peperoni",
+"2 Zwiebeln",
+"2 EL Öl",
+"2 Knoblauchzehen",
+"4 TL gemahlener Kreuzkümmel",
+"2 TL edelsüßes Paprikapulver",
+"1 l Gemüsebrühe",
+"2 Dosen Kichererbsen (à ca. 265 g)",
+"4 EL Schmand",
+"etwas Minze"
+],
+"min": 20,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|bis 20 Min",
+"Grundlage|Hülsenfrüchte",
+"Art|Suppe",
+"Region|mexikanisch",
+"Saison|Winter",
+"Familie|Vorkochen/Reste",
+"Zutaten|Kichererbse",
+"Zutaten|Zwiebel",
+"Zutaten|Schmand",
+"Zutaten|Peperoni"
+],
+"note": "In 20 Minuten fertig, wärmt und sättigt. Peperoni erst nach dem Abfüllen der Kinderportion zugeben oder weglassen.",
+"from": [
+"tag"
+],
+"first": "2027-01-02",
+"last": "2027-01-02"
+},
+{
+"name": "Pasta Pomodoro mit Garnelen",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/pasta-pomodoro-mit-garnelen-und-rucola/#wprm-recipe-container-16016",
+"ing": [
+"800 g stückige Tomaten (Dose)",
+"500 g Garnelen (roh, entdarmt)",
+"400 g Spaghetti",
+"3 Knoblauchzehen",
+"2 EL Olivenöl",
+"1 Msp. Chiliflocken",
+"1 Prise Zucker",
+"60 g Rucola",
+"Parmesan zum Servieren"
+],
+"min": 25,
+"wx": "egal",
+"veg": false,
+"tags": [
+"Ernährung|Fisch",
+"Zeit|30 Min",
+"Grundlage|Nudeln",
+"Art|Pfanne",
+"Region|italienisch",
+"Zutaten|Garnele",
+"Zutaten|Tomate",
+"Zutaten|Nudel",
+"Zutaten|Rucola"
+],
+"note": "Leichte Tomatenpasta aus dem Vorrat, in 25 Minuten fertig. Garnelen ganz durchgaren und fürs Kleinkind klein schneiden, Chili erst danach.",
+"from": [
+"emmi"
+],
+"first": "2027-01-02",
+"last": "2027-01-02"
+},
+{
+"name": "Quark-Grieß-Auflauf mit Obst",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/quark-griess-auflauf-mit-obst-nach-wahl/#wprm-recipe-container-19963",
+"ing": [
+"4 Eier",
+"200 g Obst (frisch, TK oder aus dem Glas)",
+"500 g Sahnequark",
+"70 g Zucker",
+"75 g Weichweizengrieß",
+"2 Päckchen Vanillezucker",
+"1 Spritzer Zitronensaft",
+"1 Prise Salz",
+"Butter für die Form"
+],
+"min": 45,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Art|Auflauf/Ofen",
+"Art|Süßes",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Quark",
+"Zutaten|Grieß",
+"Zutaten|Ei"
+],
+"note": "Warmer süßer Auflauf für nasskalte Tage, im Winter mit TK-Beeren oder Apfel. Die Eier sind im Ofen ganz durchgebacken.",
+"from": [
+"emmi"
+],
+"first": "2027-01-02",
+"last": "2027-01-02"
+},
+{
+"name": "Rotes Thai-Curry mit Gemüse",
+"source": "emmikochteinfach.de",
+"link": "https://emmikochteinfach.de/rotes-thai-curry-rezept-ganz-einfach/#wprm-recipe-container-18729",
+"ing": [
+"800 ml Kokosmilch",
+"100 g Zuckerschoten",
+"10 g Ingwer",
+"1 Bund Frühlingszwiebeln",
+"1 Stange Zitronengras",
+"2 Möhren",
+"1 rote Paprikaschote",
+"1 EL rote Currypaste",
+"2 Knoblauchzehen",
+"3 EL Pflanzenöl",
+"4 EL Sojasauce"
+],
+"min": 35,
+"wx": "kalt",
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Gemüse pur",
+"Art|Eintopf",
+"Region|asiatisch",
+"Zutaten|Kokosmilch",
+"Zutaten|Möhre",
+"Zutaten|Paprika",
+"Zutaten|Zuckerschote"
+],
+"note": "Emmis Thai-Curry in der vegetarischen Variante: ohne Garnelen, statt Fischsauce mehr Sojasauce, dazu Reis. Currypaste sparsam nehmen, dann ist es auch fürs Kleinkind mild.",
+"from": [
+"emmi"
+],
+"first": "2027-01-02",
+"last": "2027-01-02"
+},
+{
+"name": "Seelachs mit Dillkartoffeln",
+"cat": "gesund",
+"source": "eatsmarter.de",
+"link": "https://eatsmarter.de/rezepte/seelachs-mit-dillkartoffeln",
+"ing": [
+"600 g festkochende Kartoffeln",
+"2 Zwiebeln",
+"3 EL Rapsöl",
+"200 ml Gemüsebrühe",
+"200 ml Schlagsahne",
+"4 Seelachsfilets (à ca. 160 g)",
+"2 EL Vollkornmehl",
+"1/2 Bund Dill"
+],
+"min": 40,
+"veg": false,
+"tags": [
+"Ernährung|Fisch",
+"Zeit|länger",
+"Grundlage|Kartoffeln",
+"Art|Pfanne",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Seelachs",
+"Zutaten|Kartoffel",
+"Zutaten|Dill",
+"Zutaten|Zwiebel"
+],
+"note": "Magerer Fisch mit Kartoffeln in leichter Dillsahne, einfach und ausgewogen. Fürs Kleinkind den Fisch ganz durchgaren und auf Gräten prüfen.",
+"from": [
+"tag"
+],
+"first": "2027-01-02",
+"last": "2027-01-02"
+},
+{
+"name": "Steckrüben-Schnitzel mit Birnen-Chutney",
+"cat": "saisonal",
+"source": "kuechengoetter.de",
+"link": "https://www.kuechengoetter.de/rezepte/steckrueben-schnitzel-mit-birnen-chutney-95776#zutaten",
+"ing": [
+"100 g Möhren",
+"150 g rote Zwiebeln",
+"400 g reife Birnen",
+"100 g getrocknete Datteln",
+"1 TL Koriander-, Fenchel- und Senfsamen",
+"1 Sternanis",
+"1 kleine rote Chilischote",
+"150 g brauner Zucker",
+"100 ml Apfelessig",
+"600 g Steckrüben",
+"4 Stiele glatte Petersilie",
+"2 EL Walnusskerne",
+"3 EL Semmelbrösel",
+"2 EL geriebener Parmesan",
+"Mehl zum Panieren",
+"2 Eier",
+"6 EL Öl zum Braten"
+],
+"min": 90,
+"veg": true,
+"tags": [
+"Ernährung|vegetarisch",
+"Zeit|länger",
+"Grundlage|Gemüse pur",
+"Art|Pfanne",
+"Region|deutsch/bayerisch",
+"Saison|Winter",
+"Familie|kleinkindtauglich",
+"Zutaten|Steckrübe",
+"Zutaten|Birne",
+"Zutaten|Dattel",
+"Zutaten|Walnuss"
+],
+"note": "Steckrüben haben jetzt im Januar Saison, paniert werden sie zum knusprigen Schnitzel. Chilischote im Chutney weglassen, Walnüsse fürs Kleinkind fein mahlen.",
+"from": [
+"tag"
+],
+"first": "2027-01-02",
+"last": "2027-01-02"
 }
 ]
 }
